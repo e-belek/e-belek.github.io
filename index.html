@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diş için açık araçlar</title>
+<meta name="description" content="Diş için açık araçlar: ilaç dozu hesaplayıcıları, daimi dişlerin 3B modelleri ve yontu aşamaları.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%23ffcf3f' stroke='%23141414' stroke-width='2'/%3E%3Cpath d='M8.6 6.5c-1.6 0-2.5 1.4-2.2 3.3.3 1.5.9 2.3 1.2 4 .3 1.8.7 3.5 1.5 3.5 1 0 .8-3.5 2.9-3.5s1.9 3.5 2.9 3.5c.8 0 1.2-1.7 1.5-3.5.3-1.7.9-2.5 1.2-4 .3-1.9-.6-3.3-2.2-3.3-1.3 0-1.9.8-3.4.8s-2.1-.8-3.4-.8z' fill='none' stroke='%23141414' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+html { background: #fff6e3; }
+body { margin: 0; min-height: 100vh; color: #141414; font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  background: #fff6e3 radial-gradient(#141414 1px, transparent 1.2px) 0 0 / 22px 22px; }
+a { color: inherit; text-decoration: none; }
+main { max-width: 960px; margin: 0 auto; padding: 64px 28px 56px; }
+
+h1 { font-weight: 800; font-size: clamp(44px, 9vw, 84px); line-height: .95; letter-spacing: -0.03em; margin: 0; }
+h1 mark { color: inherit; background: #ffcf3f; padding: 0 .12em; border: 3px solid #141414; border-radius: 12px;
+  box-shadow: 4px 4px 0 #141414; display: inline-block; transform: rotate(-2deg); }
+
+/* bolum basligi: sitenin adi + amaci, sitenin kendisine link */
+.site { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 52px 0 16px; }
+.site b { font: 500 14px "DM Mono", monospace; background: #141414; color: #fff6e3; padding: 5px 11px; border-radius: 99px; transition: background .12s, color .12s; }
+.site span { font-size: 17px; font-weight: 500; }
+.site:hover b { background: #ffcf3f; color: #141414; box-shadow: inset 0 0 0 2px #141414; }
+.site:hover span { text-decoration: underline 2px; text-underline-offset: 3px; }
+
+.row { display: flex; flex-wrap: wrap; gap: 20px; }
+.card { width: 136px; height: 128px; justify-content: space-between; padding: 14px 12px 12px; border: 3px solid #141414; border-radius: 18px; box-shadow: 5px 5px 0 #141414;
+  display: flex; flex-direction: column; gap: 24px; font-weight: 800; font-size: 17px; line-height: 1.05; transition: transform .12s, box-shadow .12s; }
+.card:nth-child(odd) { transform: rotate(-1.5deg); } .card:nth-child(even) { transform: rotate(1.2deg); }
+.card:hover { transform: translate(-2px, -3px) rotate(0); box-shadow: 8px 9px 0 #141414; }
+.card:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #141414; }
+.card:focus-visible, .site:focus-visible { outline: 3px dashed #141414; outline-offset: 5px; }
+.card svg { width: 38px; height: 38px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.y1 { background: #7fd6c2; } .y2 { background: #ff8a6b; } .y3 { background: #9bb8ff; } .y4 { background: #ffd95a; } .y5 { background: #d9a6ff; } .y6 { background: #fffdf6; }
+
+footer { margin-top: 64px; font: 400 13px "DM Mono", monospace; }
+footer a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 520px) {
+  main { padding: 40px 18px 40px; }
+  .row { gap: 14px; }
+  .card { width: calc(50% - 7px); }
+}
+@media (prefers-reduced-motion: reduce) { .card, .site b { transition: none; } }
+</style>
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-kapsul" viewBox="0 0 24 24"><rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-35 12 12)"/><path d="M9.6 8.6l4.8 6.8"/></symbol>
+  <symbol id="i-kalp" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"/><path d="M8 12h2l1-2 2 4 1-2h2"/></symbol>
+  <symbol id="i-enjektor" viewBox="0 0 24 24"><path d="M15 3l6 6M18 6l-9 9-3 0 0-3 9-9M9 12l3 3M3 21l3-3M11 8l2 2"/></symbol>
+  <symbol id="i-damla" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 01-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 15a2.5 2.5 0 002.5 2.5"/></symbol>
+  <symbol id="i-blister" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="9" cy="8" r="1.8"/><circle cx="15" cy="8" r="1.8"/><circle cx="9" cy="13" r="1.8"/><circle cx="15" cy="13" r="1.8"/><path d="M9 17.5h6"/></symbol>
+  <symbol id="i-dis" viewBox="0 0 24 24"><path d="M7 3.5c-2.5 0-4 2.2-3.5 5.2.4 2.4 1.4 3.6 1.9 6.3.5 2.8 1.1 5.5 2.4 5.5 1.6 0 1.3-5.5 4.2-5.5s2.6 5.5 4.2 5.5c1.3 0 1.9-2.7 2.4-5.5.5-2.7 1.5-3.9 1.9-6.3.5-3-1-5.2-3.5-5.2-2 0-3 1.2-5 1.2s-3-1.2-5-1.2z"/></symbol>
+  <symbol id="i-yontu" viewBox="0 0 24 24"><path d="M4 20l9-9M14 4l6 6-5 5-6-6z"/><path d="M4 20l2-5 3 3z"/></symbol>
+  <symbol id="i-sayfa" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></symbol>
+</svg>
+
+<main>
+  <h1>Diş için <mark>açık</mark> araçlar</h1>
+
+  <a class="site" href="https://e-belek.github.io/dent-hesap/"><b>dent-hesap</b><span>İlaç dozu ve profilaksi hesaplayıcıları</span></a>
+  <nav class="row" aria-label="dent-hesap araçları">
+    <a class="card y1" href="https://e-belek.github.io/dent-hesap/antibiyotik.html"><svg aria-hidden="true"><use href="#i-kapsul"/></svg>Antibiyotik</a>
+    <a class="card y2" href="https://e-belek.github.io/dent-hesap/profilaksi.html"><svg aria-hidden="true"><use href="#i-kalp"/></svg>Profilaksi</a>
+    <a class="card y3" href="https://e-belek.github.io/dent-hesap/anestezi.html"><svg aria-hidden="true"><use href="#i-enjektor"/></svg>Lokal anestezi</a>
+    <a class="card y4" href="https://e-belek.github.io/dent-hesap/florur.html"><svg aria-hidden="true"><use href="#i-damla"/></svg>Florür</a>
+    <a class="card y5" href="https://e-belek.github.io/dent-hesap/akesici.html"><svg aria-hidden="true"><use href="#i-blister"/></svg>Ağrı kesici</a>
+  </nav>
+
+  <a class="site" href="https://e-belek.github.io/dis-anatomisi/"><b>dis-anatomisi</b><span>Daimi dişlerin 3B modelleri ve yontu aşamaları</span></a>
+  <nav class="row" aria-label="dis-anatomisi araçları">
+    <a class="card y6" href="https://e-belek.github.io/dis-anatomisi/#11"><svg aria-hidden="true"><use href="#i-dis"/></svg>3B dişler</a>
+    <a class="card y6" href="https://e-belek.github.io/dis-anatomisi/#11-a0"><svg aria-hidden="true"><use href="#i-yontu"/></svg>Yontu aşamaları</a>
+    <a class="card y6" href="https://e-belek.github.io/dis-anatomisi/dis_cizimleri.pdf"><svg aria-hidden="true"><use href="#i-sayfa"/></svg>Çizimler</a>
+  </nav>
+
+  <footer><a href="https://github.com/e-belek">github.com/e-belek</a></footer>
+</main>
+
+</body>
+</html>
