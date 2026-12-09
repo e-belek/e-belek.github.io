@@ -1,0 +1,131 @@
+/* Yazilar kendi adresimizden (SIL OFL, lisans metinleri yazi/ klasorunde); latin + latin-ext Turkce icin yeter */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(yazi/bricolage-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(yazi/bricolage-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(yazi/dmmono-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'DM Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(yazi/dmmono-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Ortak tasarim dili: e-belek.github.io altindaki butun siteler icin.
+   Site kendi dosyasinda yalniz --kimlik rengini ve yerlesimini tanimlar.
+   Iki kademe: .vitrin (tam doz: noktali zemin, egiklik, buyuk golge) ve varsayilan calisma yuzeyi (duz, sakin). */
+
+:root {
+  --krem: #fff6e3; --murekkep: #141414;
+  --sari: #ffcf3f; --turkuaz: #7fd6c2; --mercan: #ff8a6b; --mavi: #9bb8ff; --mor: #d9a6ff;
+  --kimlik: var(--sari);            /* site bunu degistirir */
+
+  --zemin: var(--krem); --panel: #fffdf6; --yazi: var(--murekkep); --soluk: #5c574c;
+  --cizgi: var(--murekkep); --golge: var(--murekkep); --nokta: var(--murekkep);
+  --hata: #b3261e;
+  --sahne: #15141f;
+  --dis-cizgi: var(--cizgi);        /* kokte cozulur: koyu adanin dis cercevesi sayfanin cizgi renginde kalir */
+
+  --f: "Bricolage Grotesque", system-ui, sans-serif;
+  --f-mono: "DM Mono", ui-monospace, Consolas, monospace;
+  --r: 12px; --r-kucuk: 10px; --r-buyuk: 18px;
+  --k1: 12px; --k2: 13px; --k3: 15px;   /* kucuk yazi boylari: etiket, yardimci metin, govde */
+  color-scheme: light;
+}
+/* Koyu tema: "ters cevir". Zemin renkli koyu ton, cizgi ve golge kisilmis krem; kimlik renkleri ayni kalir. */
+@media (prefers-color-scheme: dark) { :root:not([data-tema="acik"]) {
+  --zemin: #211e30; --panel: #2b2840; --yazi: #efe6d2; --soluk: #a8a091;
+  --cizgi: #efe6d2; --golge: #efe6d2; --nokta: #3d3957; --hata: #ff9d8f; color-scheme: dark; } }
+/* .sahne: 3B tabla her temada koyu bir adadir; icindeki dugmeler koyu tema degerlerini alir */
+:root[data-tema="koyu"], .sahne {
+  --zemin: #211e30; --panel: #2b2840; --yazi: #efe6d2; --soluk: #a8a091;
+  --cizgi: #efe6d2; --golge: #efe6d2; --nokta: #3d3957; --hata: #ff9d8f; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html { background: var(--zemin); }
+body { margin: 0; min-height: 100vh; background: var(--zemin); color: var(--yazi); font: 500 16px/1.45 var(--f); }
+a { color: inherit; }
+h1, h2, h3 { font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; margin: 0; }
+.mono, td.sayi, .birim { font-family: var(--f-mono); font-weight: 500; }
+.soluk { color: var(--soluk); }
+:focus-visible { outline: 3px dashed var(--cizgi); outline-offset: 3px; }
+
+/* ---- Ust serit: her sayfada ayni ---- */
+.serit { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 16px; border-bottom: 2px solid var(--cizgi); background: var(--zemin); white-space: nowrap; }
+/* ana sayfa isareti: "eb" harfleri, hafif egik sari damga */
+.serit .ev { flex: none; height: 30px; padding: 0 8px; display: grid; place-items: center; background: var(--sari); color: var(--murekkep); border: 2px solid var(--cizgi); border-radius: 9px;
+  font: 800 17px/1 var(--f); letter-spacing: -0.04em; text-decoration: none; transform: rotate(-4deg); box-shadow: 2px 2px 0 var(--golge); }
+.serit .site { font: 500 13px var(--f-mono); background: var(--kimlik); color: var(--murekkep); padding: 4px 10px; border: 2px solid var(--cizgi); border-radius: 99px; text-decoration: none; }
+.serit nav { display: flex; align-items: center; align-self: stretch; gap: 4px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }   /* dar ekranda yalniz baglantilar kayar, tema dugmesi yerinde kalir */
+.serit nav :is(a, button) { text-decoration: none; font: 800 15px var(--f); color: var(--yazi); background: none; border: 0; cursor: pointer; padding: 5px 10px; border-radius: 9px; white-space: nowrap; }
+/* dokunma alani: gorunen dugme kucuk kalir, basilan alan en az 44 px */
+.serit :is(.ev, .site, .tema-dugme, nav a, nav button) { position: relative; }
+.serit :is(.ev, .site, .tema-dugme, nav a, nav button)::before { content: ""; position: absolute; inset: -8px -2px; min-height: 44px; top: 50%; bottom: auto; transform: translateY(-50%); }
+.serit nav :is(a, button):hover { text-decoration: underline 2px; text-underline-offset: 4px; }
+.serit nav :is([aria-current], [aria-pressed="true"]) { background: var(--yazi); color: var(--zemin); }
+.tema-dugme { flex: none; margin-left: auto; min-width: 52px; font: 500 12px var(--f-mono); background: none; color: var(--yazi); border: 2px solid var(--cizgi); border-radius: 99px; padding: 4px 10px; cursor: pointer; }
+
+/* ---- Bilesenler (calisma yuzeyi) ---- */
+.panel { background: var(--panel); border: 2px solid var(--cizgi); border-radius: var(--r); padding: 16px 18px; }
+.etiket { display: inline-block; font: 500 12px var(--f-mono); background: var(--kimlik); color: var(--murekkep); padding: 3px 9px; border: 2px solid var(--cizgi); border-radius: 99px; }
+.dugme { display: inline-block; font: 800 16px var(--f); text-decoration: none; cursor: pointer; padding: 10px 18px; min-height: 44px; background: var(--kimlik); color: var(--murekkep);
+  border: 2px solid var(--cizgi); border-radius: 10px; box-shadow: 3px 3px 0 var(--golge); transition: transform .1s, box-shadow .1s; }
+.dugme:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--golge); }
+.dugme:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--golge); }
+.dugme.ikincil { background: var(--panel); color: var(--yazi); }
+.dugme.kucuk { font-size: 14px; padding: 7px 14px; min-height: 38px; }
+label { display: block; font: 500 var(--k2) var(--f-mono); margin-bottom: 6px; }
+input:not([type=button], [type=checkbox], [type=radio]), select { width: 100%; min-height: 44px; font: 800 18px var(--f); padding: 8px 12px; background: var(--zemin); color: var(--yazi); border: 2px solid var(--cizgi); border-radius: 10px; }
+.secim { display: flex; flex-wrap: wrap; gap: 6px; }
+.secim button { font: 800 14px var(--f); padding: 6px 12px; background: var(--panel); color: var(--yazi); border: 2px solid var(--cizgi); border-radius: 9px; cursor: pointer; }
+.secim button[aria-pressed="true"] { background: var(--kimlik); color: var(--murekkep); box-shadow: 3px 3px 0 var(--golge); }
+.sonuc b { font: 800 34px/1 var(--f); letter-spacing: -0.02em; }
+.uyari { border-style: dashed; font-size: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th { text-align: left; font: 500 12px var(--f-mono); padding: 6px 10px; border-bottom: 2px solid var(--cizgi); }
+td { padding: 7px 10px; border-bottom: 1px solid color-mix(in srgb, var(--cizgi) 25%, transparent); }
+td.sayi, th.sayi { text-align: right; }
+.altbilgi { padding: 24px; text-align: center; font: 500 var(--k1) var(--f-mono); color: var(--soluk); }
+.altbilgi a { color: inherit; }
+.sahne { background: var(--sahne); color: var(--yazi); border: 2px solid var(--dis-cizgi); border-radius: var(--r); }
+
+/* ---- Vitrin: tam doz ---- */
+.vitrin { background: var(--zemin) radial-gradient(var(--nokta) 1px, transparent 1.2px) 0 0 / 22px 22px; }
+.vitrin h1 { font-size: clamp(40px, 8vw, 76px); line-height: .95; letter-spacing: -0.03em; }
+.vitrin h1 mark, .damga { background: var(--kimlik); color: var(--murekkep); padding: 0 .12em; border: 3px solid var(--cizgi); border-radius: 12px; box-shadow: 4px 4px 0 var(--golge); display: inline-block; transform: rotate(-2deg); }
+.pano { display: grid; grid-template-columns: 230px 1fr; gap: 18px; align-items: center; padding: 20px 22px 22px; background: var(--kimlik); color: var(--murekkep);
+  border: 3px solid var(--cizgi); border-radius: var(--r-buyuk); box-shadow: 5px 5px 0 var(--golge); }
+.pano:nth-child(odd) { transform: rotate(-.6deg); } .pano:nth-child(even) { transform: rotate(.5deg); }
+.pano h2 { font-size: 30px; }
+.pano p { margin: 6px 0 0; font-size: 15px; }
+.pano h2 a { text-decoration: none; } .pano h2 a:hover { text-decoration: underline 3px; text-underline-offset: 4px; }
+.pano .cipler { display: flex; flex-wrap: wrap; gap: 10px; }
+.cip { background: var(--panel); color: var(--yazi); text-decoration: none; font-weight: 800; padding: 9px 14px; border: 2px solid var(--cizgi); border-radius: var(--r); box-shadow: 3px 3px 0 var(--golge); transition: transform .1s, box-shadow .1s; }
+a.cip:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--golge); }
+.pano.yakinda { border-style: dashed; box-shadow: none; opacity: .6; }
+
+@media (max-width: 640px) { .pano { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

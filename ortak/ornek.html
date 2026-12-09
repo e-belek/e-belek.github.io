@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ortak tasarım dili: örnek sayfa</title>
+<link rel="stylesheet" href="tasarim.css">
+<script src="tema.js"></script>
+<style>
+/* yalniz bu ornek sayfanin yerlesimi */
+section { padding: 36px 24px; border-bottom: 2px solid var(--cizgi); }
+.ic { max-width: 980px; margin: 0 auto; }
+.bolum { font: 500 12px var(--f-mono); color: var(--soluk); margin: 0 0 16px; }
+.renkler { display: flex; flex-wrap: wrap; gap: 12px; }
+.renk { width: 132px; padding: 34px 10px 8px; border: 2px solid var(--cizgi); border-radius: var(--r); color: var(--murekkep); font: 500 11px var(--f-mono); }
+.iki { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.raf { display: grid; gap: 22px; margin-top: 30px; }
+.uc-b { display: grid; grid-template-columns: 320px 1fr; gap: 18px; }
+.sema { display: flex; gap: 3px; margin: 10px 0; }
+.sema button { flex: 1; min-width: 0; padding: 7px 0; font: 500 11px var(--f-mono); background: var(--panel); color: var(--yazi); border: 2px solid var(--cizgi); border-radius: 6px; cursor: pointer; }
+.sema button[aria-pressed="true"] { background: var(--kimlik); color: var(--murekkep); box-shadow: 2px 2px 0 var(--golge); }
+.asama { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.asama li { display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border: 2px solid transparent; border-radius: 9px; font-size: 15px; }
+.asama li.secili { border-color: var(--cizgi); background: var(--kimlik); color: var(--murekkep); box-shadow: 3px 3px 0 var(--golge); font-weight: 800; }
+.sahne { min-height: 380px; display: grid; place-items: center; font: 500 12px var(--f-mono); }
+@media (max-width: 720px) { .iki, .uc-b { grid-template-columns: 1fr; } }
+</style>
+
+<body>
+
+<!-- 1. Vitrin: ana sayfa (Raf) -->
+<header class="serit"><a class="ev" href="#" aria-label="Ana sayfa">eb</a><a class="site" href="#">e-belek</a><nav></nav><button class="tema-dugme" onclick="tema()">tema</button></header>
+<section class="vitrin"><div class="ic">
+  <p class="bolum">1 · vitrin: ana sayfa (raf)</p>
+  <h1>Diş için <mark>açık</mark> araçlar</h1>
+  <div class="raf">
+    <div class="pano" style="--kimlik:var(--turkuaz)"><div><span class="mono">dent-hesap</span><h2>İlaç dozu</h2><p>Çocuk ve erişkin için doz hesaplayıcıları</p></div>
+      <div class="cipler"><a class="cip" href="#">Antibiyotik</a><a class="cip" href="#">Profilaksi</a><a class="cip" href="#">Anestezi</a><a class="cip" href="#">Florür</a><a class="cip" href="#">Ağrı kesici</a></div></div>
+    <div class="pano" style="--kimlik:var(--mercan)"><div><span class="mono">dis-anatomisi</span><h2>Diş anatomisi</h2><p>Daimi dişlerin 3B modelleri</p></div>
+      <div class="cipler"><a class="cip" href="#">3B dişler</a><a class="cip" href="#">Yontu aşamaları</a><a class="cip" href="#">Çizimler (PDF)</a></div></div>
+    <div class="pano yakinda" style="--kimlik:var(--mavi)"><div><span class="mono">yakında</span><h2>Mum modelaj</h2><p>Kazıyarak ve ekleyerek, adım adım</p></div>
+      <div class="cipler"><span class="cip">14 diş</span></div></div>
+  </div>
+</div></section>
+
+<!-- 2. Renkler ve yazi -->
+<section><div class="ic">
+  <p class="bolum">2 · renkler ve yazı</p>
+  <div class="renkler">
+    <div class="renk" style="background:var(--sari)">sarı · ana sayfa</div>
+    <div class="renk" style="background:var(--turkuaz)">turkuaz · dent-hesap</div>
+    <div class="renk" style="background:var(--mercan)">mercan · dis-anatomisi</div>
+    <div class="renk" style="background:var(--mavi)">mavi · mum modelaj</div>
+    <div class="renk" style="background:var(--mor)">mor · dizim</div>
+    <div class="renk" style="background:var(--zemin);color:var(--yazi)">zemin</div>
+    <div class="renk" style="background:var(--panel);color:var(--yazi)">panel</div>
+  </div>
+  <h2 style="font-size:40px;margin-top:28px">Başlık: Bricolage Grotesque 800</h2>
+  <p>Gövde metni: Bricolage Grotesque 500. Üst birinci büyük azının mezial yüzünde temas alanı okluzal üçlüdedir. İğne ucu: Iİıi ĞğŞşÇçÖöÜü.</p>
+  <p class="mono">Sayı ve ölçü: DM Mono · 10,5 mm · 480 mg · FDI 36 · 0123456789</p>
+</div></section>
+
+<!-- 3. Calisma yuzeyi: hesaplayici (dent-hesap, turkuaz) -->
+<div style="--kimlik:var(--turkuaz)">
+<header class="serit"><a class="ev" href="#" aria-label="Ana sayfa">eb</a><a class="site" href="#">dent-hesap</a>
+  <nav><a href="#" aria-current="page">Antibiyotik</a><a href="#">Profilaksi</a><a href="#">Anestezi</a><a href="#">Florür</a><a href="#">Ağrı kesici</a></nav><button class="tema-dugme" onclick="tema()">tema</button></header>
+<section><div class="ic">
+  <p class="bolum">3 · çalışma yüzeyi: hesaplayıcı</p>
+  <h1 style="font-size:36px;margin-bottom:18px">Antibiyotik dozu</h1>
+  <div class="iki">
+    <div class="panel">
+      <label>İlaç</label>
+      <div class="secim"><button aria-pressed="true">Amoksisilin</button><button>Amoksisilin-klavulanat</button><button>Klindamisin</button><button>Azitromisin</button></div>
+      <label style="margin-top:14px">Ağırlık (kg)</label><input value="24" inputmode="decimal">
+      <p style="margin:14px 0 0"><a class="dugme" href="#">Hesapla</a> <a class="dugme ikincil" href="#">Temizle</a></p>
+    </div>
+    <div>
+      <div class="panel sonuc"><span class="etiket">günlük doz</span><p style="margin:10px 0 4px"><b>480</b> <span class="birim">mg/gün</span></p><p class="soluk" style="margin:0">İki doza bölünür: 240 mg, 12 saatte bir.</p></div>
+      <table style="margin-top:14px"><tr><th>Süspansiyon</th><th class="sayi">Doz başına</th></tr>
+        <tr><td>125 mg / 5 mL</td><td class="sayi">9,6 mL</td></tr><tr><td>250 mg / 5 mL</td><td class="sayi">4,8 mL</td></tr><tr><td>400 mg / 5 mL</td><td class="sayi">3,0 mL</td></tr></table>
+      <p class="panel uyari" style="margin-top:14px">Örnek sayılar tasarım içindir; doz bilgisi değildir.</p>
+    </div>
+  </div>
+</div></section>
+</div>
+
+<!-- 4. Calisma yuzeyi: 3B (dis-anatomisi, mercan) -->
+<div style="--kimlik:var(--mercan)">
+<header class="serit"><a class="ev" href="#" aria-label="Ana sayfa">eb</a><a class="site" href="#">dis-anatomisi</a>
+  <nav><a href="#" aria-current="page">3B dişler</a><a href="#">Yontu aşamaları</a><a href="#">Çizimler</a></nav><button class="tema-dugme" onclick="tema()">tema</button></header>
+<section><div class="ic">
+  <p class="bolum">4 · çalışma yüzeyi: 3B görüntüleyici</p>
+  <div class="uc-b">
+    <div>
+      <h1 style="font-size:30px">Alt birinci büyük azı</h1>
+      <p class="mono soluk" style="margin:4px 0 0">FDI 36 · kron 7,5 mm · MD 11,0 mm</p>
+      <div class="sema"><button>31</button><button>32</button><button>33</button><button>34</button><button>35</button><button aria-pressed="true">36</button><button>37</button></div>
+      <ol class="asama"><li><span class="mono">1</span>Mum blok</li><li><span class="mono">2</span>Bukkal embrazürler</li><li class="secili"><span class="mono">3</span>Bukkal yüz, tüberkül tepeleri</li><li><span class="mono">4</span>Lingual yüz</li><li><span class="mono">5</span>Ana oluklar</li></ol>
+    </div>
+    <div class="sahne">3B sahne · her temada koyu</div>
+  </div>
+</div></section>
+</div>
+
+</body>
+</html>
