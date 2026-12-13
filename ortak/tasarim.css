@@ -41,6 +41,7 @@
 :root {
   --krem: #fff6e3; --murekkep: #141414;
   --sari: #ffcf3f; --turkuaz: #7fd6c2; --mercan: #ff8a6b; --mavi: #9bb8ff; --mor: #d9a6ff;
+  --fistik: #b9e66a; --pembe: #ffa3cf; --gok: #86d4f7; --turuncu: #ffae57;   /* bos: yeni siteler icin. Once fistik ve pembe; gok maviye, turuncu sariya yakin */
   --kimlik: var(--sari);            /* site bunu degistirir */
 
   --zemin: var(--krem); --panel: #fffdf6; --yazi: var(--murekkep); --soluk: #5c574c;
@@ -108,7 +109,7 @@ table { width: 100%; border-collapse: collapse; font-size: 15px; }
 th { text-align: left; font: 500 12px var(--f-mono); padding: 6px 10px; border-bottom: 2px solid var(--cizgi); }
 td { padding: 7px 10px; border-bottom: 1px solid color-mix(in srgb, var(--cizgi) 25%, transparent); }
 td.sayi, th.sayi { text-align: right; }
-.altbilgi { padding: 24px; text-align: center; font: 500 var(--k1) var(--f-mono); color: var(--soluk); }
+.altbilgi { padding: 24px; font: 500 var(--k1) var(--f-mono); color: var(--soluk); }
 .altbilgi a { color: inherit; }
 .sahne { background: var(--sahne); color: var(--yazi); border: 2px solid var(--dis-cizgi); border-radius: var(--r); }
 
