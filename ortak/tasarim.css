@@ -83,11 +83,13 @@ h1, h2, h3 { font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; margi
 .serit nav { display: flex; align-items: center; align-self: stretch; gap: 4px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }   /* dar ekranda yalniz baglantilar kayar, tema dugmesi yerinde kalir */
 .serit nav :is(a, button) { text-decoration: none; font: 800 15px var(--f); color: var(--yazi); background: none; border: 0; cursor: pointer; padding: 5px 10px; border-radius: 9px; white-space: nowrap; }
 /* dokunma alani: gorunen dugme kucuk kalir, basilan alan en az 44 px */
-.serit :is(.ev, .site, .tema-dugme, nav a, nav button) { position: relative; }
-.serit :is(.ev, .site, .tema-dugme, nav a, nav button)::before { content: ""; position: absolute; inset: -8px -2px; min-height: 44px; top: 50%; bottom: auto; transform: translateY(-50%); }
+.serit :is(.ev, .site, .tema-dugme, .yardim-dugme, nav a, nav button) { position: relative; }
+.serit :is(.ev, .site, .tema-dugme, .yardim-dugme, nav a, nav button)::before { content: ""; position: absolute; inset: -8px -2px; min-height: 44px; top: 50%; bottom: auto; transform: translateY(-50%); }
 .serit nav :is(a, button):hover { text-decoration: underline 2px; text-underline-offset: 4px; }
 .serit nav :is([aria-current], [aria-pressed="true"]) { background: var(--yazi); color: var(--zemin); }
 .tema-dugme { flex: none; margin-left: auto; min-width: 52px; font: 500 12px var(--f-mono); background: none; color: var(--yazi); border: 2px solid var(--cizgi); border-radius: 99px; padding: 4px 10px; cursor: pointer; }
+.yardim-dugme + .tema-dugme { margin-left: 0; }   /* "?" varsa saga yaslayan o */
+.yardim-dugme { flex: none; margin-left: auto; width: 30px; height: 30px; padding: 0; display: grid; place-items: center; font: 800 15px var(--f); background: none; color: var(--yazi); border: 2px solid var(--cizgi); border-radius: 99px; cursor: pointer; }   /* sayfa turunu yeniden acar */
 
 /* ---- Bilesenler (calisma yuzeyi) ---- */
 .panel { background: var(--panel); border: 2px solid var(--cizgi); border-radius: var(--r); padding: 16px 18px; }
