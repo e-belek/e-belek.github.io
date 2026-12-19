@@ -123,7 +123,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
       <li>Bant gingival basamağı 0,5–1 mm geçer; üst kenarı marjinal sırtın yaklaşık 1 mm üstünde kalır.</li>
       <li>Kama, gingival embraşürün geniş olduğu taraftan girer (çoğunlukla lingual ya da palatinal).</li>
       <li>Kamadan sonra gingival kenara sondla bakılır: bant ile diş arasında aralık kalmamalı.</li>
-      <li>Bant temas bölgesinde burnisörle komşu dişe doğru bastırılır; kontur dışbükey olmalı.</li>
+      <li>Bant temas bölgesinde burnisher ile komşu dişe doğru bastırılır; kontur dışbükey olmalı.</li>
       <li>Bant diş boyuna göre kısa kalıyor ya da gingival kenarı kapatmıyorsa dolguya geçilmez, sorumlu hekime danışılır.</li>
     </ul>
   </div>
@@ -267,7 +267,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
 
 </main>
 
-<footer class="altbilgi"><a href="https://github.com/e-belek">github.com/e-belek</a></footer>
+<footer class="altbilgi"><a href="/hakkinda/">Hakkında</a></footer>
 
 <script>
 "use strict";
@@ -313,7 +313,7 @@ const ADIMLAR = [
   { ad: "Matriks ve kama", sinif: ["II"], not: "Tofflemire ya da yengeç matriks.", maddeler: [
     "Bant gingival basamağı 0,5–1 mm geçiyor, üst kenarı marjinal sırtın yaklaşık 1 mm üstünde",
     "Kama yerleşti, gingival kenarda sondla aralık bulunmuyor",
-    "Bant temas bölgesinde komşu dişe değiyor (burnisörle bastırıldı)",
+    "Bant temas bölgesinde komşu dişe değiyor (burnisher ile bastırıldı)",
     "Bant kavitenin içine çökmüyor, kontur dışbükey" ] },
   { ad: "Matriks ve kama", sinif: ["III", "IV"], maddeler: [
     "Şeffaf bant yerleşti ve gingival kenarı kapatıyor",
@@ -401,10 +401,10 @@ const MATRIKS = {
     ipucu: ["Kavite bukkal ya da palatinal yüze uzanıyorsa o duvar için Tofflemire kullanılır.", "Derin kavitede tabakalar tüberkül tüberkül, eğik yerleştirilir."] },
   "II-tek-var": { ad: "Yengeç matriks ya da Tofflemire", kama: "Kama şart",
     neden: "Tek proksimal yüz kayıpsa (MO ya da DO) yengeç matriks yeterlidir: bant yalnız kayıp yüzü sarar, kıskaçlar sağlam taraftaki embraşüre tutunur. Tofflemire de kullanılabilir.",
-    ipucu: ["Yengeç matrikste bandın iki ucundaki deliklere kıskaçlar takılır, vida bant dişi sarana kadar sıkılır.", "Bant gingival basamağı geçmelidir; kısa kalıyorsa Tofflemire kullanılır.", "Kama yerleştirilir, sonra temas bölgesi burnisörle komşu dişe doğru bastırılır.", "Bandın kalınlığı kontaktı açar: kama sıkı yerleştirilir, ilk tabaka ışınlanırken bant komşu dişe doğru bastırılır."] },
+    ipucu: ["Yengeç matrikste bandın iki ucundaki deliklere kıskaçlar takılır, vida bant dişi sarana kadar sıkılır.", "Bant gingival basamağı geçmelidir; kısa kalıyorsa Tofflemire kullanılır.", "Kama yerleştirilir, sonra temas bölgesi burnisher ile komşu dişe doğru bastırılır.", "Bandın kalınlığı kontaktı açar: kama sıkı yerleştirilir, ilk tabaka ışınlanırken bant komşu dişe doğru bastırılır."] },
   "II-cift-var": { ad: "Tofflemire", kama: "Kama şart, iki proksimalde de",
     neden: "İki proksimal yüz de kayıpsa (MOD) ya da tüberkül kaybı varsa yengeç matriksin tutunacağı sağlam taraf kalmaz. Tofflemire dişi çepeçevre sarar ve kaybolan duvarları birlikte kurar.",
-    ipucu: ["Taşıyıcı bukkalde durur, yuvaların açık yüzü diş etine bakar.", "Bant sıkıldıktan sonra çeyrek tur gevşetilir, sonra temas bölgeleri burnisörle bastırılır.", "Düz bant yerleştirilmeden önce el aletiyle bombe verilir.", "Önce bir proksimal duvar kurularak kavite küçültülür; bu, işi kolaylaştırır."] },
+    ipucu: ["Taşıyıcı bukkalde durur, yuvaların açık yüzü diş etine bakar.", "Bant sıkıldıktan sonra çeyrek tur gevşetilir, sonra temas bölgeleri burnisher ile bastırılır.", "Düz bant yerleştirilmeden önce el aletiyle bombe verilir.", "Önce bir proksimal duvar kurularak kavite küçültülür; bu, işi kolaylaştırır."] },
   "II-yok": { ad: "Tofflemire", kama: "Gingival kenarı kapatmak için kama",
     neden: "Komşu diş olmadığında kontakt aranmaz; bandın görevi konturu ve gingival kenarı kurmaktır.",
     ipucu: ["Proksimal yüzey dişin doğal dışbükeyliğine göre şekillendirilir, düz bırakılmaz.", "Marjinal sırt yüksekliği karşı taraftaki sırta göre ayarlanır."] },
@@ -536,8 +536,8 @@ cisCiz("geleneksel");
 const HATALAR = [
   { k: "matriks", ad: "Taşkın restorasyon", neden: ["Kama yok ya da gevşek", "Bant gingival basamağı kapatmıyor", "Bant ile diş arasındaki aralığa adeziv ya da akışkan kompozit kaçtı"],
     cozum: ["Kamadan sonra gingival kenara sondla bakılır", "Bitirmede diş ipiyle kontrol edilir: ip takılıyor ya da yırtılıyorsa taşkınlık vardır", "Küçük taşkınlık bitirme şeridi ya da 12 numara bistüriyle alınır, büyükse proksimal yenilenir"] },
-  { k: "matriks", ad: "Açık ya da gevşek kontakt", neden: ["Bant burnisörle bastırılmadı", "Kama dişleri yeterince ayırmadı", "Bandın kalınlığı kamayla telafi edilmedi"],
-    cozum: ["Kama sıkı yerleştirilir ve bant temas bölgesinde burnisörle komşu dişe doğru bastırılır", "İlk tabaka ışınlanırken bant el aletiyle komşu dişe doğru bastırılır", "Kontakt açık kaldıysa polisajla kapanmaz: proksimal duvar yeniden kurulur"] },
+  { k: "matriks", ad: "Açık ya da gevşek kontakt", neden: ["Bant burnisher ile bastırılmadı", "Kama dişleri yeterince ayırmadı", "Bandın kalınlığı kamayla telafi edilmedi"],
+    cozum: ["Kama sıkı yerleştirilir ve bant temas bölgesinde burnisher ile komşu dişe doğru bastırılır", "İlk tabaka ışınlanırken bant el aletiyle komşu dişe doğru bastırılır", "Kontakt açık kaldıysa polisajla kapanmaz: proksimal duvar yeniden kurulur"] },
   { k: "matriks", ad: "Marjinal sırt yüksek ya da alçak", neden: ["Bant sırtı fazla aşıyor, referans kayboldu", "Komşu dişin sırtına bakılmadı"],
     cozum: ["Sırt komşu dişin sırtıyla aynı seviyede bitirilir", "Okluzal embraşür yuvarlatılır, keskin bırakılmaz: ip takılır, sırt kırılır"] },
   { k: "adeziv", ad: "İşlem sonrası hassasiyet", neden: ["Dentin fazla asitlendi ya da aşırı kurutuldu", "Adeziv ovalanmadı ya da çözücü uçurulmadı", "Kalın tabaka tek seferde ışınlandı", "Restorasyon yüksek kaldı"],
