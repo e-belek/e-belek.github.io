@@ -132,3 +132,20 @@ a.cip:hover { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--golg
 
 @media (max-width: 640px) { .pano { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---- Baski: duz metin; beyaz zemin, siyah yazi, cerceve ve dugme yok ---- */
+@page { margin: 15mm; }
+@media print {
+  :root { --zemin: #fff !important; --panel: #fff !important; --yazi: #000 !important; --soluk: #333 !important;
+    --cizgi: #000 !important; --golge: transparent !important; --nokta: transparent !important; color-scheme: light !important; }
+  html, body { background: #fff !important; font-size: 11pt; }
+  body { min-height: 0; }   /* 100vh baskida tam sayfa olur; kaynak satiri tek basina ikinci sayfaya duser */
+  h1, h2, h3 { line-height: 1.25; }   /* 1.05 ile sayfa basindaki basligin Ü noktalari onceki sayfaya tasar */
+  .serit, .altbilgi, button, .secim, label:has(+ .secim), .cubuk { display: none !important; }
+  .panel, .kart, .pano { border: 0 !important; padding: 0 !important; box-shadow: none !important; }
+  tr, li { break-inside: avoid; }
+  h1, h2, h3, summary { break-after: avoid; }
+  body:has(.baski-adim) > :not(.baski-adim, .baski-kaynak) { display: none !important; }
+  .baski-kaynak { margin: 24px 0 0; padding-top: 8px; border-top: 1px solid #000; font-size: 9pt; }   /* 3B site: yalniz adim metinleri */
+  .baski-adim h2 { margin-top: 18px; } .baski-adim h3 { margin-top: 8px; font-size: 11pt; } .baski-adim p { margin: 2px 0 0; }
+}
