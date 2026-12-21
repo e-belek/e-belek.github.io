@@ -37,7 +37,7 @@ figure.hata { margin: 8px 0 10px; }
 @media (max-width: 520px) { figure svg text:not([font-size]) { font-size: 16px; } }
 @media print { .gezgin { display: none; } .adim[hidden] { display: block; } .adim { break-inside: avoid; margin-top: 16px; } }
 ol li, ul li { margin: 4px 0; }
-@media print { .model { display: none; } }
+@media print { .model, .model-not { display: none; } }
 @media (max-width: 520px) { main { padding: 20px 14px 32px; } .panel { padding: 14px; } .model { aspect-ratio: 3 / 4; } }
 </style>
 </head>
@@ -49,22 +49,12 @@ ol li, ul li { margin: 4px 0; }
 <h1>İnferior alveolar sinir bloğu</h1>
 <p class="giris">Alt çenenin bir yarısında dişler, kemik, alt dudak ve çene ucu uyuşur. İğnenin ucu, sinirin mandibular foramene girdiği yerin hemen üstünde, pterigomandibular aralıkta durdurulur.</p>
 
+<p class="not model-not">Model oynat düğmesiyle açılır ve uygulamayı animasyonla gösterir. Sürüklenerek döndürülür, yakınlaştırılıp uzaklaştırılır. Numaralı noktalara dokunulunca anatomik noktalar açıklanır. Model açıkken aşağıdaki adımlar geçildikçe model o adımı gösterir.</p>
 <div class="model">
   <iframe id="sf" title="Inferior Alveolar Nerve Block (University of Dundee)" data-src="https://sketchfab.com/models/f69b8c78e4ad4e699a4e8afb2f15a133/embed?ui_theme=dark&amp;dnt=1" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen loading="lazy"></iframe>
 </div>
-<p class="not">Model oynat düğmesiyle açılır ve uygulamayı animasyonla gösterir. Sürüklenerek döndürülür, yakınlaştırılıp uzaklaştırılır.</p>
-<p class="not">3B model: <a href="https://sketchfab.com/3d-models/inferior-alveolar-nerve-block-f69b8c78e4ad4e699a4e8afb2f15a133" target="_blank" rel="noopener">Inferior Alveolar Nerve Block</a>, University of Dundee, School of Dentistry (Sketchfab). İnternet gerekir.</p>
 
 <div class="yigin">
-  <section class="panel">
-    <h2>Anatomik noktalar</h2>
-    <ul>
-      <li><b>Koronoid çentik:</b> ramusun ön kenarındaki en derin nokta. Başparmakla yoklanır; giriş yüksekliğini verir.</li>
-      <li><b>Pterigomandibular raphe:</b> ağız açıkken son molarların arkasında, yanakla dil arasında görülen dikey mukoza kıvrımı.</li>
-      <li><b>Oklüzal düzlem:</b> alt molarların çiğneme yüzeylerinden geçen düzlem. İğne bu düzleme paralel ilerler.</li>
-      <li><b>Lingula ve mandibular foramen:</b> ramusun iç yüzünde. Sinir buradan kemiğe girer; iğne ucu bunun hemen üstünde ve arkasında durur.</li>
-    </ul>
-  </section>
 
   <section class="panel uygulama" aria-label="Uygulama adımları">
   <h2>Uygulama (direkt teknik)</h2>
@@ -101,6 +91,18 @@ ol li, ul li { margin: 4px 0; }
     </ul>
   </details>
 
+  <section class="panel">
+    <h2>Anatomik noktalar</h2>
+    <ul>
+      <li><b>Koronoid çentik:</b> ramusun ön kenarındaki en derin nokta. Başparmakla yoklanır; giriş yüksekliğini verir.</li>
+      <li><b>Pterigomandibular raphe:</b> ağız açıkken son molarların arkasında, yanakla dil arasında görülen dikey mukoza kıvrımı.</li>
+      <li><b>Oklüzal düzlem:</b> alt molarların çiğneme yüzeylerinden geçen düzlem. İğne bu düzleme paralel ilerler.</li>
+      <li><b>Lingula ve mandibular foramen:</b> ramusun iç yüzünde. Sinir buradan kemiğe girer; iğne ucu bunun hemen üstünde ve arkasında durur.</li>
+    </ul>
+  </section>
+
+  <p class="not">3B model: <a href="https://sketchfab.com/3d-models/inferior-alveolar-nerve-block-f69b8c78e4ad4e699a4e8afb2f15a133" target="_blank" rel="noopener">Inferior Alveolar Nerve Block</a>, University of Dundee, School of Dentistry (Sketchfab). İnternet gerekir.</p>
+
   <p class="not">Doz hesabı: <a href="/dent-hesap/anestezi.html">lokal anestezi hesaplayıcısı</a>. Kaynak: Malamed SF. Handbook of Local Anesthesia. 7. baskı. Elsevier; 2020.</p>
 </div>
 
@@ -128,12 +130,84 @@ addEventListener("hashchange", adresten); goster(0, false); adresten();
 // model: Sketchfab Viewer API ile acilir, arka plan koyulastirilir; API yuklenmezse duz gomme
 (function () {
   var f = document.getElementById("sf");
+  var NOTLAR = [
+    ["Koronoid çentik", "Ramusun ön kenarındaki en derin nokta. Başparmakla yoklanır; giriş yüksekliğini verir.", [-2.06, -3.40, 0.25], [4, -14, 3.5]],
+    ["Pterigomandibular raphe", "Ağız açıkken son molarların arkasında, yanakla dil arasında görülen dikey mukoza kıvrımı.", [-1.12, -2.95, 0.68], [4, -13, 4]],
+    ["Oklüzal düzlem", "Alt molarların çiğneme yüzeylerinden geçen düzlem. İğne bu düzleme paralel ilerler.", [-1.31, -3.60, -0.14], [4, -13, 4.5]],
+    ["Lingula ve mandibular foramen", "Ramusun iç yüzünde. Sinir buradan kemiğe girer; iğne ucu bunun hemen üstünde ve arkasında durur.", [-2.0, -2.34, 0.35], [2.2, -5.2, 1.8]]
+  ];
+  var ORTU = /Mucosa|_R_Medial_Pterygoid|_R_Superior_Pharyngeal|_R_Pterygomandibular_raphe|_R_Buccinator|_Tongue|_LOW_GINGIVA/;
+  // animasyon (22 sn): 0-3 enjektor disarida, 3-6 ucu mukozaya gelir, 9-13 kemige ilerler, 13-16 1 mm geri, 19-22 aspirasyon
+  // her adim: [kamera ya da not no, baslangic sn, bitis sn (yoksa durur), hiz]; geri oynatma calismadigi icin 9. adim disaridaki ani gosterir
+  var KAM = {
+    genel: [[-11.37, -27.59, 7.8], [-1.70, -3.09, -1.56]],
+    ust: [[0.5, -8, 10], [0, -4.2, 0]],
+    piston: [[-3.6, -12.6, 1.9], [2.0, -6.4, -0.1]],
+    bukkal: [[-9, -10, 2], [-1.6, -3.4, -0.2]]
+  };
+  var ADIMLAR = [
+    ["genel", 0], ["piston", 0], [0, 0], [1, 6], ["ust", 0, 6, 1], ["ust", 6, 16, 1],
+    ["piston", 18, 22, 1], ["piston", 22], ["ust", 3], ["bukkal", 0], ["genel", 0]
+  ];
+  var hazir = null, sayac = 0;
+  // seekTo ilk denemede bazen tutmuyor: zaman tutana kadar birkac kez denenir
+  function atla(api, t, kalan, bu, sonra) {
+    api.seekTo(t, function () {
+      setTimeout(function () {
+        if (bu !== sayac) return;
+        api.getCurrentTime(function (e, s) {
+          if (Math.abs(s - t) < 0.4 || kalan <= 1) sonra(); else atla(api, t, kalan - 1, bu, sonra);
+        });
+      }, 300);
+    });
+  }
+  function adimUygula() {
+    if (!hazir) return;
+    var api = hazir, k = parseInt(document.getElementById("no").textContent, 10) - 1, a = ADIMLAR[k];
+    if (!a) return;
+    var bu = ++sayac;
+    api.pause();
+    if (typeof a[0] === "number") api.gotoAnnotation(a[0]);
+    else { api.unselectAnnotation(); api.setCameraLookAt(KAM[a[0]][0], KAM[a[0]][1], 1.2); }
+    atla(api, a[1], 6, bu, function () {
+      if (a[2] === undefined || bu !== sayac) return;
+      var hiz = a[3];
+      api.setSpeed(hiz, function () { api.play(); });
+      (function bak() {
+        if (bu !== sayac) return;
+        api.getCurrentTime(function (e, t) {
+          if (bu !== sayac) return;
+          if ((hiz > 0 && t >= a[2]) || (hiz < 0 && t <= a[2])) { api.pause(); api.setSpeed(1); }
+          else setTimeout(bak, 150);
+        });
+      })();
+    });
+  }
+  new MutationObserver(adimUygula).observe(document.getElementById("no"), { childList: true, characterData: true, subtree: true });
   function duz() { f.src = f.dataset.src; }
   if (!window.Sketchfab) return duz();
   new Sketchfab(f).init("f69b8c78e4ad4e699a4e8afb2f15a133", {
     ui_theme: "dark", dnt: 1, error: duz,
     success: function (api) {
-      api.addEventListener("viewerready", function () { api.setBackground({ color: [0.07, 0.07, 0.09] }); });
+      api.addEventListener("viewerready", function () {
+        api.setBackground({ color: [0.07, 0.07, 0.09] });
+        // sag taraf anatomik noktalari: [baslik, metin, nokta, kamera]; noktalar modelin parcalari taranarak bulundu
+        NOTLAR.forEach(function (n) { api.createAnnotationFromWorldPosition(n[2], n[3], n[2], n[0], n[1]); });
+        // 4. not secilince foramen gorulsun diye yumusak dokular gizlenir, baska not secilince geri gelir
+        api.getNodeMap(function (e, nodes) {
+          if (e) return;
+          var gizle = Object.keys(nodes).map(function (k) { return nodes[k]; })
+            .filter(function (n) { return n.type === "Geometry" && ORTU.test(n.name); })
+            .map(function (n) { return n.instanceID; });
+          var gizli = false;
+          api.addEventListener("annotationSelect", function (i) {
+            var g = i === 3; if (g === gizli) return; gizli = g;
+            gizle.forEach(function (id) { g ? api.hide(id) : api.show(id); });
+          });
+        });
+        // adimlar: model hazir olunca secili adim uygulanir, sonra her adim degisiminde
+        hazir = api; setTimeout(adimUygula, 800);
+      });
     }
   });
 })();
