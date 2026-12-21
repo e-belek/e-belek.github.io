@@ -23,6 +23,7 @@
 main { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
 main h1 { font-size: clamp(28px, 6vw, 38px); }
 .giris { margin: 8px 0 20px; color: var(--soluk); font-size: var(--k3); }
+.model-not { margin: 0 0 10px; color: var(--soluk); font-size: var(--k3); }
 .model { position: relative; aspect-ratio: 4 / 3; border: 3px solid var(--cizgi); border-radius: 16px; overflow: hidden; box-shadow: 4px 4px 0 var(--golge); background: var(--sahne); }
 .model iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .yigin { display: grid; gap: 14px; margin-top: 18px; }
@@ -187,7 +188,7 @@ addEventListener("hashchange", adresten); goster(0, false); adresten();
   function duz() { f.src = f.dataset.src; }
   if (!window.Sketchfab) return duz();
   new Sketchfab(f).init("f69b8c78e4ad4e699a4e8afb2f15a133", {
-    ui_theme: "dark", dnt: 1, error: duz,
+    ui_theme: "dark", dnt: 1, ui_hint: 0, error: duz,
     success: function (api) {
       api.addEventListener("viewerready", function () {
         api.setBackground({ color: [0.07, 0.07, 0.09] });
