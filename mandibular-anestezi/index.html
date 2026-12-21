@@ -50,9 +50,10 @@ ol li, ul li { margin: 4px 0; }
 <p class="giris">Alt çenenin bir yarısında dişler, kemik, alt dudak ve çene ucu uyuşur. İğnenin ucu, sinirin mandibular foramene girdiği yerin hemen üstünde, pterigomandibular aralıkta durdurulur.</p>
 
 <div class="model">
-  <iframe title="Inferior Alveolar Nerve Block (University of Dundee)" src="https://sketchfab.com/models/f69b8c78e4ad4e699a4e8afb2f15a133/embed?ui_theme=dark&amp;dnt=1" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen loading="lazy"></iframe>
+  <iframe id="sf" title="Inferior Alveolar Nerve Block (University of Dundee)" data-src="https://sketchfab.com/models/f69b8c78e4ad4e699a4e8afb2f15a133/embed?ui_theme=dark&amp;dnt=1" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen loading="lazy"></iframe>
 </div>
-<p class="not">3B model: <a href="https://sketchfab.com/3d-models/inferior-alveolar-nerve-block-f69b8c78e4ad4e699a4e8afb2f15a133" target="_blank" rel="noopener">Inferior Alveolar Nerve Block</a>, University of Dundee, School of Dentistry (Sketchfab). Model Sketchfab oynatıcısıyla gösterilir; internet gerekir.</p>
+<p class="not">Model oynat düğmesiyle açılır ve uygulamayı animasyonla gösterir. Sürüklenerek döndürülür, yakınlaştırılıp uzaklaştırılır.</p>
+<p class="not">3B model: <a href="https://sketchfab.com/3d-models/inferior-alveolar-nerve-block-f69b8c78e4ad4e699a4e8afb2f15a133" target="_blank" rel="noopener">Inferior Alveolar Nerve Block</a>, University of Dundee, School of Dentistry (Sketchfab). İnternet gerekir.</p>
 
 <div class="yigin">
   <section class="panel">
@@ -121,6 +122,21 @@ geri.onclick = () => goster(n - 1, true); ileri.onclick = () => goster(n + 1, tr
 addEventListener("keydown", e => { if (e.target.closest("input, textarea")) return; if (e.key === "ArrowLeft") goster(n - 1, true); if (e.key === "ArrowRight") goster(n + 1, true); });
 const adresten = () => { const m = location.hash.match(/^#adim-(\d+)$/); if (m) goster(+m[1] - 1, false); };
 addEventListener("hashchange", adresten); goster(0, false); adresten();
+</script>
+<script src="https://static.sketchfab.com/api/sketchfab-viewer-1.12.1.js"></script>
+<script>
+// model: Sketchfab Viewer API ile acilir, arka plan koyulastirilir; API yuklenmezse duz gomme
+(function () {
+  var f = document.getElementById("sf");
+  function duz() { f.src = f.dataset.src; }
+  if (!window.Sketchfab) return duz();
+  new Sketchfab(f).init("f69b8c78e4ad4e699a4e8afb2f15a133", {
+    ui_theme: "dark", dnt: 1, error: duz,
+    success: function (api) {
+      api.addEventListener("viewerready", function () { api.setBackground({ color: [0.07, 0.07, 0.09] }); });
+    }
+  });
+})();
 </script>
 </body>
 </html>
