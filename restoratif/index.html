@@ -13,13 +13,13 @@
 <meta property="og:url" content="https://e-belek.github.io/restoratif/">
 <meta property="og:image" content="https://e-belek.github.io/restoratif/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%23b9e66a' stroke='%23141414' stroke-width='2'/%3E%3Ctext x='12' y='16.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='12' letter-spacing='-.6' fill='%23141414'%3Eeb%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%23ffa3cf' stroke='%23141414' stroke-width='2'/%3E%3Ctext x='12' y='16.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='12' letter-spacing='-.6' fill='%23141414'%3Eeb%3C/text%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/simge-180.png">
 <link rel="stylesheet" href="/ortak/tasarim.css">
 <script src="/ortak/tema.js"></script>
 <style>
 /* yalniz bu sitenin yerlesimi; gorunum /ortak/tasarim.css icinde */
-:root { --kimlik: var(--fistik); }
+:root { --kimlik: var(--pembe); }
 main { max-width: 760px; margin: 0 auto; padding: 28px 20px 40px; }
 main h1 { font-size: clamp(28px, 6vw, 38px); }
 .giris { margin: 8px 0 20px; color: var(--soluk); font-size: var(--k3); }
@@ -164,6 +164,19 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
         <tr><td>Sıkı</td><td>Ekskavatöre direnç gösterir, kaldırmak için güç gerekir.</td></tr>
         <tr><td>Sert</td><td>Yalnız frezle kaldırılır; sond üzerinde kayar ve ses çıkarır.</td></tr>
       </table></div>
+    </details>
+    <details class="panel kart"><summary>Kalsiyum hidroksit (Dycal)</summary>
+      <p>Pulpaya en yakın dentine ince bir taban olarak konur. Konup konmayacağına sorumlu hekim karar verir.</p>
+      <ol>
+        <li>Kavite yıkanır, nemli kalacak şekilde hafifçe kurutulur.</li>
+        <li>Baz ve katalizör patı karıştırma kâğıdına eşit boyda sıkılır.</li>
+        <li>Patlar renk tek düze olana kadar yaklaşık 10 saniye karıştırılır.</li>
+        <li>Karışım uçlu (Dycal) aplikatörle yalnız pulpaya en yakın noktaya ince bir tabaka olarak konur.</li>
+        <li>Mine, kavite kenarları ve adezivin bağlanacağı çevre dentin boş bırakılır. Taşan kısım sertleşmeden temizlenir.</li>
+        <li>Ağızda yaklaşık 2–3 dakikada sertleşir. Süre için üretici talimatı geçerlidir.</li>
+        <li>Üstü CİS ile örtülür, kompozit CİS'in üstüne yapılır.</li>
+      </ol>
+      <p class="not">Kalsiyum hidroksit dişe bağlanmaz, zamanla çözünür ve dayanımı düşüktür. Bu yüzden kalın konmaz, üstü örtülmeden asit ve kompozit uygulanmaz.</p>
     </details>
     <details class="panel kart"><summary>Pulpa açılırsa</summary>
       <ul>
@@ -492,10 +505,10 @@ const DERIN = {
     madde: ["Kenarlar ve mine-dentin sınırı temiz.", "Taban sert dentin, sond kayıyor."] },
   derin: { ad: "Seçici temizleme",
     metin: "Kenarlar ve mine-dentin sınırı sert dentine kadar temizlenir. Pulpa üstünde deri kıvamında ya da sıkı dentin bırakılır. Tek seansta kalıcı restorasyon yapılır.",
-    madde: ["Çevrede 2–3 mm genişlikte sert dentin var, adeziv buraya bağlanır.", "Pulpa üstünde bırakılan dentin deri kıvamında ya da sıkı.", "Gerekirse pulpa üstüne kalsiyum silikat ya da CİS taban konur; kararı sorumlu hekim verir.", "Restorasyonun kenarları sızdırmaz; bırakılan çürük ancak böyle durur."] },
+    madde: ["Çevrede 2–3 mm genişlikte sert dentin var, adeziv buraya bağlanır.", "Pulpa üstünde bırakılan dentin deri kıvamında ya da sıkı.", "Gerekirse pulpa üstüne kalsiyum hidroksit (Dycal), kalsiyum silikat ya da CİS taban konur; kararı sorumlu hekim verir.", "Restorasyonun kenarları sızdırmaz; bırakılan çürük ancak böyle durur."] },
   cokDerin: { ad: "Seçici temizleme, pulpa üstünde yumuşak dentin",
     metin: "Lezyon pulpaya ulaşmış görünüyorsa pulpa üstündeki yumuşak dentin de bırakılır; pulpa açılmaz. Kenarlar yine sert dentine kadar temizlenir. Bu derinlikte her adımda sorumlu hekim bilgilendirilir.",
-    madde: ["Kenarlar sert dentin, pulpa üstü yumuşak dentin.", "Pulpa üstü kalsiyum silikat ya da CİS ile örtülür.", "Restorasyonun kenarları sızdırmaz.", "Kontrol ve vitalite takibi planlanır."] }
+    madde: ["Kenarlar sert dentin, pulpa üstü yumuşak dentin.", "Pulpa üstü kalsiyum hidroksit (Dycal), kalsiyum silikat ya da CİS ile örtülür.", "Restorasyonun kenarları sızdırmaz.", "Kontrol ve vitalite takibi planlanır."] }
 };
 const d = { agri: "yok", derinlik: "derin" };
 function derinCiz() {
