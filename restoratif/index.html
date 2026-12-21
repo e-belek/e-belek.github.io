@@ -184,7 +184,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
         <li>Hekime haber vermeye gitmeden önce açılan bölge steril pamuk peletle örtülür. Bölge açık bırakılmaz.</li>
         <li>İzolasyon bozulmaz; beklerken hasta ağzını kapatmaz, bölgeye tükürük bulaşmaz.</li>
         <li>Açılan bölge hava ile kurutulmaz, sondla yoklanmaz.</li>
-        <li>Sorumlu hekim çağrılır. Kaplama ya da endodontik tedavi kararını sorumlu hekim verir.</li>
+        <li>Sorumlu hekim çağrılır. Pulpa kuafajı ya da endodontik tedavi kararını sorumlu hekim verir.</li>
       </ul>
     </details>
     <details class="panel kart"><summary>Sık hata</summary>
@@ -211,7 +211,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
       <li>Derin kavitede dentinin yerine taban; üstü kompozitle kapatılır (sandviç).</li>
       <li>Kalıcı restorasyona kadar ara restorasyon.</li>
     </ul>
-    <p class="not">Çiğneme yükü alan okluzal ve proksimal yüzeylerde kalıcı restorasyon olarak kullanılmaz.</p>
+    <p class="not">Çiğneme yükü alan oklüzal ve proksimal yüzeylerde kalıcı restorasyon olarak kullanılmaz.</p>
   </div>
   <div class="secim" id="c-tur" role="group" aria-label="CİS türü" style="margin-top:14px"></div>
   <div class="panel" id="c-icerik" style="margin-top:14px" aria-live="polite"></div>
@@ -219,9 +219,9 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
     <h2>Sık hata</h2>
     <ul>
       <li>Matlaşmaya başlamış materyali yerleştirmek: dişe bağlanmaz.</li>
-      <li>Koşullandırıcıdan sonra dentini kurutmak.</li>
+      <li>Koşullandırıcıdan sonra dentini kurutmak: bağlanma zayıflar, hassasiyet olur.</li>
       <li>Geleneksel CİS'i ilk prizde korumasız bırakmak: nem alırsa yüzey tebeşirleşir, kurursa çatlar.</li>
-      <li>Geleneksel CİS'te bitirmeyi kuru ve hemen yapmak.</li>
+      <li>Geleneksel CİS'te bitirmeyi kuru ve hemen yapmak: yüzey ısınır, çatlar ve kenar bozulur.</li>
     </ul>
   </div>
   <p class="panel uyari">Süreler tipik değerlerdir. Ürünün kullanma talimatında farklı bir süre yazıyorsa o geçerlidir.</p>
@@ -263,7 +263,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
     <details class="panel kart"><summary>Black sınıfları</summary>
       <div class="tablo-sar"><table>
         <tr><th>Sınıf</th><th>Yer</th></tr>
-        <tr><td class="sayi">I</td><td>Pit ve fissürler (okluzal, bukkal ve palatinal çukurlar)</td></tr>
+        <tr><td class="sayi">I</td><td>Pit ve fissürler (oklüzal, bukkal ve palatinal çukurlar)</td></tr>
         <tr><td class="sayi">II</td><td>Arka dişlerin proksimal yüzleri</td></tr>
         <tr><td class="sayi">III</td><td>Ön dişlerin proksimal yüzleri, kesici köşe sağlam</td></tr>
         <tr><td class="sayi">IV</td><td>Ön dişlerin proksimal yüzleri, kesici köşe dahil</td></tr>
@@ -318,10 +318,10 @@ const ADIMLAR = [
   { ad: "Endikasyon ve hazırlık", maddeler: [
     "Çürük klinik ve radyografik olarak doğrulandı, restorasyon kararı verildi",
     "Renk, diş nemliyken ve izolasyondan önce seçildi",
-    "Okluzal temaslar artikülasyon kâğıdıyla işaretlendi",
+    "Oklüzal temaslar artikülasyon kâğıdıyla işaretlendi",
     "Gerekiyorsa anestezi yapıldı" ] },
   { ad: "İzolasyon", maddeler: [
-    "Rubber dam ya da pamuk rulo ve tükürük emici yerinde",
+    "Rubber dam (lastik örtü) ya da pamuk rulo ve tükürük emici yerinde",
     "Çalışma alanı kuru, diş eti kanaması kontrol altında" ] },
   { ad: "Kavite", maddeler: [
     "Çürük dentin temizlendi, mine-dentin sınırı temiz",
@@ -340,7 +340,7 @@ const ADIMLAR = [
     { m: "Palatinal duvar için parmak desteği hazır", sinif: ["IV"] } ] },
   { ad: "Matriks", sinif: ["I"], not: "Sınıf I kavitede çoğunlukla matriks gerekmez. Kavite bukkal ya da palatinal yüze uzanıyorsa o duvar için bant kullanılır." },
   { ad: "Matriks", sinif: ["V"], not: "Sınıf V kavitede çoğunlukla matriks gerekmez. Nem kontrolü için diş eti kenarına retraksiyon ipi kullanılabilir." },
-  { ad: "Asit", not: "Self-etch sistemde dentine asit uygulanmaz, bu adımda yalnız mine asitlenir.", maddeler: [
+  { ad: "Asit", not: "Self-etch (kendinden asitli) sistemde dentine asit uygulanmaz, bu adımda yalnız mine asitlenir.", maddeler: [
     "Asit önce mineye uygulandı: %35–37 fosforik asit, 15–30 sn",
     "Dentine uygulandıysa 15 sn'yi geçmedi",
     "En az 15 sn yıkandı",
@@ -435,7 +435,7 @@ const MATRIKS = {
     ipucu: ["Önce bant palatinalden parmakla desteklenip ince bir palatinal duvar kurulur, sonra proksimal ve labial tamamlanır.", "Kesici kenarın boyu komşu ve simetrik dişe göre ayarlanır.", "Labial yüzde mine kenarına yapılan bizotaj, rengin geçişini yumuşatır."] },
   "V": { ad: "Matriks gerekmez", kama: "Yok",
     neden: "Kavite tek yüzeydedir. Asıl sorun diş eti kenarında nem ve kontur kontrolüdür.",
-    ipucu: ["Diş eti kenarı için retraksiyon ipi kullanılır.", "Kompozit gingival ve okluzal olmak üzere iki tabakada yerleştirilir.", "Kontur el aletiyle verilir, taşkınlık ışınlamadan önce alınır."] }
+    ipucu: ["Diş eti kenarı için retraksiyon ipi kullanılır.", "Kompozit gingival ve oklüzal olmak üzere iki tabakada yerleştirilir.", "Kontur el aletiyle verilir, taşkınlık ışınlamadan önce alınır."] }
 };
 const m = { sinif: "II", kutu: "tek", komsu: "var" };
 function matriksCiz() {
@@ -558,9 +558,9 @@ const HATALAR = [
   { k: "matriks", ad: "Açık ya da gevşek kontakt", neden: ["Bant burnisher ile bastırılmadı", "Kama dişleri yeterince ayırmadı", "Bandın kalınlığı kamayla telafi edilmedi"],
     cozum: ["Kama sıkı yerleştirilir ve bant temas bölgesinde burnisher ile komşu dişe doğru bastırılır", "İlk tabaka ışınlanırken bant el aletiyle komşu dişe doğru bastırılır", "Kontakt açık kaldıysa polisajla kapanmaz: proksimal duvar yeniden kurulur"] },
   { k: "matriks", ad: "Marjinal sırt yüksek ya da alçak", neden: ["Bant sırtı fazla aşıyor, referans kayboldu", "Komşu dişin sırtına bakılmadı"],
-    cozum: ["Sırt komşu dişin sırtıyla aynı seviyede bitirilir", "Okluzal embraşür yuvarlatılır, keskin bırakılmaz: ip takılır, sırt kırılır"] },
+    cozum: ["Sırt komşu dişin sırtıyla aynı seviyede bitirilir", "Oklüzal embraşür yuvarlatılır, keskin bırakılmaz: ip takılır, sırt kırılır"] },
   { k: "adeziv", ad: "İşlem sonrası hassasiyet", neden: ["Dentin fazla asitlendi ya da aşırı kurutuldu", "Adeziv ovalanmadı ya da çözücü uçurulmadı", "Kalın tabaka tek seferde ışınlandı", "Restorasyon yüksek kaldı"],
-    cozum: ["Dentin nemli ve parlak bırakılır", "Adeziv yaklaşık 20 sn ovalanır, hava ile inceltilir", "2 mm tabaka kuralına uyulur", "Oklüzyon kâğıtla kontrol edilmeden hasta gönderilmez"] },
+    cozum: ["Dentin nemli ve parlak bırakılır", "Adeziv yaklaşık 20 sn ovalanır, hava ile inceltilir", "2 mm tabaka kuralına uyulur", "Oklüzyon artikülasyon kâğıdıyla kontrol edilmeden hasta gönderilmez"] },
   { k: "adeziv", ad: "Tükürük ya da kan bulaşması", neden: ["İzolasyon yetersiz", "Diş eti kanaması kontrol edilmeden asite geçildi", "Hasta ağzını kapattı"],
     cozum: ["Asitten sonra bulaştıysa: yıkanır, kurutulur, 5–10 sn yeniden asitlenir", "Işınlanmış adezivin üstüne bulaştıysa: yıkanır, kurutulur, adeziv yeniden uygulanır", "Kanayan diş etinde önce kanama durdurulur, sonra matrikse geçilir"] },
   { k: "adeziv", ad: "Kenarda beyaz çizgi ya da aralık", neden: ["Mine kenarı asitlenmedi", "Desteksiz mine bırakıldı", "Bitirme frezi kuru ve yüksek basınçla kullanıldı"],
