@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radyoloji - Klinik el kitabı</title>
+<meta name="description" content="Ağız, diş ve çene radyolojisi ve ağız hastalıklarında ilk muayene, mukoza lezyonları, çene eklemi, radyografi seçimi, ışından korunma, periapikal, bite-wing ve panoramik çekim, görüntü hataları, okuma sırası, çürük ve lezyon tanımlama, konik ışınlı BT: adımlar, durulacak yerler, kaynaklar.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Diş için açık araçlar">
+<meta property="og:title" content="Radyoloji - Klinik el kitabı">
+<meta property="og:description" content="İlk muayene, mukoza ve çene eklemi muayenesi, radyografi seçimi, çekim ve okuma: adımlar, durulacak yerler, sayılar ve kaynaklar.">
+<meta property="og:url" content="https://e-belek.github.io/klinik/radyoloji.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%23ffae57' stroke='%23141414' stroke-width='2'/%3E%3Ctext x='12' y='16.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='12' letter-spacing='-.6' fill='%23141414'%3Eeb%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/simge-180.png">
+<link rel="stylesheet" href="/ortak/tasarim.css">
+<script src="/ortak/tema.js"></script>
+<link rel="stylesheet" href="klinik.css">
+</head>
+<body>
+
+<header class="serit"><a class="ev" href="/" aria-label="Ana sayfa">eb</a><a class="site" href="/klinik/">klinik</a>
+  <nav aria-label="Site"><a href="/klinik/">Bölümler</a><a href="radyoloji.html" aria-current="page">Radyoloji</a></nav>
+  <button class="tema-dugme" onclick="tema()">tema</button></header>
+
+<main>
+  <h1>Radyoloji</h1>
+  <p class="giris">Ağız, diş ve çene radyolojisi ile ağız hastalıkları: ilk muayene, mukoza ve TME muayenesi, radyografi seçimi, çekim ve okuma. Sıra klinikteki sıradır. Köşeli ayraçtaki sayı sayfa sonundaki kaynağı gösterir.</p>
+
+  <div class="arac">
+    <input id="suz" type="search" placeholder="Bu bölümde ara" aria-label="Bu bölümde ara" autocomplete="off">
+    <button class="dugme ikincil kucuk" id="hepsi" aria-pressed="false">Ayrıntıları aç</button>
+  </div>
+  <nav class="icindekiler" id="icindekiler" aria-label="İşlemler"></nav>
+
+  <div class="yigin">
+
+  <!-- 1 -->
+  <article class="panel islem" id="ilk-muayene">
+    <h2>İlk muayene ve tanı sırası</h2>
+    <ol class="sira">
+      <li><span><b>Primer şikayet:</b> hastanın kendi sözüyle yazılır.</span></li>
+      <li><span><b>Şikayetin hikayesi:</b> ne zaman başladı, nerede, nasıl bir ağrı, ne kadar sürüyor, ne artırıyor, ne azaltıyor.</span></li>
+      <li><span><b>Tıbbi anamnez:</b> hastalıklar, kullanılan ilaçlar, alerji, gebelik, baş ve boyun bölgesine radyoterapi.</span></li>
+      <li><span><b>Dental anamnez:</b> önceki tedaviler, travma, daha önce çekilmiş radyografiler.</span></li>
+      <li><span><b>Ağız dışı muayene:</b> yüzde asimetri ve şişlik, lenf bezleri, <a href="#cene-eklemi">TME</a>, ağız açıklığı.</span></li>
+      <li><span><b>Yumuşak dokular:</b> dudak, yanak, dilin sırtı ve yanları, ağız tabanı, damak, diş eti. Hep aynı sırayla bakılır: <a href="#mukoza-muayene">mukoza muayenesi</a>.</span></li>
+      <li><span><b>Dişler ve diş eti:</b> çürük, dolgu, eksik diş, mobilite, cep. Gerekirse perküsyon, palpasyon, pulpa testi.</span></li>
+      <li><span><b>Ön tanı yazılır.</b> Radyografinin hangi soruyu yanıtlayacağı belirlenir. Radyografi bundan sonra istenir.</span></li>
+      <li><span>Radyografi okunur, bulgular muayeneyle birleştirilir. Tanı ve ayırıcı tanı yazılır.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> 3 haftada iyileşmeyen yara; nedeni bulunamayan kitle; nedeni bulunamayan parestezi; hızla büyüyen şişlik; trismus (ağız açıklığında kısıtlılık). Şişlik göze, boyna ya da ağız tabanına yayılıyorsa hemen klinik sorumlusu çağrılır.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Radyografi muayenenin yerine geçmez. Anamnez alınmadan ve muayene yapılmadan radyografi seçilmez. [4] [7]</li>
+        <li>Hastanın eski radyografileri bulunur ve önce onlara bakılır. Yeni radyografi ancak eksik kalan soru için istenir. [4]</li>
+        <li>Ağrı sorulurken hastaya yanıt önerilmez. "Soğukta mı ağrıyor" yerine "ne zaman ağrıyor" diye sorulur.</li>
+        <li>Nedeni açıklanamayan ve 3 haftadan uzun süren ağız yarası bekletilmez: <a href="#tehlike">tehlike işaretleri</a>. [17]</li>
+        <li>2 haftada iyileşmeyen yara klinik sorumlusuna gösterilir ve biyopsi düşünülür; 3 hafta sevk ölçütüdür, beklenecek süre değildir.</li>
+        <li>Anamnez, vital bulgular ve muayene düzeni: <a href="her-klinikte.html#anamnez">her klinikte, anamnez</a> ve <a href="her-klinikte.html#muayene">muayene</a>.</li>
+        <li>Pulpa testleri ve tanı terimleri: <a href="endodonti.html#tani">endodonti, tanı</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [4] [7] [17]</p>
+    </details>
+  </article>
+
+  <!-- 2 -->
+  <article class="panel islem" id="mukoza-muayene">
+    <h2>Ağız mukozası muayenesi</h2>
+    <ol class="sira">
+      <li><span>Hareketli protez çıkarılır. İyi ışık, iki ayna ve spanç (gazlı bez) hazırlanır.</span></li>
+      <li><span><b>Yüz ve boyun:</b> asimetri ve deri gözlenir. Boyun lenf bezleri iki yandan palpe edilir.</span></li>
+      <li><span><b>Dudaklar:</b> önce dışı, sonra dudak dışa çevrilerek içi.</span></li>
+      <li><span><b>Yanaklar:</b> dudak köşesinden arkaya, sağ ve sol. Yanak aynayla gerilir.</span></li>
+      <li><span><b>Diş eti ve alveol kretleri:</b> bukkal ve lingual.</span></li>
+      <li><span><b>Dil:</b> sırtına bakılır. Ucu spançla tutulur, yana çekilir: sağ ve sol kenar arkaya dek görülür. Sonra alt yüzü.</span></li>
+      <li><span><b>Ağız tabanı:</b> dil kaldırtılır. Bir parmak ağız içinde, öbür el çene altında, iki elle palpe edilir.</span></li>
+      <li><span><b>Damak ve yutak:</b> sert damak, yumuşak damak, bademcik bölgesi.</span></li>
+      <li><span>Görülen her değişiklik palpe edilir: kıvam, hassasiyet, alttaki dokuya yapışıklık.</span></li>
+      <li><span>Bulgu tarif edilerek yazılır. Normal muayene de "normal" diye yazılır.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> nedeni açıklanamayan her yara, leke, şişlik. Tanı adı aranmaz; önce görülen tarif edilir. <a href="#tehlike">Tehlike işaretleri</a>.</p>
+    <details><summary>Ayrıntı: lezyon nasıl tarif edilir</summary>
+      <div class="tablo-sar"><table>
+        <tr><th>Özellik</th><th>Ne yazılır</th></tr>
+        <tr><td>Yer</td><td>Bölge, taraf, komşu diş</td></tr>
+        <tr><td>Boyut</td><td>İki yönde, milimetreyle</td></tr>
+        <tr><td>Sayı ve dağılım</td><td>Tek, çok; tek yanlı, iki yanlı</td></tr>
+        <tr><td>Renk</td><td>Beyaz, kırmızı, kırmızı-beyaz, kahverengi-siyah, mavi-mor</td></tr>
+        <tr><td>Temel biçim</td><td>Düz leke (makül); kabarık plak ya da papül; vezikül (içi sıvı dolu kabarcık) ya da bül; yüzey kaybı (erozyon, ülser); kitle (nodül)</td></tr>
+        <tr><td>Yüzey</td><td>Düz, pürüzlü, siğilimsi, ülserli</td></tr>
+        <tr><td>Sınır</td><td>Belirgin, silik; düzgün, düzensiz</td></tr>
+        <tr><td>Kıvam</td><td>Yumuşak, lastik kıvamında, sert</td></tr>
+        <tr><td>Taban</td><td>Saplı, geniş tabanlı; alttaki dokuya yapışık ya da oynak</td></tr>
+        <tr><td>Silinme</td><td>Spançla silinir, silinmez</td></tr>
+        <tr><td>Semptom ve süre</td><td>Ağrı, yanma, kanama; ne zamandır var, büyüyor mu, nüks ediyor mu</td></tr>
+      </table></div>
+      <ul>
+        <li>Dilin yan kenarları ve ağız tabanı özenle görülür. Ağız kanseri en çok bu bölgelerde çıkar ve bu bölgeler dil çekilmeden görünmez. [16]</li>
+        <li>Mavi-mor lezyona camla bastırılır: solarsa içi kandır (damar kaynaklıdır). [16]</li>
+        <li>Takip edilecek lezyon ölçülür, tarihiyle yazılır. Fotoğraf hastanın onamıyla ve kurumun kuralına göre çekilir.</li>
+        <li>Hasta ve çalışan konumu: <a href="her-klinikte.html#pozisyon">her klinikte, çalışma konumu</a>. Muayene düzeni: <a href="her-klinikte.html#muayene">her klinikte, muayene</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [16]</p>
+    </details>
+  </article>
+
+  <!-- 3 -->
+  <article class="panel islem" id="mukoza-lezyon">
+    <h2>Sık görülen mukoza lezyonları</h2>
+    <p>Lezyonlar görünüme göre gruplanmıştır. Tabloya uymayan ya da 3 haftada iyileşmeyen lezyon bekletilmez. [17]</p>
+    <p><b>Aynı gün gösterilir:</b></p>
+    <ul>
+      <li>Kadifemsi kırmızı, sınırlı yama (eritroplaki).</li>
+      <li>Kenarı kabarık ve sert, iyileşmeyen tek ülser.</li>
+      <li>Büyüyen, sınırı düzensiz, rengi alacalı ya da kabaran leke.</li>
+      <li>Nedeni olmayan, alttaki dokuya yapışık, sert, büyüyen kitle.</li>
+    </ul>
+    <p>Öbür lezyonlar için aşağıdan görünüme uyan grup açılır.</p>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> tanı adı konamayan her lezyon; nedeni kaldırıldığı hâlde iyileşmeyen yara; silinmeyen beyaz ya da kırmızı yama. İlaç öğrenci kararıyla başlanmaz.</p>
+    <details><summary>Beyaz lezyonlar</summary>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Lezyon</th><th>Ayırıcı özellik</th><th>İlk yaklaşım</th></tr>
+        <tr><td>Kandidiyaz (pamukçuk)</td><td>Spançla silinir; altı kırmızıdır.</td><td>Neden aranır: antibiyotik, steroid sprey, kserostomi (ağız kuruluğu), protez, bağışıklık. Antifungal.</td></tr>
+        <tr><td>Friksiyonel keratoz, linea alba</td><td>İrrite eden kenarın karşısında ya da ısırma hizasında. Silinmez.</td><td>Neden kaldırılır, yeniden bakılır.</td></tr>
+        <tr><td>Lökoödem</td><td>İki yanakta gri-beyaz, buğulu. Yanak gerilince kaybolur.</td><td>Tedavi gerekmez.</td></tr>
+        <tr><td>Liken planus</td><td>İki yanlı, çoğu kez yanağın arkasında, ağ biçiminde beyaz çizgiler. Kırmızı ve yaralı alanlar eşlik edebilir.</td><td>Klinik sorumlusuna gösterilir; takip edilir.</td></tr>
+        <tr><td>Lökoplaki</td><td>Silinmeyen beyaz plak; başka bir tanıya uymaz.</td><td>Biyopsi için gösterilir.</td></tr>
+      </table></div>
+    </details>
+    <details><summary>Kırmızı lezyonlar</summary>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Lezyon</th><th>Ayırıcı özellik</th><th>İlk yaklaşım</th></tr>
+        <tr><td>Protez stomatiti</td><td>Protezin örttüğü damakta kırmızılık. Çoğu kez ağrısız.</td><td>Protez gece çıkarılır ve temizlenir. Antifungal.</td></tr>
+        <tr><td>Coğrafi dil</td><td>Dil sırtında beyaz kenarlı kırmızı adalar. Günler içinde yer değiştirir.</td><td>Tedavi gerekmez; hasta bilgilendirilir.</td></tr>
+        <tr><td>Angüler keilit</td><td>Dudak köşelerinde kırmızı çatlak, çoğu kez iki yanlı.</td><td>Neden aranır: kandida, azalmış vertikal boyut, kansızlık.</td></tr>
+        <tr><td>Eritroplaki</td><td>Kadifemsi kırmızı, sınırlı yama; başka bir tanıya uymaz.</td><td>Aynı gün gösterilir; biyopsi.</td></tr>
+      </table></div>
+    </details>
+    <details><summary>Yaralar (ülser)</summary>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Lezyon</th><th>Ayırıcı özellik</th><th>İlk yaklaşım</th></tr>
+        <tr><td>Travmatik ülser</td><td>Nedeni yanındadır: keskin diş, protez kenarı, ısırma, yanık.</td><td>Neden kaldırılır; iyileşme takip edilir.</td></tr>
+        <tr><td>Rekürren aft</td><td>Yuvarlak, sarı-gri tabanlı, kırmızı haleli. Oynak mukozadadır. Nüks eder.</td><td>Semptoma yönelik tedavi. Sık nüks ediyorsa sistemik neden araştırılır.</td></tr>
+        <tr><td>Herpes</td><td>Küme hâlinde küçük veziküller, patlayınca küçük yaralar. Rekürren herpes dudak kenarında ya da sert damak ve diş etindedir.</td><td>Destek tedavisi. İlaç kararı klinik sorumlusunundur.</td></tr>
+        <tr><td>İyileşmeyen tek ülser</td><td>Kenarı kabarık ve sert. Ağrısız olabilir.</td><td>Kanser şüphesi: aynı gün gösterilir.</td></tr>
+      </table></div>
+    </details>
+    <details><summary>Renkli (pigmente) lezyonlar</summary>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Lezyon</th><th>Ayırıcı özellik</th><th>İlk yaklaşım</th></tr>
+        <tr><td>Amalgam dövmesi</td><td>Dolgunun ya da çekim yerinin yanında gri-mavi düz leke. Radyografide metal parçacık görülebilir.</td><td>Radyografi çekilir. Şüphe varsa biyopsi.</td></tr>
+        <tr><td>Fizyolojik pigmentasyon</td><td>Diş etinde iki yanlı, simetrik kahverengi bant.</td><td>Tedavi gerekmez.</td></tr>
+        <tr><td>Melanotik makül</td><td>Tek, küçük, düz, sınırı belirgin kahverengi leke.</td><td>Klinik sorumlusuna gösterilir.</td></tr>
+        <tr><td>Varis, hemanjiyom</td><td>Mavi-mor. Camla bastırınca solar.</td><td>Tedavi çoğu kez gerekmez. Cerrahiden önce bilinmelidir.</td></tr>
+        <tr><td>Değişen pigmente lezyon</td><td>Büyüyen, sınırı düzensiz, rengi alacalı ya da kabaran leke.</td><td>Melanom şüphesi: aynı gün gösterilir.</td></tr>
+      </table></div>
+    </details>
+    <details><summary>Şişlikler</summary>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Lezyon</th><th>Ayırıcı özellik</th><th>İlk yaklaşım</th></tr>
+        <tr><td>İrritasyon fibromu</td><td>Yanakta ya da dil kenarında, ısırma hizasında; pembe, sıkı, düzgün.</td><td>Neden kaldırılır; cerrahi olarak çıkarılır.</td></tr>
+        <tr><td>Mukosel</td><td>Alt dudağın içinde mavimsi, yumuşak, boyutu değişen kabarcık.</td><td>Cerrahi olarak çıkarılır.</td></tr>
+        <tr><td>Piyojenik granülom, epulis</td><td>Diş etinde kırmızı, kolay kanayan kitle.</td><td>İrritasyon (diş taşı, taşkın dolgu) kaldırılır; cerrahi olarak çıkarılır.</td></tr>
+        <tr><td>Papillom</td><td>Saplı, yüzeyi parmak biçiminde çıkıntılı, beyaz ya da pembe.</td><td>Cerrahi olarak çıkarılır.</td></tr>
+        <tr><td>Torus</td><td>Sert damağın ortasında ya da alt çenenin lingualinde, kemik sertliğinde, yavaş büyür.</td><td>Tedavi gerekmez. Proteze engelse cerrahi.</td></tr>
+        <tr><td>Fistül ağzı, apse</td><td>Bir dişin kökü hizasında; bastırınca püy (irin) gelir.</td><td>Kaynak diş bulunur.</td></tr>
+        <tr><td>Sert, yapışık, büyüyen kitle</td><td>Nedeni yok; alttaki dokuya yapışık.</td><td>Aynı gün gösterilir.</td></tr>
+      </table></div>
+    </details>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li><b>Lökoplaki</b> bir dışlama tanısıdır: kanser riski taşımayan bilinen başka hastalıklar dışlandıktan sonra, riski şüpheli beyaz plağa verilen addır. [21]</li>
+        <li>Kanserleşme riski taşıyan ağız hastalıklarının başlıcaları: lökoplaki, eritroplaki, proliferatif verrüköz lökoplaki, ağız liken planusu, likenoid lezyonlar, ağız submuköz fibrozisi. Liste bunlarla sınırlı değildir. [21]</li>
+        <li>Kırmızı ya da kırmızı-beyaz karışık yama, yalnız beyaz yamadan daha çok şüphe uyandırır. [17] [21]</li>
+        <li>Küçük tip aft 1 cm'yi geçmez, 10–14 günde iz bırakmadan iyileşir. Daha büyük, daha uzun süren ya da iz bırakan yara klinik sorumlusuna gösterilir. [16]</li>
+        <li>Aft oynak mukozadadır (yanak, dudak içi, dil altı). Rekürren ağız içi herpes kemiğe yapışık mukozadadır (sert damak, diş eti). [16]</li>
+        <li>Antifungal seçimi ve dozu: <a href="/dent-hesap/antifungal.html">dent-hesap, antifungal</a>.</li>
+        <li>Biyopsi: <a href="cerrahi.html#biyopsi">cerrahi, biyopsi</a>. Diş kaynaklı apse ve fistül: <a href="endodonti.html#tani">endodonti, tanı</a>. Protez kaynaklı irritasyon: <a href="protez.html">protez</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [16] [17] [21]</p>
+    </details>
+  </article>
+
+  <!-- 4 -->
+  <article class="panel islem" id="tehlike">
+    <h2>Tehlike işaretleri ve yönlendirme</h2>
+    <p>İngiltere'nin ulusal kılavuzunda ağız kanseri şüphesi için iki yol vardır: [17]</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Bulgu</th><th>Ölçüt</th><th>Yol</th></tr>
+      <tr><td>Ağızda yara</td><td>Nedeni açıklanamıyor ve 3 haftadan uzun sürüyor</td><td>Doğrudan kanser şüphesi yoluyla sevk. Tanı 28 gün içinde konur ya da kanser dışlanır.</td></tr>
+      <tr><td>Boyunda kitle</td><td>Kalıcı ve nedeni açıklanamıyor</td><td>Doğrudan kanser şüphesi yoluyla sevk. Tanı 28 gün içinde konur ya da kanser dışlanır.</td></tr>
+      <tr><td>Dudakta ya da ağız içinde kitle</td><td>Her kitle</td><td>2 hafta içinde diş hekimi değerlendirmesi. Bulgu ağız kanseriyle uyumlu bulunursa kanser şüphesi yoluyla sevk edilir.</td></tr>
+      <tr><td>Ağızda kırmızı ya da kırmızı-beyaz yama</td><td>Eritroplaki ya da eritrolökoplaki ile uyumlu</td><td>2 hafta içinde diş hekimi değerlendirmesi. Bulgu doğrulanırsa kanser şüphesi yoluyla sevk edilir.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>İrritasyon nedeni varsa kaldırılır: keskin diş kenarı, vuran protez.</span></li>
+      <li><span>Lezyon ölçülür, tarif edilir, tarihiyle yazılır.</span></li>
+      <li><span>Aynı gün klinik sorumlusuna gösterilir.</span></li>
+      <li><span>Yeniden bakma günü yazılır. Lezyon 3 haftayı geçtiyse beklenmez.</span></li>
+      <li><span>Hastaya neden yönlendirildiği açık bir dille söylenir. Randevunun alınıp alınmadığı takip edilir.</span></li>
+    </ol>
+    <p class="dur"><b>Aynı gün klinik sorumlusuna gösterilir:</b> tablodaki her bulgu. Gargara ya da antibiyotik verilip beklenmez.</p>
+    <details><summary>Ayrıntı: şüpheyi artıran öbür bulgular</summary>
+      <ul>
+        <li>Yaranın kenarında ya da tabanında sertlik; alttaki dokuya yapışıklık. [16]</li>
+        <li>Periodontal nedeni olmayan diş mobilitesi; iyileşmeyen çekim yeri. [16]</li>
+        <li>Dudakta, çenede ya da dilde nedeni bulunamayan parestezi. [16]</li>
+        <li>Dil hareketinde kısıtlılık, disfaji (yutma güçlüğü), tek yanlı kulak ağrısı. [16]</li>
+        <li>Nedeni bulunamayan kanama. [16]</li>
+        <li>Riski artıranlar: tütün, alkol; dudak için güneş. Risk etkeni olmayan hastada da kanser görülür. [16]</li>
+        <li>Erken lezyon çoğu kez ağrısızdır. Ağrı olmaması güven vermez. [16]</li>
+        <li>Süre sınırları ve iki yol İngiltere'nin ulusal kılavuzundan alınmıştır. Kılavuz bu yolları "düşünülür" diye önerir. Yönlendirme yolu ve süresi kurumun ve ülkenin kuralına göre işler. [17]</li>
+        <li>Lezyonun tarifi: <a href="#mukoza-muayene">mukoza muayenesi</a>. Biyopsi: <a href="cerrahi.html#biyopsi">cerrahi, biyopsi</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [16] [17]</p>
+    </details>
+  </article>
+
+  <!-- 5 -->
+  <article class="panel islem" id="cene-eklemi">
+    <h2>TME ve çiğneme kasları</h2>
+    <ol class="sira">
+      <li><span><b>Sorulur:</b> ağrı nerede (çene, şakak, kulak önü); çiğnerken ya da ağız açarken değişiyor mu; ses var mı; çene kilitlendi mi; baş ağrısı, bruksizm (diş sıkma).</span></li>
+      <li><span>Hasta ağrıyan yeri parmağıyla gösterir.</span></li>
+      <li><span><b>Açılma yolu:</b> önden izlenir. Düz mü, sapıp düzeliyor mu, bir yana mı kayıyor.</span></li>
+      <li><span><b>Ağız açıklığı:</b> üst ve alt santral kesicinin kesici kenarları arası cetvelle ölçülür. Üç ölçüm: ağrısız açma, yardımsız en geniş açma, parmakla yardımlı açma.</span></li>
+      <li><span>Ölçüme overbite (alt kesicinin örtülen bölümü) eklenir.</span></li>
+      <li><span><b>Ses:</b> parmaklar kulağın önünde, açma, kapama ve yan hareketlerde dinlenir. Klik tek ve kısadır; krepitasyon sürtünme sesidir.</span></li>
+      <li><span><b>Palpasyon:</b> temporal kas, masseter kası, eklemin dış yüzü. Sorulur: "Bu, bildiğiniz ağrı mı?"</span></li>
+      <li><span>Diş kaynaklı ağrı dışlanır: çürük, çatlak, perküsyon.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 340 166" role="img" aria-label="Solda ağız açıklığı ölçümü: üst ve alt santral kesicilerin kesici kenarları arası. Sağda önden üç açılma yolu, oklar açılma yönünde: düz, sapıp orta hatta dönen, bir yana kayıp dönmeyen">
+        <g fill="var(--panel)" stroke="currentColor" stroke-width="2">
+          <path transform="translate(47,54)" d="M-9,-28 Q0,-37 9,-28 C11,-19 12,-10 12,-3 Q12,0 9,0 H-9 Q-12,0 -12,-3 C-12,-10 -11,-19 -9,-28Z"/><path transform="translate(71,54)" d="M-9,-28 Q0,-37 9,-28 C11,-19 12,-10 12,-3 Q12,0 9,0 H-9 Q-12,0 -12,-3 C-12,-10 -11,-19 -9,-28Z"/>
+          <path transform="translate(51,108)" d="M-6,0 H6 Q8,0 8,3 C8,12 6,19 5,25 Q0,32 -5,25 C-6,19 -8,12 -8,3 Q-8,0 -6,0Z"/><path transform="translate(67,108)" d="M-6,0 H6 Q8,0 8,3 C8,12 6,19 5,25 Q0,32 -5,25 C-6,19 -8,12 -8,3 Q-8,0 -6,0Z"/>
+        </g>
+        <path d="M88,54 H104 M96,54 V108 M80,108 H104" fill="none" stroke="var(--kimlik)" stroke-width="3"/>
+        <text x="59" y="14" text-anchor="middle">üst kesiciler</text>
+        <text x="59" y="154" text-anchor="middle">alt kesiciler</text>
+        <text x="106" y="85">açıklık</text>
+        <g stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 4"><line x1="178" y1="28" x2="178" y2="126"/><line x1="236" y1="28" x2="236" y2="126"/><line x1="300" y1="28" x2="300" y2="126"/></g>
+        <g fill="none" stroke="var(--kimlik)" stroke-width="3.5">
+          <path d="M178,30 V114"/>
+          <path d="M236,30 C236,52 253,58 251,76 C249,94 236,96 236,114"/>
+          <path d="M300,30 C300,60 313,86 317,112"/>
+        </g>
+        <g fill="var(--kimlik)"><path d="M178,125 l-6,-12 h12z"/><path d="M236,125 l-6,-12 h12z"/><path transform="translate(319,124) rotate(-9)" d="M0,0 l-6,-12 h12z"/></g>
+        <g fill="currentColor"><circle cx="178" cy="30" r="3.5"/><circle cx="236" cy="30" r="3.5"/><circle cx="300" cy="30" r="3.5"/></g>
+        <g text-anchor="middle">
+          <text x="240" y="14">açılma yolu, önden</text>
+          <text x="178" y="142">düz</text><text x="234" y="142">düzelen</text><text x="303" y="142">düzelmeyen</text>
+          <text x="234" y="156">sapma</text><text x="303" y="156">sapma</text>
+        </g>
+      </svg>
+      <figcaption>Açıklık kesici kenarlar arasında ölçülür, overbite eklenir. Nokta kapalı konumdur; kesik çizgi orta hattır.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> ağız birden açılmaz olduysa; açıklık giderek azalıyorsa; şişlik, sıcaklık, eritem (kızarıklık), parestezi ya da kas güçsüzlüğü varsa (bunlar TME bozukluğuna uymaz). <b>Hemen çağrılır:</b> ağız açık kalmış, kapanmıyorsa.</p>
+    <details><summary>Ayrıntı: sık tanılar ve ilk yaklaşım</summary>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Tanı</th><th>Bulgu</th><th>İlk yaklaşım</th></tr>
+        <tr><td>Kas ağrısı (miyalji)</td><td>Çenede ya da şakakta, çene hareketiyle değişen ağrı. Kasa basınca bildik ağrı çıkar.</td><td>Bilgilendirme, çene egzersizi, germe.</td></tr>
+        <tr><td>Eklem ağrısı (artralji)</td><td>Kulak önünde ağrı. Ekleme basınca ya da harekette bildik ağrı çıkar.</td><td>Bilgilendirme, çene egzersizi.</td></tr>
+        <tr><td>TME bozukluğuna bağlı baş ağrısı</td><td>Şakakta, çene hareketiyle değişen baş ağrısı.</td><td>Kas ve eklem ağrısı gibi ele alınır.</td></tr>
+        <tr><td>Redüksiyonlu disk deplasmanı</td><td>Açma ve kapamada klik.</td><td>Ağrı ve kısıtlılık yoksa bilgilendirme.</td></tr>
+        <tr><td>Redüksiyonsuz disk deplasmanı, kısıtlı</td><td>Kilitlenme hikayesi. Yardımlı açma 40 mm'den az.</td><td>Klinik sorumlusuna gösterilir.</td></tr>
+        <tr><td>Dejeneratif eklem hastalığı</td><td>Krepitasyon.</td><td>Kemik değişikliği için görüntüleme düşünülür.</td></tr>
+        <tr><td>Sublüksasyon</td><td>Ağız geniş açıkken takılır; hasta ancak kendi yaptığı bir hareketle kapatır.</td><td>Geniş açmaktan kaçınması anlatılır.</td></tr>
+      </table></div>
+      <ul>
+        <li>DC/TMD (temporomandibular bozukluklar için tanı ölçütleri) 12 sık tanı sayar: artralji, miyalji ve üç alt tipi, dört disk deplasmanı, dejeneratif eklem hastalığı, sublüksasyon, TME bozukluğuna bağlı baş ağrısı. [18]</li>
+        <li>Kısıtlı açılma için sınır 40 mm'dir; ölçüye overbite eklenir. [18]</li>
+        <li>Kas palpasyonu 1 kg basınçla 2 saniye yapılır. Yayılan ağrıyı görmek için basınç 5 saniye sürdürülür. [18]</li>
+        <li>Eklem sesi için hastanın son 30 gündeki hikayesi de sayılır. [18]</li>
+        <li>Üç aydan uzun süren ağrıda güçlü biçimde önerilenler: bilgilendirme ve güvence, ev egzersizi ve germe, gözetimli çene ve duruş egzersizi, bilişsel davranışçı tedavi, elle yapılan fizik tedavi teknikleri. [19]</li>
+        <li>Aynı kılavuz, dişleri ya da oklüzyonu kalıcı değiştiren plağın yapılmamasını güçlü biçimde önerir; geri dönüşlü oklüzal plağın yapılmamasını ise koşullu olarak önerir. Plak kararı klinik sorumlusunundur. [19]</li>
+        <li><b>Görüntüleme:</b> ilk radyografi panoramiktir, kaba kemik bozukluğunu gösterir. Kemik yapılar için KIBT (konik ışınlı bilgisayarlı tomografi), disk için MR (manyetik rezonans) istenir. Eklem içi düzensizlik sıktır; işlevi kısıtlamıyorsa görüntüleme gerekmez. [4]</li>
+        <li>Enfeksiyona bağlı trismus: <a href="cerrahi.html#enfeksiyon">cerrahi, enfeksiyon</a>. Ağrı kesici dozu: <a href="/dent-hesap/akesici.html">dent-hesap</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [4] [18] [19]</p>
+    </details>
+  </article>
+
+  <!-- 6 -->
+  <article class="panel islem" id="agiz-kurulugu">
+    <h2>Kserostomi ve tükürük bezleri</h2>
+    <ol class="sira">
+      <li><span><b>Sorulur:</b> ağız çoğu zaman kuru mu; yemek yerken kuruyor mu; kuru yiyeceği yutmak için su gerekiyor mu; disfaji var mı.</span></li>
+      <li><span><b>Neden aranır:</b> kullanılan ilaçlar, baş ve boyun bölgesine radyoterapi, sistemik hastalık, göz kuruluğu.</span></li>
+      <li><span><b>Bakılır:</b> ayna yanağa ya da dile yapışıyor mu; tükürük köpüklü mü; ağız tabanında tükürük birikiyor mu.</span></li>
+      <li><span>Dil sırtı düzleşmiş ya da derin çatlaklı mı; damak cam gibi parlak mı; diş boyunlarında çürük var mı.</span></li>
+      <li><span><b>Bezler palpe edilir:</b> parotis ve submandibular bez. Şişlik, sertlik, ağrı. Bez sıvazlanır, kanal ağzından gelen tükürüğe bakılır.</span></li>
+      <li><span>Çürük riski yüksek sayılır; koruyucu program yapılır.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> tek yanlı, sert ya da büyüyen bez şişliği; yüz kaslarında güçsüzlük; yemekle şişen ağrılı bez; kanal ağzından püy ve ateş.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Kserostomi (ağız kuruluğu) hastanın şikayetidir. Tükürük azlığı (hiposalivasyon) ölçülen bulgudur. Şikayeti olan her hastada tükürük az değildir. [20]</li>
+        <li>Tükürük azlığı ölçütü: uyarılmamış akış 0,1 mL/dk ya da altı; uyarılmış akış 0,5–0,7 mL/dk ya da altı. Olağan değerler yaklaşık 0,3–0,4 ve 1,5–2,0 mL/dk. [20]</li>
+        <li>Ölçüm: hasta dik oturur, tükürüğünü ölçülü kaba akıtır. Yemekten en az 2 saat sonra yapılır. [20]</li>
+        <li>En sık neden ilaçlardır; sonra baş ve boyun radyoterapisi ve Sjögren sendromu gelir. [20]</li>
+        <li>Sonuçları: yaygın çürük, kandidiyaz, tat değişikliği, protez kullanmada güçlük. [20]</li>
+        <li>İlk yaklaşım: yeterli su, şekersiz sakız, irrite eden macun ve sert yiyeceklerden kaçınma, tükürük yerine geçen ürünler. İlaç değişikliği ancak ilacı yazan doktorla görüşülerek yapılır. [20]</li>
+        <li>Yemekle şişen ağrılı bez taş düşündürür. Taş radyografide radyoopak görülebilir. [1]</li>
+        <li>Florür: <a href="/dent-hesap/florur.html">dent-hesap, florür</a>. Kandidiyaz: <a href="#mukoza-lezyon">mukoza lezyonları</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [20]</p>
+    </details>
+  </article>
+
+  <!-- 7 -->
+  <article class="panel islem" id="film-secimi">
+    <h2>Hangi radyografi ne zaman</h2>
+    <p>Radyografi, yanıtlanacak bir soru varsa istenir. Tarama için ya da alışkanlıkla radyografi çekilmez. [3] [4] [7]</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Soru</th><th>İlk seçenek</th><th>Not</th></tr>
+      <tr><td>Arka dişte arayüz çürüğü</td><td>Bite-wing</td><td>Arayüz gözle ya da sondla incelenemiyorsa.</td></tr>
+      <tr><td>Ön dişte arayüz çürüğü</td><td>Periapikal</td><td>Klinikte görünmüyorsa.</td></tr>
+      <tr><td>Apeks, kanal, kök</td><td>Periapikal</td><td>Paralel teknikle. Endodontide ilk seçenek ağız içi radyografidir.</td></tr>
+      <tr><td>Periodontal kemik düzeyi</td><td>Periapikal, vertikal bite-wing</td><td>Klinikte hastalık bulunan bölgelerden.</td></tr>
+      <tr><td>Diş ve alveol travması</td><td>Periapikal</td><td>Yaralanma alveol kemiğinin ötesine geçiyorsa ağız dışı radyografi eklenir.</td></tr>
+      <tr><td>Gömülü diş, yirmi yaş dişi, sürme</td><td>Panoramik</td><td>Klinik gerekçe varsa.</td></tr>
+      <tr><td>Geniş lezyon, çene kırığı şüphesi</td><td>Panoramik</td><td>Ayrıntı için periapikal eklenir.</td></tr>
+      <tr><td>İmplant planı</td><td>Panoramik, sonra KIBT</td><td>Cerrahi plan için kesit görüntü gerekir.</td></tr>
+      <tr><td>Dişsiz hasta</td><td>Bulguya ve tedavi planına göre</td><td>Bulgu yoksa kontrol radyografisi çekilmez.</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> istenen radyografi ön tanıdaki soruyu yanıtlamayacaksa; hastanın yeni çekilmiş radyografisi varsa; gebelik ya da gebelik şüphesi varsa; KIBT gerektiği düşünülüyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Yeni hastada yaygın hastalık ya da çok sayıda eski tedavi varsa bütün ağzın periapikal serisi tercih edilir. [3]</li>
+        <li>Diş, kök ve apeks ayrıntısı ağız içi radyografide panoramikten iyi görülür. [3] [11]</li>
+        <li>Düz yüzey çürüğünde göz muayenesi yeter, radyografi gerekmez. [4]</li>
+        <li>Periodontal hastada radyografi sıklığını klinik bulgular ve tedaviye yanıt belirler. [4]</li>
+        <li>Yirmi yaş dişi ve süpernümerer diş için, klinik gerekçe yokken tarama radyografisi çekilmez. [4]</li>
+        <li>Kontrol radyografisi aralığı ve doz: <a href="#aralik-doz">radyografi aralığı ve doz</a>. Üç boyutlu görüntü: <a href="#kibt">KIBT</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [3] [4] [7] [11]</p>
+    </details>
+  </article>
+
+  <!-- 8 -->
+  <article class="panel islem" id="aralik-doz">
+    <h2>Radyografi aralığı ve doz</h2>
+    <p>Kontrol hastasında bite-wing aralığı: [3] [4]</p>
+    <div class="tablo-sar"><table>
+      <tr><th>Hasta</th><th>Aralık</th></tr>
+      <tr><td>Çocuk ve ergen, çürük var ya da risk yüksek</td><td>6–12 ay</td></tr>
+      <tr><td>Erişkin, çürük var ya da risk yüksek</td><td>6–18 ay</td></tr>
+      <tr><td>Çocuk, çürük yok ve risk düşük</td><td>12–24 ay</td></tr>
+      <tr><td>Ergen, çürük yok ve risk düşük</td><td>18–36 ay</td></tr>
+      <tr><td>Erişkin, çürük yok ve risk düşük</td><td>24–36 ay</td></tr>
+    </table></div>
+    <p class="not">Çocukta ve yüksek riskli ergende radyografi, arayüz gözle ya da sondla incelenemiyorsa çekilir.</p>
+    <p>Etkin doz: [8] [11]</p>
+    <div class="tablo-sar"><table>
+      <tr><th>Çekim</th><th>Doz (mikrosievert)</th></tr>
+      <tr><td>Ağız içi radyografi, tek</td><td>1,5'ten az</td></tr>
+      <tr><td>Panoramik</td><td>2,7–24,3</td></tr>
+      <tr><td>Sefalometrik</td><td>6'dan az</td></tr>
+      <tr><td>KIBT, yüksekliği 10 cm'den küçük alan</td><td>11–674, ortanca 61</td></tr>
+      <tr><td>KIBT, yüksekliği 10 cm'den büyük alan</td><td>30–1073, ortanca 87</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> son radyografiden bu yana tablodaki süre geçmediyse; süre geçti diye, klinik gerekçe yokken radyografi istenecekse.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Aralık takvimle değil, çürük riskiyle belirlenir. Risk her kontrolde yeniden değerlendirilir; risk düşünce aralık uzatılır. [3] [7]</li>
+        <li>Avrupa kılavuzunda erişkin için aralık: yüksek riskte 6 ay, orta riskte 1 yıl, düşük riskte yaklaşık 2 yıl. 6 aydan sık bite-wing çekilmez. [7]</li>
+        <li>Dişsiz kontrol hastasında bulgu yoksa radyografi çekilmez. [3]</li>
+        <li>Doz cihaza ve ayara göre çok değişir; KIBT'de görüntü alanı büyüdükçe artar. [8] [11]</li>
+        <li>Çocukta radyografi seçimi: <a href="pedodonti.html">pedodonti</a>. Ortodonti kayıtları: <a href="ortodonti.html">ortodonti</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [3] [4] [7] [8] [11]</p>
+    </details>
+  </article>
+
+  <!-- 9 -->
+  <article class="panel islem" id="korunma">
+    <h2>Işından korunma</h2>
+    <ol class="sira">
+      <li><span><b>Gerekçe:</b> her radyografinin yanıtlayacağı bir soru vardır. Yararı zararından büyük olmayan radyografi çekilmez.</span></li>
+      <li><span><b>En az ışın:</b> tanıya yeten en düşük doz kullanılır. Hızlı reseptör (dijital ya da F hızında film) ve doğru süre seçilir.</span></li>
+      <li><span>Işın demeti reseptörün boyutuna daraltılır (dikdörtgen kolimasyon).</span></li>
+      <li><span>Reseptör tutucuyla tutulur. Çeken kişi reseptörü de tutucuyu da elle tutmaz.</span></li>
+      <li><span>Odada hastadan başkası kalmaz.</span></li>
+      <li><span>Çeken kişi ışının yolundan çıkar: bariyerin arkasına geçer ya da tüpten en az 2 m uzaklaşır.</span></li>
+      <li><span>Çekim boyunca hasta ve ışın uyarı ışığı izlenir.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 240" role="img" aria-label="Üstten görünüm: tüp solda, yüzü tüpe dönük hasta ortada, birincil ışın sağa doğru. Çeken kişinin duracağı iki bölge ışın yönüne 90 ile 135 derece açıda ve tüpten en az 2 metre uzakta başlar">
+        <g fill="var(--kimlik)" stroke="currentColor" stroke-width="1.5">
+          <path d="M150,75.1 A90,90 0 0 0 60.7,30.7 L42.1,12.1 A112,112 0 0 1 150,39.6Z"/>
+          <path d="M150,164.9 A90,90 0 0 1 60.7,209.3 L42.1,227.9 A112,112 0 0 0 150,200.4Z"/>
+        </g>
+        <ellipse cx="160" cy="120" rx="13" ry="32" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <path d="M150,104 C162,104 169,111 169,120 C169,129 162,136 150,136 C141,136 135,131 133,125 L127,120 L133,115 C135,109 141,104 150,104Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <g stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"><line x1="150" y1="120" x2="150" y2="75"/><line x1="150" y1="120" x2="60.7" y2="30.7"/></g>
+        <rect x="56" y="104" width="32" height="32" rx="5" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <rect x="88" y="111" width="32" height="18" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <line x1="176" y1="120" x2="298" y2="120" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+        <path d="M309,120 l-12,-5 v10z" fill="currentColor"/>
+        <path d="M72,137 V209 M68,143 L72,137 L76,143 M68,203 L72,209 L76,203" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="50" y="124" text-anchor="end">tüp</text>
+        <text x="180" y="146">hasta</text>
+        <text x="194" y="111">birincil ışın</text>
+        <text x="158" y="50">çeken kişi burada</text>
+        <text x="158" y="194">ya da burada</text>
+        <text x="155" y="84">90°</text><text x="92" y="80" text-anchor="end">135°</text>
+        <text x="79" y="168" font-weight="800">en az 2 m</text>
+      </svg>
+      <figcaption>Üstten görünüm, ölçekli değildir. Turuncu bölgeler çeken kişinin durabileceği yerlerdir. Bariyer varsa arkasına geçilir.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> hasta <a href="#gebe-onluk">gebeyse</a>; hasta reseptörü tutamıyorsa ya da çocuğun tutulması gerekiyorsa. <b>Hemen çağrılır:</b> ışın uyarısı sönmüyorsa ya da cihaz beklenmeyen biçimde çalışıyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Korunmanın üç ilkesi: gerekçelendirme, en iyileme (optimizasyon), doz sınırı. Doz sınırı çalışanlar ve halk içindir; hastanın tanı radyografisine uygulanmaz. [9]</li>
+        <li><b>ALARA:</b> doz, akla uygun en düşük düzeyde tutulur. <b>ALADA:</b> doz, tanıya yeten en düşük düzeyde tutulur. [3] [10]</li>
+        <li>Dikdörtgen kolimasyon dozu yuvarlak koniye göre beş kata dek azaltır. [3]</li>
+        <li>Işın kaynağı (tüpün içindeki odak) ile cilt arasındaki uzaklık en az 20 cm olur; 20–40 cm uygundur, uzun olan daha iyidir. Bu uzaklığı koninin boyu sağlar. [3] [7]</li>
+        <li>Avrupa kılavuzuna göre haftada 100 ağız içi ya da 50 panoramik radyografiden az çekilen bir klinikte 1,5 m'den uzak durmak çalışanın yıllık dozunu 1 mSv (milisievert) altında tutar; ulusal kurallar çoğunlukla 2–3 m ister. [7]</li>
+        <li>Çeken kişi ışın yönüne 90°–135° açıda durur. Bu bölgeye en az saçılan ışın gelir. [1]</li>
+        <li>Refakatçinin hastayı ya da tutucuyu tutması gerekiyorsa refakatçiye koruyucu giydirilir. [3]</li>
+        <li>Gebe çalışan dozimetre takar. [3]</li>
+        <li>Önlük, tiroid koruyucu ve gebe hasta: <a href="#gebe-onluk">gebe hasta, önlük ve tiroid koruyucu</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [3] [7] [9] [10]</p>
+    </details>
+  </article>
+
+  <!-- 10 -->
+  <article class="panel islem" id="gebe-onluk">
+    <h2>Gebe hasta, önlük ve tiroid koruyucu</h2>
+    <p>İki kılavuz ailesi ayrı şeyler söyler. Klinikte kurumun protokolü ve yürürlükteki mevzuat geçerlidir.</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Konu</th><th>Avrupa kılavuzu</th><th>Amerikan kılavuzları</th></tr>
+      <tr><td>Gebelikte radyografi</td><td>Klinik gerekçesi varsa çekilir. Seçim ölçütleri değişmez.</td><td>Karın ve fetüs için koruyucu gerekmez.</td></tr>
+      <tr><td>Kurşun önlük</td><td>Olağan kullanımını destekleyen kanıt yoktur.</td><td>Hiçbir diş radyografisinde gerekmez.</td></tr>
+      <tr><td>Tiroid koruyucu, ağız içi radyografi</td><td>Tiroid birincil ışının içinde ya da çok yakınındaysa kullanılır.</td><td>Gerekmez.</td></tr>
+      <tr><td>Tiroid koruyucu, panoramik</td><td>Uygun değildir; ışını keser.</td><td>Gerekmez.</td></tr>
+    </table></div>
+    <p class="dur"><b>Çekimden önce klinik sorumlusuna gösterilir:</b> gebe ya da gebelik şüphesi olan her hasta. Radyografinin gerekçesi kayda yazılır.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Diş radyografisinde fetüse ulaşan doz çok düşüktür. Avrupa kılavuzu, gebelikte önlüğe gerek olmadığını, bazı ülkelerde önlüğün hastayı rahatlatmak için sürdürüldüğünü yazar. [7]</li>
+        <li>Avrupa kılavuzuna göre dikdörtgen kolimasyon tiroidi, tiroid koruyucuya yakın düzeyde korur. [7]</li>
+        <li>Amerikan kılavuzları 2023'ten beri karın, üreme organları, fetüs ve tiroid için koruyucuyu hiçbir diş radyografisinde önermez; koruyucunun ışını kesip radyografinin yinelenmesine yol açabildiğini belirtir. [5] [6]</li>
+        <li>Koruyucu kullanılıyorsa ışın yoluna girmeyecek biçimde yerleştirilir. Önlük katlanmaz; asılır ya da düz serilir. [3]</li>
+        <li>Gebe hastada tedavi zamanlaması ve ilaç: <a href="/dent-hesap/gebelik.html">dent-hesap, gebelik</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [3] [5] [6] [7]</p>
+    </details>
+  </article>
+
+  <!-- 11 -->
+  <article class="panel islem" id="paralel">
+    <h2>Periapikal: paralel teknik</h2>
+    <ol class="sira">
+      <li><span>Hasta dik oturtulur. Gözlük, hareketli protez ve bölgedeki takılar çıkarılır.</span></li>
+      <li><span>Reseptör tutucuya takılır. Işına hassas yüzü dişe bakar.</span></li>
+      <li><span>Reseptör dişin uzun eksenine paralel yerleştirilir. Paralel durabilmesi için dişten uzağa konur: üstte damağın ortasına, altta dilin yanına.</span></li>
+      <li><span>Hasta ısırma bloğunu ısırır.</span></li>
+      <li><span>Koni tutucunun halkasına hizalanır. Işın dişe ve reseptöre dik gelir.</span></li>
+      <li><span>Koninin ucu yüze yaklaştırılır.</span></li>
+      <li><span>Süre seçilir. Hastaya kıpırdamaması söylenir, çekim yapılır.</span></li>
+      <li><span>Görüntüye bakılır: dişin tamamı, apeks ve çevresindeki kemik görünmelidir.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 214" role="img" aria-label="Paralel teknik, yandan görünüm, üst kesici: reseptör ağız içinde dişin uzun eksenine paralel durur, tutucunun halkasına hizalanan koniden çıkan ışın dişe ve reseptöre 90 derece gelir">
+        <path d="M150,50 C152,80 140,120 148,146 Q155,160 164,148 C170,130 166,100 170,82 Q174,74 178,84 C178,100 180,112 183,124 L207,133 C216,112 224,72 312,64 V50Z" fill="currentColor" fill-opacity=".13"/>
+        <path d="M150,50 C152,80 140,120 148,146 Q155,160 164,148 C170,130 166,100 170,82 Q174,74 178,84 C178,100 180,112 183,124 L207,133 C216,112 224,72 312,64" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <g transform="translate(180,170) rotate(20)">
+          <path d="M-86,6 H55" stroke="currentColor" stroke-width="3" fill="none"/>
+          <rect x="-12" y="1" width="67" height="9" rx="2" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+          <path d="M-13,-44 C-13,-68 -8,-91 -4,-97 Q0,-103 4,-97 C9,-90 13,-68 13,-44 Q0,-31 -13,-44Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/><path d="M-13,-44 C-17,-34 -14,-15 -3,-1 Q0,2 3,-1 C4,-12 5,-20 9,-27 C13,-32 14,-38 13,-44 Q0,-31 -13,-44Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+          <line x1="0" y1="12" x2="0" y2="-116" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <rect x="-172" y="-76" width="36" height="52" rx="5" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+          <rect x="-136" y="-68" width="46" height="36" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+          <rect x="-90" y="-82" width="6" height="90" rx="3" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+          <line x1="-84" y1="-50" x2="43" y2="-50" stroke="var(--kimlik)" stroke-width="3.5"/>
+          <path d="M54,-50 l-12,-6 v12z" fill="var(--kimlik)"/>
+          <path d="M0,-59 H9 V-50 M45,-57 V-62 H55" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <rect x="54" y="-114" width="5" height="126" fill="currentColor"/>
+        </g>
+        <text x="38" y="28" text-anchor="middle">tüp</text>
+        <text x="88" y="44" text-anchor="middle">koni</text>
+        <text x="113" y="122">ışın</text>
+        <text x="219" y="42" text-anchor="middle">diş ekseni</text>
+        <text x="263" y="154">reseptör</text>
+        <text x="268" y="122" font-weight="800">90°</text>
+        <text x="296" y="84" text-anchor="middle">damak</text>
+        <text x="130" y="184" text-anchor="middle">tutucu</text>
+      </svg>
+      <figcaption>Yandan görünüm, üst ön diş. Reseptör dişin eksenine paraleldir; ışın ikisine de dik gelir.</figcaption>
+    </figure>
+    <p class="dur"><b>Radyografi yinelenmeden klinik sorumlusuna gösterilir:</b> apeks görünmüyorsa; görüntünün bir bölümü boşsa; hasta tutucuya dayanamıyorsa (öğürme refleksi, dar damak, sığ ağız tabanı).</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Paralel teknikte bozulma en azdır ve aynı görüntü sonraki kontrolde yeniden elde edilebilir. Işını hizalayan tutucuyla birlikte kullanılır. [1] [7]</li>
+        <li>Reseptör dişten uzaklaştığı için görüntü büyür. Bunu azaltmak için uzun koni kullanılır. [1] Uzun koni cilt dozunu da azaltır. [3] [7]</li>
+        <li>Tutucu, ışının reseptörü ıskalamasını (kon gölgesi, cone cut) da önler. [3]</li>
+        <li>Erişkinde ön dişlere dar (1 numara), arka dişlere standart (2 numara) reseptör kullanılır. Ön dişte reseptör dik, arka dişte yatay durur. [1]</li>
+        <li>Öğürme refleksi olan hastaya derin solumaya odaklanması söylenir. Yetmezse reseptör damağa değmeyecek biçimde oklüzal düzleme yatık konur ve açıortay tekniğiyle çekilir. [2]</li>
+        <li>Üst üste binen kökleri ayırmak için tüpün kaydırılması ve rubber dam (lastik örtü) altında çekim: <a href="endodonti.html#radyografi">endodonti, radyografi</a>.</li>
+      </ul>
+      <h3>İyi bir periapikal radyografide</h3>
+      <ul>
+        <li>Kron, kökün tamamı ve apeksin ötesinde 2–3 mm kemik vardır. [7]</li>
+        <li>Diş uzamamış ve kısalmamıştır.</li>
+        <li>Arayüzler açıktır.</li>
+        <li>Görüntü net, ne çok açık ne çok koyudur.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [3] [7]</p>
+    </details>
+  </article>
+
+  <!-- 12 -->
+  <article class="panel islem" id="aciortay">
+    <h2>Periapikal: açıortay tekniği</h2>
+    <p>Paralel teknik uygulanamadığında kullanılır: dar damak, sığ ağız tabanı, tutucuya dayanamayan hasta. Bozulma daha çoktur. [1] [2]</p>
+    <ol class="sira">
+      <li><span>Baş ayarlanır: çekilen çenenin oklüzal düzlemi yere paralel durur.</span></li>
+      <li><span>Reseptör dişin kronuna dayandırılır. Kenarı kesici kenarı ya da tüberkül tepesini biraz aşar.</span></li>
+      <li><span>Dişin uzun ekseni ile reseptör arasındaki açı gözle ikiye bölünür. Bu çizgi açıortaydır.</span></li>
+      <li><span><b>Vertikal açı:</b> ışın açıortaya dik yönlendirilir.</span></li>
+      <li><span><b>Horizontal açı:</b> ışın dişlerin arayüzlerinden geçecek yönde tutulur.</span></li>
+      <li><span>Koni reseptörü ortalar. Çekim yapılır.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 222" role="img" aria-label="Açıortay tekniği, yandan görünüm, üst kesici: reseptör dişin kronuna dayanır, kenarı kesici kenarı biraz aşar ve dişle açı yapar; ışın, diş ekseni ile reseptör arasındaki açının ortayına dik gelir">
+        <path d="M150,66 C152,95 140,135 148,161 Q155,175 164,163 C170,145 166,115 170,97 Q174,89 178,99 C178,115 180,127 183,139 L207,148 C226,142 250,116 312,106 V66Z" fill="currentColor" fill-opacity=".13"/>
+        <path d="M150,66 C152,95 140,135 148,161 Q155,175 164,163 C170,145 166,115 170,97 Q174,89 178,99 C178,115 180,127 183,139 L207,148 C226,142 250,116 312,106" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <g transform="translate(180,185) rotate(20)">
+          <path d="M-13,-44 C-13,-68 -8,-91 -4,-97 Q0,-103 4,-97 C9,-90 13,-68 13,-44 Q0,-31 -13,-44Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/><path d="M-13,-44 C-17,-34 -14,-15 -3,-1 Q0,2 3,-1 C4,-12 5,-20 9,-27 C13,-32 14,-38 13,-44 Q0,-31 -13,-44Z" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+          <line x1="0" y1="4.8" x2="0" y2="-116" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <line x1="0" y1="4.8" x2="54" y2="-143.7" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"/>
+          <path d="M0,-75.2 A80,80 0 0 1 51.4,-56.5 M13.2,-70 L14.6,-78 M38,-61 L42,-68" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <line x1="0" y1="4.8" x2="77" y2="-87" stroke="currentColor" stroke-width="5"/>
+          <g transform="translate(17.8,-44) rotate(20)">
+            <rect x="-190" y="-24" width="36" height="48" rx="5" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+            <rect x="-154" y="-17" width="54" height="34" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+            <line x1="-100" y1="0" x2="8" y2="0" stroke="var(--kimlik)" stroke-width="3.5"/>
+            <path d="M18,0 l-12,-6 v12z" fill="var(--kimlik)"/>
+            <path d="M-9,0 V-9 H0" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </g>
+        </g>
+        <text x="42" y="58" text-anchor="middle">tüp</text>
+        <text x="80" y="98" text-anchor="middle">koni</text>
+        <text x="112" y="120">ışın</text>
+        <text x="205" y="58" text-anchor="middle">diş ekseni</text>
+        <text x="284" y="58" text-anchor="middle">açıortay</text>
+        <text x="256" y="172">reseptör</text>
+      </svg>
+      <figcaption>Yandan görünüm, üst ön diş. Kalın kesik çizgi açıortaydır, iki yanındaki açılar eşittir. Işın açıortaya dik gelir.</figcaption>
+    </figure>
+    <figure class="sema">
+      <svg viewBox="0 0 320 172" role="img" aria-label="Vertikal açı hatası, üst kesicinin görüntüsü: doğru açıda gerçek boyda; vertikal açı az ise uzamış; vertikal açı fazla ise kısalmış">
+        <g stroke="currentColor" stroke-width="1.2" stroke-dasharray="4 4"><line x1="10" y1="45" x2="310" y2="45"/><line x1="10" y1="131" x2="310" y2="131"/></g>
+        <g transform="translate(55,130) scale(.85)"><path d="M-13,-44 C-13,-68 -8,-91 -4,-97 Q0,-103 4,-97 C9,-90 13,-68 13,-44 Q0,-31 -13,-44Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M-13,-44 C-17,-34 -14,-15 -3,-1 Q0,2 3,-1 C4,-12 5,-20 9,-27 C13,-32 14,-38 13,-44 Q0,-31 -13,-44Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></g>
+        <g transform="translate(160,130) scale(.85,1.19)"><path d="M-13,-44 C-13,-68 -8,-91 -4,-97 Q0,-103 4,-97 C9,-90 13,-68 13,-44 Q0,-31 -13,-44Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M-13,-44 C-17,-34 -14,-15 -3,-1 Q0,2 3,-1 C4,-12 5,-20 9,-27 C13,-32 14,-38 13,-44 Q0,-31 -13,-44Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></g>
+        <g transform="translate(265,130) scale(.85,.55)"><path d="M-13,-44 C-13,-68 -8,-91 -4,-97 Q0,-103 4,-97 C9,-90 13,-68 13,-44 Q0,-31 -13,-44Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M-13,-44 C-17,-34 -14,-15 -3,-1 Q0,2 3,-1 C4,-12 5,-20 9,-27 C13,-32 14,-38 13,-44 Q0,-31 -13,-44Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></g>
+        <g text-anchor="middle">
+          <text x="55" y="150">doğru açı</text><text x="160" y="150">açı az</text><text x="265" y="150">açı fazla</text>
+          <text x="55" y="165" font-weight="800">gerçek boy</text><text x="160" y="165" font-weight="800">uzama</text><text x="265" y="165" font-weight="800">kısalma</text>
+        </g>
+      </svg>
+      <figcaption>Kesik çizgiler dişin gerçek boyudur. Turuncu dişlerin boyu yanlıştır.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> ikinci çekimde de diş uzamış ya da kısalmışsa; ölçüm gereken bir radyografi (çalışma boyu, kemik düzeyi) açıortay tekniğiyle çekilecekse.</p>
+    <details><summary>Ayrıntı: başlangıç vertikal açıları</summary>
+      <div class="tablo-sar"><table>
+        <tr><th>Diş</th><th class="sayi">Üst çene</th><th class="sayi">Alt çene</th></tr>
+        <tr><td>Kesiciler</td><td class="sayi">+40°</td><td class="sayi">−15°</td></tr>
+        <tr><td>Kanin</td><td class="sayi">+45°</td><td class="sayi">−20°</td></tr>
+        <tr><td>Premolarlar</td><td class="sayi">+30°</td><td class="sayi">−10°</td></tr>
+        <tr><td>Molarlar</td><td class="sayi">+20°</td><td class="sayi">−5°</td></tr>
+      </table></div>
+      <p class="not">Artı: koni yukarıdan aşağı bakar. Eksi: koni aşağıdan yukarı bakar. Oklüzal düzlem yere paralelken geçerlidir. [1]</p>
+      <ul>
+        <li>Tablodaki açılar başlangıç değeridir. Damak yüksekse açı azaltılır, sığsa artırılır.</li>
+        <li>Vertikal açı az olursa görüntü uzar, fazla olursa kısalır. [1] [2]</li>
+        <li>Horizontal açı yanlışsa komşu dişler üst üste biner. [1]</li>
+        <li>Reseptör bükülürse görüntü yer yer uzar. Reseptör düz tutulur.</li>
+        <li>Reseptör bu teknikte de tutucuyla ya da ısırma bloğuyla tutulur. [3]</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [3]</p>
+    </details>
+  </article>
+
+  <!-- 13 -->
+  <article class="panel islem" id="bite-wing">
+    <h2>Bite-wing</h2>
+    <ol class="sira">
+      <li><span>Reseptöre ısırma kanadı takılır ya da bite-wing tutucusu kullanılır.</span></li>
+      <li><span>Reseptör alt dişlerin lingualine, dil ile dişlerin arasına yerleştirilir.</span></li>
+      <li><span><b>Premolar radyografisi:</b> ön kenar alt kanin ile 1. premoların temasını aşar; kaninin distal yarısı görüntüye girer. <b>Molar radyografisi:</b> son sürmüş moların distali görüntüye girer.</span></li>
+      <li><span>Hasta kanadı yavaşça ısırır. Dişler tam kapanır.</span></li>
+      <li><span>Horizontal açı: ışın arayüzlerden geçer. Vertikal açı: koni hafifçe aşağı bakar (+5° ile +10°).</span></li>
+      <li><span>Koni kanadı ortalar. Çekim yapılır.</span></li>
+      <li><span>Görüntüde aranır: üst ve alt dişlerin kronları, alveol kretleri, açık arayüzler.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 172" role="img" aria-label="Bite-wing şeması, dişlerin bukkal-lingual kesiti: üst ve alt molar ısırma kanadını ısırır, reseptör dişlerin lingualinde dik durur, koni bukkaldedir ve ışın hafifçe yukarıdan aşağı gelerek kanadın ortasına yönelir">
+        <g fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M150,48 Q136,44 134,8 M192,48 Q208,44 214,8"/>
+          <path d="M150,104 Q136,108 134,146 M192,104 Q204,108 206,146"/>
+        </g>
+        <g fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <path d="M150,48 Q144,60 152,74 L162,70 L171,74 L180,70 L190,74 Q198,60 192,48 Q192,22 185,10 Q180,6 177,14 L172,38 L165,14 Q161,6 157,10 Q150,22 150,48 Z"/>
+          <path d="M150,104 Q144,92 152,80 L162,84 L171,80 L180,84 L190,80 Q198,92 192,104 Q188,132 174,146 Q171,149 168,146 Q154,132 150,104 Z"/>
+        </g>
+        <rect x="146" y="75" width="74" height="4" fill="currentColor"/>
+        <rect x="220" y="30" width="7" height="94" rx="2" fill="currentColor"/>
+        <g transform="rotate(7 216 77)">
+          <g fill="var(--panel)" stroke="currentColor" stroke-width="2"><rect x="8" y="57" width="42" height="40" rx="5"/><rect x="50" y="65" width="44" height="24"/></g>
+          <path d="M94,77 H206" stroke="var(--kimlik)" stroke-width="2.5"/><g transform="translate(214,77) rotate(-90)"><path d="M0,0 L-5,-9 L5,-9 Z" fill="var(--kimlik)"/></g>
+        </g>
+        <text x="72" y="96" text-anchor="middle">koni</text><text x="8" y="118" font-weight="800">+5° ile +10°</text>
+        <path d="M228,40 H238" stroke="currentColor" stroke-width="1.2"/><text x="242" y="44">reseptör</text>
+        <path d="M212,78 L212,132 L228,132" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="231" y="136">ısırma kanadı</text>
+        <text x="126" y="18" text-anchor="end">üst molar</text><text x="126" y="150" text-anchor="end">alt molar</text>
+        <text x="60" y="166" text-anchor="middle">bukkal</text><text x="262" y="166" text-anchor="middle">lingual</text>
+      </svg>
+      <figcaption>Kesit. Işın hafifçe yukarıdan aşağı gelir, kanadın ortasına yönelir.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> ikinci çekimde de arayüzler üst üste biniyorsa; kretler görüntüye girmiyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Bite-wing, arka dişlerde gözle görülmeyen arayüz çürüğü için ilk seçenektir. [3] [4]</li>
+        <li>Işın oklüzal düzleme neredeyse paralel geldiğinden kret düzeyi bozulmadan görülür. [1]</li>
+        <li>Periodontal kemik kaybı olan hastada reseptör dik çevrilir (vertikal bite-wing): kret görüntüde kalır. [4]</li>
+        <li>Arayüzler üst üste binmişse horizontal açı yanlıştır. Koni, dişlerin temas noktalarından geçen çizgiye dik getirilir. [1]</li>
+        <li>Kanat ısırılırken reseptör arkaya kayarsa ön dişler görüntüden çıkar. Reseptör, hasta ısırana dek parmakla desteklenir; çekimden önce el çekilir.</li>
+        <li>Radyografi aralığı: <a href="#aralik-doz">radyografi aralığı ve doz</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [3] [4]</p>
+    </details>
+  </article>
+
+  <!-- 14 -->
+  <article class="panel islem" id="panoramik">
+    <h2>Panoramik</h2>
+    <ol class="sira">
+      <li><span>Küpe, kolye, toka, gözlük, işitme cihazı ve hareketli protez çıkarılır.</span></li>
+      <li><span>Hastaya anlatılır: cihaz başın çevresinde döner, çekim bitene dek kıpırdanmaz.</span></li>
+      <li><span>Hasta dik durur. Omurga düz tutulur, omuzlar düşürülür.</span></li>
+      <li><span>Kesici dişler ısırma çubuğunun oluğuna uç uca yerleştirilir.</span></li>
+      <li><span>Orta hat ışığı yüzün orta hattına getirilir.</span></li>
+      <li><span>Frankfurt düzlemi (kulak deliğinin üstü ile göz çukurunun alt kenarı) yere paralel yapılır.</span></li>
+      <li><span>Hasta dudaklarını kapatır, dilini damağa yaslar.</span></li>
+      <li><span>Çekim boyunca hasta izlenir.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 112" role="img" aria-label="Panoramikte oklüzal düzlem: çene aşağıdaysa aşırı gülen eğri, doğru konumda hafif gülen eğri, çene yukarıdaysa düz ya da ters eğri">
+        <g fill="var(--panel)" stroke="currentColor" stroke-width="2">
+          <rect x="10" y="8" width="90" height="62" rx="5"/><rect x="115" y="8" width="90" height="62" rx="5"/><rect x="220" y="8" width="90" height="62" rx="5"/>
+        </g>
+        <g fill="none" stroke="var(--kimlik)" stroke-width="7" stroke-linecap="round">
+          <path d="M22,22 Q55,84 88,22"/><path d="M127,34 Q160,54 193,34"/><path d="M232,46 Q265,30 298,46"/>
+        </g>
+        <g text-anchor="middle">
+          <text x="55" y="86">çene aşağıda</text><text x="160" y="86" font-weight="800">doğru</text><text x="265" y="86">çene yukarıda</text>
+          <text x="55" y="102">aşırı gülen</text><text x="160" y="102">hafif gülen</text><text x="265" y="102">düz ya da ters</text>
+        </g>
+      </svg>
+      <figcaption>Turuncu çizgi dişlerin oklüzal düzlemidir. Doğru konumda hafifçe gülen bir eğridir.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> hasta dik duramıyor ya da çekim boyunca hareketsiz kalamıyorsa; görüntüde ön bölge okunmuyorsa. Radyografi ikinci kez klinik sorumlusu görmeden çekilmez.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Yalnız görüntü tabakasının (odak oluğu) içindeki yapılar net çıkar. Tabakanın önündeki yapı dar, arkasındaki geniş görünür. [11]</li>
+        <li>Hayalet görüntü: yoğun bir yapının gölgesi karşı tarafa, daha yukarıya, büyümüş ve bulanık düşer. Karşı taraf alt çene köşesi ve boyun omurları hafif hayalet verir; bu olağandır. [11]</li>
+        <li>Panoramikte yatay ölçüm güvenilir değildir. Premolar bölgesinde dişler üst üste biner. [11]</li>
+        <li>Çürük ve apeks ayrıntısı için ağız içi radyografi gerekir. [3] [11]</li>
+        <li>Panoramikte tiroid koruyucu ışını keser, görüntüyü bozar. [7] [11]</li>
+        <li>Görüntü bozuksa: <a href="#panoramik-hata">panoramik, konum hataları</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [3] [7] [11]</p>
+    </details>
+  </article>
+
+  <!-- 15 -->
+  <article class="panel islem" id="panoramik-hata">
+    <h2>Panoramik: konum hataları</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Görüntüde</th><th>Neden</th><th>Düzeltme</th></tr>
+      <tr><td>Ön dişler dar ve bulanık</td><td>Hasta fazla önde.</td><td>Kesiciler oluğa yerleştirilir.</td></tr>
+      <tr><td>Ön dişler geniş ve bulanık</td><td>Hasta fazla geride.</td><td>Kesiciler oluğa yerleştirilir.</td></tr>
+      <tr><td>Arka dişler bir yanda geniş, öbür yanda dar</td><td>Baş dönük ya da orta hat kaymış.</td><td>Orta hat ışığı yüzün ortasına getirilir.</td></tr>
+      <tr><td>Aşırı gülen eğri</td><td>Çene aşağıda.</td><td>Frankfurt düzlemi yere paralel yapılır.</td></tr>
+      <tr><td>Düz ya da ters eğri; sert damak üst apekslerin üstüne düşer</td><td>Çene yukarıda.</td><td>Frankfurt düzlemi yere paralel yapılır.</td></tr>
+      <tr><td>Üst apekslerin üstünde radyolüsent bant</td><td>Dil damağa yaslanmamış.</td><td>Hastaya dilini damağa yaslaması söylenir.</td></tr>
+      <tr><td>Ortada geniş, radyoopak sütun</td><td>Boyun öne eğik; omurga gölgesi.</td><td>Hasta dik durur, omurga düz tutulur.</td></tr>
+      <tr><td>Karşı tarafta bulanık, büyük radyoopak gölge</td><td>Takı ya da protez çıkarılmamış.</td><td>Metal eşyalar çıkarılır.</td></tr>
+      <tr><td>Bulanık bölge, alt kenarda basamak</td><td>Hasta hareket etmiş.</td><td>Hasta çekimden önce bilgilendirilir.</td></tr>
+      <tr><td>Görüntünün alt bölümünde radyoopak kesik</td><td>Tiroid koruyucu ya da önlük ışın yolunda.</td><td>Koruyucu çıkarılır ya da aşağı alınır.</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> radyografi soruyu yanıtlıyorsa küçük konum hatası için yinelenmez. Yineleme kararını klinik sorumlusu verir.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Baş konumu hatası görüntüyü dikey yönden çok yatay yönde bozar; en çok ön bölgede. [11]</li>
+        <li>İyi bir panoramikte sağ ve sol molarlar aynı genişliktedir, yoğunluk her yerde aynıdır, sert damak üst apekslerin yukarısında kalır, üzerlerine düşmez. [11]</li>
+        <li>Oklüzal düzlem şeması: <a href="#panoramik">panoramik</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [7] [11]</p>
+    </details>
+  </article>
+
+  <!-- 16 -->
+  <article class="panel islem" id="hatalar">
+    <h2>Çekim ve görüntü hataları</h2>
+    <p>Ağız içi radyografiler için. Radyografi yinelenmeden önce hatanın nedeni bulunur.</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Görüntüde</th><th>Neden</th><th>Düzeltme</th></tr>
+      <tr><td>Diş uzamış</td><td>Vertikal açı az.</td><td>Vertikal açı artırılır.</td></tr>
+      <tr><td>Diş kısalmış</td><td>Vertikal açı fazla.</td><td>Vertikal açı azaltılır.</td></tr>
+      <tr><td>Komşu dişler üst üste</td><td>Horizontal açı yanlış.</td><td>Işın arayüzlerden geçirilir.</td></tr>
+      <tr><td>Bir bölüm boş (kon gölgesi)</td><td>Koni reseptörü ortalamamış.</td><td>Koni tutucunun halkasına hizalanır.</td></tr>
+      <tr><td>Apeks yok</td><td>Reseptör yeterince derine girmemiş ya da diş uzamış.</td><td>Reseptör derine yerleştirilir, vertikal açı düzeltilir.</td></tr>
+      <tr><td>Kron kesik</td><td>Reseptör kesici kenarı aşmamış.</td><td>Reseptörün kenarı kesici kenarı biraz aşar.</td></tr>
+      <tr><td>Bulanık</td><td>Hasta, tüp ya da reseptör oynamış.</td><td>Baş desteklenir, tüp durduktan sonra çekilir.</td></tr>
+      <tr><td>Çok açık renk</td><td>Işın az: süre kısa ya da koni uzakta.</td><td>Süre artırılır, koni yüze yaklaştırılır.</td></tr>
+      <tr><td>Çok koyu</td><td>Işın fazla.</td><td>Süre azaltılır.</td></tr>
+      <tr><td>Yer yer çarpık, eğri</td><td>Reseptör bükülmüş.</td><td>Reseptör düz yerleştirilir.</td></tr>
+      <tr><td>İki görüntü üst üste</td><td>Aynı reseptör iki kez ışınlanmış.</td><td>Çekilen reseptör ayrı yere konur.</td></tr>
+      <tr><td>Açık renk, üzerinde desen</td><td>Film ters yerleştirilmiş.</td><td>Işına hassas yüz dişe çevrilir.</td></tr>
+      <tr><td>Görüntü normal, sağ ile sol karışmış</td><td>Fosfor plak ters yerleştirilmiş; plak çoğu sistemde desen vermez, bazısında yuvarlak bir gölge görülür.</td><td>Plağın arka yüzündeki işaret aranır, çekim yinelenir.</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> aynı radyografi iki kez başarısız olduysa üçüncü kez çekilmez.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Her yinelenen radyografi hastaya aynı dozu bir kez daha verir. Görüntü soruyu yanıtlıyorsa küçük kusur için radyografi yinelenmez. [3] [7]</li>
+        <li>Dijital reseptör fazla ışını görüntüde gizler: görüntü iyi görünür, doz gereksiz yükselir. Süre üreticinin önerdiği en düşük ayarda tutulur. [3]</li>
+        <li>Fosfor plakta çizik ve leke radyoopak iz bırakır. Plak kenarından tutulur, ışıkta bekletilmeden taranır. [1]</li>
+        <li>Sensörün kablosu ısırılmaz, bükülmez.</li>
+        <li>Uzama ve kısalma şeması: <a href="#aciortay">açıortay tekniği</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [3] [7]</p>
+    </details>
+  </article>
+
+  <!-- 17 -->
+  <article class="panel islem" id="okuma">
+    <h2>Sistematik okuma sırası</h2>
+    <ol class="sira">
+      <li><span><b>Kimlik:</b> hasta, tarih, sağ ve sol doğrulanır.</span></li>
+      <li><span><b>Kalite:</b> bölgenin tamamı görüntüde mi, bozulma var mı. Yetersiz radyografiden tanı konmaz.</span></li>
+      <li><span>Görüntü loş ortamda, iyi bir ekranda, gerekirse büyütülerek incelenir.</span></li>
+      <li><span>Sıra hep aynıdır: önce kemik ve çevre yapılar, sonra alveol kemiği, en son dişler.</span></li>
+      <li><span><b>Kemik:</b> korteksler, trabeküler yapı, sinüs tabanı, mandibular kanal, alt çenenin alt kenarı.</span></li>
+      <li><span><b>Alveol kemiği:</b> kret düzeyi, periodontal aralık, lamina dura.</span></li>
+      <li><span><b>Dişler, tek tek:</b> sayı, kron (çürük, dolgu), pulpa odası ve kanallar, kökler, apeks.</span></li>
+      <li><span>Sağ ile sol, yeni radyografi ile eski radyografi karşılaştırılır.</span></li>
+      <li><span>Bütün bulgular yazılır. Normal olan da "normal" diye yazılır.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> beklenmeyen radyolüsent ya da radyoopak bir alan; kortekste kesinti; karşı tarafta bulunmayan bir görünüm. Radyografi yalnız istenen diş için okunup bırakılmaz.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li><b>Radyolüsent:</b> ışını az tutan, görüntüde koyu alan (boşluk, yumuşak doku, çürük). <b>Radyoopak:</b> ışını çok tutan, görüntüde açık renkli alan (mine, kemik korteksi, metal).</li>
+        <li>Her radyografide çürük, diş taşı, kemik kaybı, gelişim bozukluğu ve başka patoloji aranır; radyografi hangi nedenle çekilmiş olursa olsun. [3] [4]</li>
+        <li>Radyografi iki boyutludur: yapılar üst üste düşer. Bukkal ile lingual ayrılamaz. İkinci bir açı ya da ikinci bir radyografi gerekebilir. [1]</li>
+        <li><b>Panoramikte sıra:</b> görüntünün tamamı ve dentisyon evresi; dişler ve çevreleri; alt çenenin korteksi baştan sona; mandibular kanal; kondiller; sinüsler ve orta yüz. [11]</li>
+        <li>Panoramikte kondilin ve glenoid fossanun yalnız ileri değişiklikleri görülür. [11]</li>
+        <li>Dişler FDI (Dünya Diş Hekimleri Birliği) iki rakamlı sistemle yazılır: ilk rakam kadran (1 sağ üst, 2 sol üst, 3 sol alt, 4 sağ alt), ikinci rakam diş (1 santral kesici, 8 yirmi yaş dişi). [11]</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [3] [4] [11]</p>
+    </details>
+  </article>
+
+  <!-- 18 -->
+  <article class="panel islem" id="anatomi">
+    <h2>Normal anatomik oluşumlar</h2>
+    <p>Lezyon sanılan normal yapılar:</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Normal yapı</th><th>Neye benzer</th><th>Nasıl ayrılır</th></tr>
+      <tr><td>Mental foramen</td><td>Alt premolar apeksinde lezyon</td><td>Periodontal aralık ve lamina dura kesintisizdir. Açı değişince apeksten uzaklaşır. Diş vitaldir.</td></tr>
+      <tr><td>İnsisiv foramen</td><td>Üst santral kesicilerin arasında kist</td><td>Orta hattadır, ovaldir; sınırı silik olabilir. Açı değişince yer değiştirir.</td></tr>
+      <tr><td>Maksiller sinüs tabanı</td><td>Üst molar köklerinde lezyon</td><td>Sinüsün kenarı ince, radyoopak bir çizgidir. Köklerin lamina durası sağlamdır.</td></tr>
+      <tr><td>Submandibular fossa</td><td>Alt molarların altında lezyon</td><td>İki yanlıdır. Üstte milohyoid çizgi, altta çene kenarı ile sınırlanır; önde ve arkada sınırı belirsizdir.</td></tr>
+      <tr><td>Servikal burnout</td><td>Kök çürüğü</td><td>Mine-sement sınırı ile kret arasındadır. Kenarı belirsizdir. Klinikte çürük yoktur.</td></tr>
+      <tr><td>Beslenme kanalları</td><td>Kırık çizgisi</td><td>Alt ön bölgede, dişlerin arasında, dikey ve düzgün radyolüsent çizgilerdir. Korteksi kesmez.</td></tr>
+      <tr><td>Koronoid proses</td><td>Üst molar bölgesinde kök artığı</td><td>Tüberin üstüne düşen üçgen, radyoopak gölgedir. Ağız kapatılınca yer değiştirir.</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> normal yapı ile lezyon ayrılamıyorsa. Karşı taraf radyografisi ya da ikinci bir açı gerekebilir.</p>
+    <details><summary>Ayrıntı: üst ve alt çenede görülenler</summary>
+      <h3>Üst çene</h3>
+      <div class="tablo-sar"><table>
+        <tr><th>Yapı</th><th>Görünüm</th></tr>
+        <tr><td>Median palatal sütür</td><td>Santral kesicilerin arasında ince radyolüsent çizgi</td></tr>
+        <tr><td>İnsisiv foramen</td><td>Santral kesici köklerinin arasında oval radyolüsent alan</td></tr>
+        <tr><td>Nazal kavite ve septum</td><td>Kesici köklerinin üstünde iki radyolüsent alan, ortada radyoopak çizgi</td></tr>
+        <tr><td>Anterior nazal spina (ANS)</td><td>Orta hatta V biçimli radyoopak çıkıntı</td></tr>
+        <tr><td>Ters Y</td><td>Kanin bölgesinde burun tabanı ile sinüs ön duvarının kesişmesi</td></tr>
+        <tr><td>Maksiller sinüs</td><td>Premolar ve molar köklerinin üstünde, ince radyoopak kenarlı radyolüsent alan</td></tr>
+        <tr><td>Zigomatik proses</td><td>Birinci moların üstünde U biçimli radyoopak çizgi</td></tr>
+        <tr><td>Tüber ve hamulus</td><td>Son moların arkasında yuvarlak kemik; arkasında ince kanca</td></tr>
+      </table></div>
+      <h3>Alt çene</h3>
+      <div class="tablo-sar"><table>
+        <tr><th>Yapı</th><th>Görünüm</th></tr>
+        <tr><td>Genial tüberküller ve lingual foramen</td><td>Kesici köklerinin altında, orta hatta radyoopak halka; ortasında radyolüsent nokta</td></tr>
+        <tr><td>Mental protuberans</td><td>Kesicilerin altında, iki yana uzanan radyoopak kalın çizgi</td></tr>
+        <tr><td>Mental foramen</td><td>Premolar apekslerinin yakınında yuvarlak radyolüsent alan</td></tr>
+        <tr><td>Mandibular kanal</td><td>Molar köklerinin altında, iki ince radyoopak çizgi arasında radyolüsent bant</td></tr>
+        <tr><td>Eksternal oblik çizgi</td><td>Molarların kronları hizasında, ramustan öne inen radyoopak çizgi</td></tr>
+        <tr><td>Milohyoid çizgi</td><td>Molar köklerinin üstüne düşen, arkadan öne inen radyoopak çizgi</td></tr>
+        <tr><td>Submandibular fossa</td><td>Milohyoid çizginin altında geniş radyolüsent alan; önde ve arkada sınırı belirsiz</td></tr>
+        <tr><td>Alt çenenin alt korteksi</td><td>Alt kenarda kalın, radyoopak bant</td></tr>
+      </table></div>
+      <ul>
+        <li>Diş ve çevresi: en radyoopak doku minedir; dentin daha az radyoopaktır; pulpa radyolüsenttir. Kökün çevresinde ince radyolüsent çizgi periodontal aralık, onun dışında ince radyoopak çizgi lamina duradır. [1]</li>
+        <li>Diş biçimleri: <a href="/dis-anatomisi/">diş anatomisi</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [11]</p>
+    </details>
+  </article>
+
+  <!-- 19 -->
+  <article class="panel islem" id="curuk">
+    <h2>Çürük</h2>
+    <div class="tablo-sar"><table>
+      <tr><th>Sınıf</th><th>Radyolüsensin ulaştığı yer</th></tr>
+      <tr><td>E1</td><td>Minenin dış yarısı</td></tr>
+      <tr><td>E2</td><td>Minenin iç yarısı; mine-dentin sınırına dek</td></tr>
+      <tr><td>D1</td><td>Dentinin dış üçte biri</td></tr>
+      <tr><td>D2</td><td>Dentinin orta üçte biri</td></tr>
+      <tr><td>D3</td><td>Dentinin iç üçte biri; pulpaya yakın ya da pulpada</td></tr>
+    </table></div>
+    <p class="not">Mine iki yarıya, dentin üç eşit bölüme ayrılarak okunur. ICCMS (uluslararası çürük sınıflama ve yönetim sistemi) aynı basamakları sırasıyla RA1, RA2, RA3, RB4 ve RC5 diye, pulpaya ulaşanı RC6 diye adlandırır. [15]</p>
+    <figure class="sema">
+      <svg viewBox="0 0 320 232" role="img" aria-label="Arayüz çürüğünün derinlik basamakları, molar kronunda: E1 minenin dış yarısında, E2 mine-dentin sınırına dek, D1 dentinin dış üçte birinde, D2 orta üçte birinde, D3 iç üçte birinde, pulpaya yakın">
+        <g transform="translate(53,50) scale(1.12)"><path d="M-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42 H-30Z" fill="var(--panel)"/><path d="M-30,42 L-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26 L30,42Z" fill="currentColor" fill-opacity=".14"/><path d="M-10,42 C-8,30 -11,14 -12,-6 C-9,0 -5,2 0,2 C5,2 9,0 12,-6 C11,14 8,30 10,42Z" fill="currentColor" fill-opacity=".45"/><path d="M-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M-30,42 L-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42" fill="none" stroke="currentColor" stroke-width="2"/></g>
+        <path d="M22,102 L12,48 M50,102 L31,72 M86,102 L55,72" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="2" y="112">mine</text><text x="34" y="112">dentin</text><text x="78" y="112">pulpa</text>
+        <g transform="translate(160,50) scale(1.12)"><path d="M-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42 H-30Z" fill="var(--panel)"/><path d="M-30,42 L-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26 L30,42Z" fill="currentColor" fill-opacity=".14"/><path d="M-10,42 C-8,30 -11,14 -12,-6 C-9,0 -5,2 0,2 C5,2 9,0 12,-6 C11,14 8,30 10,42Z" fill="currentColor" fill-opacity=".45"/><path d="M-42,-10 L-37,-4 L-40.5,3Z" fill="var(--kimlik)" stroke="var(--kimlik)" stroke-width=".6"/><path d="M-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M-30,42 L-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42" fill="none" stroke="currentColor" stroke-width="2"/></g><text x="160" y="112" text-anchor="middle" font-weight="800">E1</text>
+        <g transform="translate(267,50) scale(1.12)"><path d="M-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42 H-30Z" fill="var(--panel)"/><path d="M-30,42 L-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26 L30,42Z" fill="currentColor" fill-opacity=".14"/><path d="M-10,42 C-8,30 -11,14 -12,-6 C-9,0 -5,2 0,2 C5,2 9,0 12,-6 C11,14 8,30 10,42Z" fill="currentColor" fill-opacity=".45"/><path d="M-42,-10 L-31.8,-4 L-40.5,3Z" fill="var(--kimlik)" stroke="var(--kimlik)" stroke-width=".6"/><path d="M-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M-30,42 L-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42" fill="none" stroke="currentColor" stroke-width="2"/></g><text x="267" y="112" text-anchor="middle" font-weight="800">E2</text>
+        <g transform="translate(53,164) scale(1.12)"><path d="M-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42 H-30Z" fill="var(--panel)"/><path d="M-30,42 L-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26 L30,42Z" fill="currentColor" fill-opacity=".14"/><path d="M-10,42 C-8,30 -11,14 -12,-6 C-9,0 -5,2 0,2 C5,2 9,0 12,-6 C11,14 8,30 10,42Z" fill="currentColor" fill-opacity=".45"/><path d="M-42,-10 L-31,-4 L-40.5,3Z M-31.2,-12 L-25.5,-4 L-31.8,4Z" fill="var(--kimlik)" stroke="var(--kimlik)" stroke-width=".6"/><path d="M-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M-30,42 L-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42" fill="none" stroke="currentColor" stroke-width="2"/></g><text x="53" y="226" text-anchor="middle" font-weight="800">D1</text>
+        <g transform="translate(160,164) scale(1.12)"><path d="M-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42 H-30Z" fill="var(--panel)"/><path d="M-30,42 L-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26 L30,42Z" fill="currentColor" fill-opacity=".14"/><path d="M-10,42 C-8,30 -11,14 -12,-6 C-9,0 -5,2 0,2 C5,2 9,0 12,-6 C11,14 8,30 10,42Z" fill="currentColor" fill-opacity=".45"/><path d="M-42,-10 L-31,-4 L-40.5,3Z M-31.2,-12 L-18.8,-4 L-31.8,4Z" fill="var(--kimlik)" stroke="var(--kimlik)" stroke-width=".6"/><path d="M-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M-30,42 L-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42" fill="none" stroke="currentColor" stroke-width="2"/></g><text x="160" y="226" text-anchor="middle" font-weight="800">D2</text>
+        <g transform="translate(267,164) scale(1.12)"><path d="M-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42 H-30Z" fill="var(--panel)"/><path d="M-30,42 L-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26 L30,42Z" fill="currentColor" fill-opacity=".14"/><path d="M-10,42 C-8,30 -11,14 -12,-6 C-9,0 -5,2 0,2 C5,2 9,0 12,-6 C11,14 8,30 10,42Z" fill="currentColor" fill-opacity=".45"/><path d="M-42,-10 L-31,-4 L-40.5,3Z M-31.2,-12 L-12.2,-4 L-31.8,4Z" fill="var(--kimlik)" stroke="var(--kimlik)" stroke-width=".6"/><path d="M-32,26 C-33,14 -32,2 -31,-8 C-30,-16 -26,-21 -20,-21 C-14,-21 -8,-15 0,-13 C8,-15 14,-21 20,-21 C26,-21 30,-16 31,-8 C32,2 33,14 32,26" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M-30,42 L-32,26 C-36,14 -43,4 -42,-10 C-41,-22 -36,-30 -28,-32 C-20,-34 -14,-28 0,-24 C14,-28 20,-34 28,-32 C36,-30 41,-22 42,-10 C43,4 36,14 32,26 L30,42" fill="none" stroke="currentColor" stroke-width="2"/></g><text x="267" y="226" text-anchor="middle" font-weight="800">D3</text>
+      </svg>
+      <figcaption>Molar kronu, bite-wing görünümü. Turuncu alan, arayüzden giren radyolüsensinin ulaştığı derinliktir.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> radyolüsensi dentinin iç üçte birindeyse ya da pulpaya ulaşmışsa; dolgunun altında radyolüsent alan varsa; radyografi ile klinik görünüm uyuşmuyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li><b>Arayüz çürüğü:</b> temas noktasının hemen altında başlar. Minede tabanı yüzeyde olan üçgen biçimindedir; dentine geçince mine-dentin sınırı boyunca yayılır. [1]</li>
+        <li><b>Oklüzal çürük:</b> mine üst üste düştüğü için minede görülmez. Mine-dentin sınırının altında, dentinde yaygın radyolüsent alan olarak görülür. [1]</li>
+        <li><b>Sekonder çürük:</b> dolgunun kenarında, çoğu kez diş eti basamağında radyolüsent alan. [1]</li>
+        <li>Radyografi çürüğün derinliğini olduğundan az gösterir. Minenin dış yarısındaki erken lezyon radyografide görünmeyebilir. [1]</li>
+        <li>Radyografi kavite olup olmadığını ve çürüğün aktif olup olmadığını göstermez. Karar klinik muayeneyle birlikte verilir. [1]</li>
+        <li>Çürükle karışanlar: servikal burnout (diş boynunda, mine ile kemik arasında görülen radyolüsent bant); mine-dentin sınırında göz yanılması (Mach bandı); radyolüsent dolgu ve kaide maddeleri; atrizyon ve abrazyon. [1] [2]</li>
+        <li>KIBT çürük tanısı için istenmez. [4]</li>
+        <li>Çürük tedavisi kararı: <a href="restoratif.html">restoratif</a>. Kompozit dolgu basamakları: <a href="/restoratif/">kompozit rehberi</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [4] [15]</p>
+    </details>
+  </article>
+
+  <!-- 20 -->
+  <article class="panel islem" id="periapikal-periodontal">
+    <h2>Periapikal ve periodontal bulgular</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Bulgu</th><th>Görünüm</th><th>Düşündürdüğü</th></tr>
+      <tr><td>Periodontal aralıkta genişleme</td><td>Kök çevresindeki radyolüsent çizgi kalınlaşmış.</td><td>Erken apikal periodontitis, oklüzal travma.</td></tr>
+      <tr><td>Lamina dura kaybı</td><td>Apekste radyoopak çizgi kesilmiş.</td><td>Apikal periodontitis.</td></tr>
+      <tr><td>Periapikal radyolüsensi</td><td>Apekste radyolüsent alan; sınırı belirgin ya da silik.</td><td>Apikal periodontitis. Granülom, kist ve apse radyografiyle ayrılamaz.</td></tr>
+      <tr><td>Apekste yaygın radyoopasite</td><td>Apeks çevresinde radyoopak, sınırı silik kemik.</td><td>Kondanse osteit (sklerozan osteit).</td></tr>
+      <tr><td>Horizontal kemik kaybı</td><td>Kret, komşu dişlerin mine-sement sınırlarını birleştiren çizgiye paralel alçalmış.</td><td>Periodontitis.</td></tr>
+      <tr><td>Vertikal (açısal) kemik kaybı</td><td>Kret bir kökün yanında eğik inmiş.</td><td>Kemik içi defekt.</td></tr>
+      <tr><td>Furkasyonda radyolüsensi</td><td>Molar köklerinin arasında radyolüsent alan.</td><td>Furkasyon tutulumu; pulpa kaynaklı da olabilir.</td></tr>
+      <tr><td>Diş taşı</td><td>Arayüzde, kökte radyoopak çıkıntı.</td><td>Subgingival birikim.</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> radyolüsensi vital bir dişin apeksindeyse; tek bir kök boyunca dar ve derin kayıp varsa (kök kırığı olabilir); periodontal aralık nedensiz ve düzensiz genişlemişse.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Sağlıklı kret, mine-sement sınırının 0,5–2 mm apikalindedir; 2 mm'yi aşan uzaklık kemik kaybı sayılır [1]; 2–3 mm'yi olağan sayan kaynak da vardır. [2] Kretin üstü çoğu kez ince, radyoopak bir korteksle örtülüdür; korteksin görülmemesi tek başına hastalık göstermez. [1] [2]</li>
+        <li>Kemik kaybı kök boyuna oranlanır. Kaybın kökün koronal üçte birinde ve %15'ten az olması evre I, %15–33 olması evre II, kökün orta üçte birine ya da ötesine uzanması evre III ve IV periodontitisi gösterir. [14]</li>
+        <li>Radyografide görülen kemik kaybı geçmişteki yıkımı gösterir; hastalığın şu an aktif olduğunu göstermez. [4]</li>
+        <li>Radyografi yalnız arayüz kemiğini gösterir. Bukkal ve lingual kemik ile cep derinliği radyografiyle değil sondla ölçülür. [1]</li>
+        <li>Periapikal lezyonun erken evresi radyografide görünmeyebilir. Radyografi normal diye apikal hastalık dışlanmaz. [1]</li>
+        <li>Pulpa ve apikal tanı terimleri: <a href="endodonti.html#tani">endodonti, tanı</a>. Periodontal muayene ve evreleme: <a href="periodontoloji.html">periodontoloji</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [2] [4] [14]</p>
+    </details>
+  </article>
+
+  <!-- 21 -->
+  <article class="panel islem" id="lezyon">
+    <h2>Lezyon tanımlama</h2>
+    <ol class="sira">
+      <li><span><b>Yer:</b> hangi çene, hangi bölge, hangi dişlerle ilişkili. Apekste mı, kron çevresinde mi, dişten bağımsız mı. Tek mi, çok mu.</span></li>
+      <li><span><b>Boyut:</b> iki yönde, milimetreyle.</span></li>
+      <li><span><b>Sınır:</b> belirgin (kortikal çizgili ya da çizgisiz) ya da silik.</span></li>
+      <li><span><b>Biçim:</b> yuvarlak, oval, loblu, düzensiz.</span></li>
+      <li><span><b>İç yapı:</b> radyolüsent, radyoopak ya da karışık. Bölme var mı.</span></li>
+      <li><span><b>Çevreye etki:</b> dişlerde itilme ya da kök rezorpsiyonu; kortekste incelme, genişleme ya da delinme; mandibular kanalda ve sinüs tabanında itilme.</span></li>
+      <li><span><b>Yorum:</b> ayırıcı tanı yazılır; en olası olan başa konur.</span></li>
+    </ol>
+    <div class="bicimler"><figure><svg viewBox="0 0 60 60" role="img" aria-label="Kortikal sınırlı lezyon: çevresinde kesintisiz ince halka"><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--krem)"/><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--murekkep)" fill-opacity=".25" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="30" r="17" fill="var(--murekkep)" fill-opacity=".8"/><circle cx="30" cy="30" r="17" fill="none" stroke="var(--krem)" stroke-width="3"/></svg><figcaption>Kortikal sınırlı</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Belirgin sınırlı, kortikal çizgisiz lezyon: kenarı keskin, çevresinde halka yok"><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--krem)"/><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--murekkep)" fill-opacity=".25" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="30" r="17" fill="var(--murekkep)" fill-opacity=".8"/></svg><figcaption>Belirgin, kortikalsiz</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Silik sınırlı lezyon: kenara doğru solarak kemiğe karışır"><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--krem)"/><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--murekkep)" fill-opacity=".25" stroke="currentColor" stroke-width="2"/><defs><radialGradient id="silik-sinir"><stop offset=".25" stop-color="var(--murekkep)" stop-opacity=".8"/><stop offset=".6" stop-color="var(--murekkep)" stop-opacity=".4"/><stop offset="1" stop-color="var(--murekkep)" stop-opacity="0"/></radialGradient></defs><circle cx="30" cy="30" r="25" fill="url(#silik-sinir)"/></svg><figcaption>Silik sınırlı</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Düzensiz, yayılan lezyon: kemiğe uzanan girintili çıkıntılı kenar ve çevresinde küçük ayrı odaklar"><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--krem)"/><rect x="3" y="3" width="54" height="54" rx="8" fill="var(--murekkep)" fill-opacity=".25" stroke="currentColor" stroke-width="2"/><g fill="var(--murekkep)" fill-opacity=".8"><path d="M45.4,30.0 L43.2,31.3 L44.3,32.9 L44.5,34.5 L41.6,35.0 L37.2,34.1 L37.1,35.2 L37.5,37.0 L37.7,39.3 L36.5,40.2 L35.3,41.6 L34.4,44.6 L32.0,43.6 L30.0,41.5 L28.2,42.3 L26.0,43.6 L23.9,43.2 L21.9,42.7 L20.3,41.7 L18.3,40.9 L18.5,38.4 L19.4,36.0 L16.5,35.9 L13.0,35.3 L11.2,33.8 L12.6,31.7 L12.1,30.0 L12.6,28.3 L14.9,26.9 L17.6,26.1 L17.3,24.5 L15.3,21.6 L17.5,20.8 L20.9,21.5 L23.0,21.6 L24.7,21.7 L26.6,22.6 L27.8,22.7 L28.6,20.6 L30.0,16.6 L31.9,17.1 L33.6,17.8 L35.4,18.2 L38.5,16.7 L40.5,17.5 L41.6,19.2 L45.4,18.7 L49.8,18.7 L48.9,21.8 L47.5,24.5 L45.9,26.8 L45.7,28.4Z" stroke-linejoin="round"/><ellipse cx="49.9" cy="30.6" rx="1.2" ry="1.0"/><ellipse cx="48.2" cy="33.8" rx="2.0" ry="1.7"/><ellipse cx="40.2" cy="39.0" rx="1.1" ry="0.9"/><ellipse cx="38.9" cy="41.2" rx="1.8" ry="1.5"/><ellipse cx="34.1" cy="47.6" rx="1.4" ry="1.1"/><ellipse cx="26.0" cy="47.5" rx="1.0" ry="0.8"/><ellipse cx="16.2" cy="43.8" rx="1.3" ry="1.1"/><ellipse cx="15.7" cy="38.8" rx="2.0" ry="1.7"/><ellipse cx="8.8" cy="31.6" rx="1.9" ry="1.6"/><ellipse cx="8.2" cy="28.2" rx="1.9" ry="1.6"/><ellipse cx="13.4" cy="20.7" rx="2.0" ry="1.7"/><ellipse cx="18.7" cy="19.6" rx="1.8" ry="1.5"/><ellipse cx="25.6" cy="19.4" rx="0.9" ry="0.8"/><ellipse cx="29.4" cy="13.7" rx="1.1" ry="0.9"/><ellipse cx="40.2" cy="14.3" rx="1.4" ry="1.2"/><ellipse cx="52.9" cy="17.0" rx="1.5" ry="1.3"/><ellipse cx="49.5" cy="25.7" rx="1.0" ry="0.9"/></g></svg><figcaption>Düzensiz, yayılan</figcaption></figure></div>
+    <p class="not">Ortadaki alan lezyondur. İlk şekilde çevresindeki halka kortikal çizgidir.</p>
+    <p class="dur"><b>Aynı gün klinik sorumlusuna gösterilir:</b> silik ya da düzensiz sınır; kortekste delinme; kemik desteğini yitirmiş, boşlukta duruyor gibi görünen dişler; nedeni bulunamayan kök rezorpsiyonu; periodontal aralıkta düzensiz genişleme.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Belirgin ve kortikal sınır yavaş büyümeyi; silik ve düzensiz sınır enflamasyonu ya da hızlı, yayılan büyümeyi düşündürür. [1]</li>
+        <li>Yavaş büyüyen lezyon dişleri iter, korteksi inceltip genişletir. Hızlı büyüyen lezyon korteksi deler, dişleri yerinde bırakıp çevresindeki kemiği yok eder. [1]</li>
+        <li>Lezyonun sınırlarını ve korteksle ilişkisini görmek için KIBT düşünülebilir; yumuşak doku gerekiyorsa BT (bilgisayarlı tomografi) ya da MR istenir. [4] [11]</li>
+        <li>Radyografiyle kesin tanı konmaz. Kesin tanı gerekiyorsa biyopsi istenir: <a href="cerrahi.html#biyopsi">cerrahi, biyopsi</a>.</li>
+        <li>Bulguların yazımı: <a href="#rapor">radyoloji raporu</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [4] [11]</p>
+    </details>
+  </article>
+
+  <!-- 22 -->
+  <article class="panel islem" id="rapor">
+    <h2>Radyoloji raporu</h2>
+    <ol class="sira">
+      <li><span><b>İstem:</b> çekim türü, tarihi, klinik soru.</span></li>
+      <li><span><b>Teknik ve kalite:</b> bölge görüntüde mi; tanıya yeterli mi.</span></li>
+      <li><span><b>Bulgular:</b> dişler, alveol kemiği, çene kemikleri, çevre yapılar. Önce sorulan bölge, sonra geri kalan.</span></li>
+      <li><span><b>Yorum:</b> radyografik ayırıcı tanı; en olası olan başta.</span></li>
+      <li><span><b>Öneri:</b> ek radyografi, klinik test, takip ya da sevk.</span></li>
+    </ol>
+    <p class="dur"><b>Rapor klinik sorumlusu görmeden hastaya ya da başka bölüme verilmez.</b> Beklenmeyen bulgu varsa rapor beklenmeden sözle bildirilir.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Bulgu ile yorum ayrı yazılır. "Apekste 6 mm çapında, kortikal sınırlı radyolüsensi" bulgudur; "apikal periodontitis ile uyumlu" yorumdur.</li>
+        <li>Radyografiyle kesin tanı konmaz. Yorum "ile uyumlu" diye yazılır.</li>
+        <li>Dişler FDI iki rakamlı sistemle yazılır: <a href="her-klinikte.html#numaralama">her klinikte, numaralama</a>.</li>
+        <li>Ölçü milimetreyle, yön anatomik terimle yazılır (mezial, distal, apikal). "Sağ" ve "sol" hastanın sağı ve soludur.</li>
+        <li>Radyografinin tamamı okunur; sorulmayan bölgedeki bulgu da yazılır. [3] [4]</li>
+        <li>Lezyonun tarifi: <a href="#lezyon">lezyon tanımlama</a>. Okuma sırası: <a href="#okuma">sistematik okuma</a>.</li>
+        <li>Rapor herkese açık yerde bırakılmaz; kişisel bilgi kurumun kuralına göre korunur.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [3] [4]</p>
+    </details>
+  </article>
+
+  <!-- 23 -->
+  <article class="panel islem" id="kibt">
+    <h2>Konik ışınlı BT (KIBT)</h2>
+    <p>KIBT ilk görüntüleme değildir. Ağız içi ve panoramik radyografi soruyu yanıtlamadığında ve sonuç tedaviyi değiştirecekse istenir. [4] [5] [8]</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Durum</th><th>KIBT</th><th>Not</th></tr>
+      <tr><td>İmplant cerrahi planı</td><td>Önerilir</td><td>Kemik hacmi ve komşu yapılar kesitte görülür.</td></tr>
+      <tr><td>Alt yirmi yaş dişi kanala yakın</td><td>Düşünülür</td><td>Panoramikte kökte koyulaşma, kanal korteksinde kesinti ya da kanalda sapma varsa.</td></tr>
+      <tr><td>Gömülü dişin yeri, komşu kökte rezorpsiyon</td><td>Düşünülür</td><td>Küçük alanla.</td></tr>
+      <tr><td>Endodonti</td><td>Düşünülür</td><td>Bulgular tutarsızsa; kanal bulunamıyorsa; rezorpsiyon, kırık şüphesi ya da cerrahi plan varsa. Önce periapikal.</td></tr>
+      <tr><td>Çene lezyonu</td><td>Düşünülür</td><td>Sınır ve korteks için. Yumuşak doku için BT ya da MR.</td></tr>
+      <tr><td>TME'nin kemik yapıları</td><td>Düşünülür</td><td>Rutin olarak istenmez; klinik bulgu gerektiriyorsa. Disk için MR gerekir.</td></tr>
+      <tr><td>Çürük tanısı</td><td>İstenmez</td><td>Kanıt bu kullanımı desteklemez.</td></tr>
+      <tr><td>Periodontal hastalık</td><td>Genellikle istenmez</td><td>Karmaşık olguda tedavi planı için düşünülebilir.</td></tr>
+      <tr><td>Ortodontide olağan kayıt, tarama</td><td>İstenmez</td><td>Geniş alanlı KIBT olağan tanı için kullanılmaz.</td></tr>
+    </table></div>
+    <p class="dur"><b>KIBT istemini klinik sorumlusu yapar.</b> Öğrenci gerekçeyi yazar: hangi soru, hangi radyografi yetmedi, sonuç neyi değiştirecek.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Soruyu yanıtlayan en küçük görüntü alanı seçilir. Alan büyüdükçe doz artar. [8] [11]</li>
+        <li>Doz ağız içi ve panoramik radyografiden yüksektir, tıbbi BT'den düşüktür: <a href="#aralik-doz">doz tablosu</a>. [8] [11]</li>
+        <li>İmplant yerinin kesit görüntüsü için önerilen yöntem KIBT'dir. İlk değerlendirme panoramikle yapılabilir. [4] [13]</li>
+        <li>Endodontide ağız içi radyografi ilk seçenektir. KIBT gerekirse küçük alanlı seçilir. [4] [12]</li>
+        <li>Yirmi yaş dişinde KIBT, yalnız sonuç risk değerlendirmesini ya da tedavi kararını değiştirecekse istenir. [4]</li>
+        <li>Kısıtlılıkları: yumuşak doku ayrımı zayıftır; metal dolgu, kanal dolgusu ve implant çizgi biçiminde artefakt yapar; hasta kıpırdarsa bütün hacim bozulur. [11]</li>
+        <li>Görüntüye giren hacmin tamamı okunur ve raporlanır; yalnız sorulan diş değil. [1]</li>
+      </ul>
+      <p class="kaynak">Kaynak: [4] [5] [8] [11] [12] [13]</p>
+    </details>
+  </article>
+
+  </div>
+
+  <section class="panel kaynakca" style="margin-top:22px">
+    <h2 style="font-size:20px">Kaynaklar</h2>
+    <ol>
+      <li>Mallya SM, Lam EWN, editörler. White and Pharoah's Oral Radiology: Principles and Interpretation. 8. baskı. Elsevier; 2019.</li>
+      <li>Whaites E, Drage N. Essentials of Dental Radiography and Radiology. 6. baskı. Elsevier; 2021.</li>
+      <li>American Dental Association Council on Scientific Affairs; U.S. Food and Drug Administration. Dental radiographic examinations: recommendations for patient selection and limiting radiation exposure. 2012.</li>
+      <li>Benavides E, Krecioch JR, Allareddy T, ve ark. American Dental Association and American Academy of Oral and Maxillofacial Radiology patient selection for dental radiography and cone-beam computed tomography: clinical recommendations. J Am Dent Assoc. 2026;157(1):20-35.e5.</li>
+      <li>Benavides E, Krecioch JR, Connolly RT, ve ark. Optimizing radiation safety in dentistry: clinical recommendations and regulatory considerations. J Am Dent Assoc. 2024;155(4):280-293.e4.</li>
+      <li>Benavides E, Bhula A, Gohel A, ve ark. Patient shielding during dentomaxillofacial radiography: recommendations from the American Academy of Oral and Maxillofacial Radiology. J Am Dent Assoc. 2023;154(9):826-835.e2.</li>
+      <li>European Commission. Radiation Protection 136. European guidelines on radiation protection in dental radiology: the safe use of radiographs in dental practice. Luxembourg; 2004.</li>
+      <li>European Commission. Radiation Protection 172. Cone beam CT for dental and maxillofacial radiology: evidence-based guidelines (SEDENTEXCT). Luxembourg; 2012.</li>
+      <li>The 2007 Recommendations of the International Commission on Radiological Protection. ICRP publication 103. Ann ICRP. 2007;37(2-4):1-332.</li>
+      <li>Jaju PP, Jaju SP. Cone-beam computed tomography: time to move from ALARA to ALADA. Imaging Sci Dent. 2015;45(4):263-5.</li>
+      <li>Suomalainen A, Pakbaznejad Esmaeili E, Robinson S. Dentomaxillofacial imaging with panoramic views and cone beam CT. Insights Imaging. 2015;6(1):1-16.</li>
+      <li>Sousa Melo SL, Fayad MI, Gohel A, ve ark. AAE and AAOMR joint position statement: use of cone-beam computed tomography in endodontics 2025 update. Oral Surg Oral Med Oral Pathol Oral Radiol. 2026;141(1):126-35.</li>
+      <li>Tyndall DA, Price JB, Tetradis S, Ganz SD, Hildebolt C, Scarfe WC. Position statement of the American Academy of Oral and Maxillofacial Radiology on selection criteria for the use of radiology in dental implantology with emphasis on cone beam computed tomography. Oral Surg Oral Med Oral Pathol Oral Radiol. 2012;113(6):817-26.</li>
+      <li>Tonetti MS, Greenwell H, Kornman KS. Staging and grading of periodontitis: framework and proposal of a new classification and case definition. J Periodontol. 2018;89 Suppl 1:S159-72.</li>
+      <li>Pitts NB, Ismail AI, Martignon S, Ekstrand K, Douglas GVA, Longbottom C. ICCMS Guide for Practitioners and Educators. ICDAS Foundation; 2014.</li>
+      <li>Glick M, Greenberg MS, Lockhart PB, Challacombe SJ, editörler. Burket's Oral Medicine. 13. baskı. Wiley-Blackwell; 2021.</li>
+      <li>National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NICE guideline NG12. 2015, son güncelleme Nisan 2026; nice.org.uk, erişim Aralık 2026.</li>
+      <li>Schiffman E, Ohrbach R, Truelove E, ve ark. Diagnostic Criteria for Temporomandibular Disorders (DC/TMD) for clinical and research applications: recommendations of the International RDC/TMD Consortium Network and Orofacial Pain Special Interest Group. J Oral Facial Pain Headache. 2014;28(1):6-27.</li>
+      <li>Busse JW, Casassus R, Carrasco-Labra A, ve ark. Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline. BMJ. 2023;383:e076227.</li>
+      <li>Villa A, Connell CL, Abati S. Diagnosis and management of xerostomia and hyposalivation. Ther Clin Risk Manag. 2015;11:45-51.</li>
+      <li>Warnakulasuriya S, Kujan O, Aguirre-Urizar JM, ve ark. Oral potentially malignant disorders: a consensus report from an international seminar on nomenclature and classification, convened by the WHO Collaborating Centre for Oral Cancer. Oral Dis. 2021;27(8):1862-80.</li>
+    </ol>
+  </section>
+
+  <p class="panel uyari">Bu el kitabı ders kitapları ve kılavuzlardan derlenmiştir, bir okulun protokolü değildir. Klinikte kurumun protokolü geçerlidir, karar klinik sorumlusunundur.</p>
+</main>
+
+<footer class="altbilgi"><a href="/hakkinda/">Hakkında</a></footer>
+<script src="klinik.js"></script>
+</body>
+</html>

@@ -5,6 +5,7 @@ const KASA = "eb-v1";
 const ONCE = ["/", "/hakkinda/", "/restoratif/", "/ortak/tasarim.css", "/ortak/tema.js",
   "/ortak/yazi/bricolage-latin.woff2", "/ortak/yazi/bricolage-latin-ext.woff2", "/ortak/yazi/dmmono-latin.woff2", "/ortak/yazi/dmmono-latin-ext.woff2",
   "/dent-hesap/", "/dent-hesap/style.css", "/dent-hesap/partials.js", "/dent-hesap/hesaplay%C4%B1c%C4%B1.js"]
+  .concat(["", "klinik.css", "klinik.js", "her-klinikte.html", "cerrahi.html", "radyoloji.html", "endodonti.html", "ortodonti.html", "pedodonti.html", "periodontoloji.html", "protez.html", "restoratif.html"].map(function (s) { return "/klinik/" + s; }))
   .concat(["index", "antibiyotik", "profilaksi", "anestezi", "florur", "akesici", "antifungal", "acil", "gebelik", "bobrek"].map(function (s) { return "/dent-hesap/" + s + ".html"; }));
 self.addEventListener("install", function (e) {
   self.skipWaiting();

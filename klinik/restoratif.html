@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restoratif - Klinik el kitabı</title>
+<meta name="description" content="Restoratif diş tedavisinde çürük tanısı ve riski, dolgu kararı, kavite sınıfları, renk, izolasyon, çürük temizliği, derin çürük, adeziv, matriks, kompozit, amalgam, inley, cam iyonomer ve ağartma: adımlar, durulacak yerler, kaynaklar.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Diş için açık araçlar">
+<meta property="og:title" content="Restoratif - Klinik el kitabı">
+<meta property="og:description" content="Çürük tanısından dolgunun kontrolüne adımlar, durulacak yerler, sayılar ve kaynaklar.">
+<meta property="og:url" content="https://e-belek.github.io/klinik/restoratif.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='6' fill='%23ffae57' stroke='%23141414' stroke-width='2'/%3E%3Ctext x='12' y='16.5' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='12' letter-spacing='-.6' fill='%23141414'%3Eeb%3C/text%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/simge-180.png">
+<link rel="stylesheet" href="/ortak/tasarim.css">
+<script src="/ortak/tema.js"></script>
+<link rel="stylesheet" href="klinik.css">
+</head>
+<body>
+
+<header class="serit"><a class="ev" href="/" aria-label="Ana sayfa">eb</a><a class="site" href="/klinik/">klinik</a>
+  <nav aria-label="Site"><a href="/klinik/">Bölümler</a><a href="restoratif.html" aria-current="page">Restoratif</a></nav>
+  <button class="tema-dugme" onclick="tema()">tema</button></header>
+
+<main>
+  <h1>Restoratif</h1>
+  <p class="giris">Restoratif diş tedavisi, çürük tanısından dolgunun kontrolüne. Sıra klinikteki sıradır. Köşeli ayraçtaki sayı sayfa sonundaki kaynağı gösterir.</p>
+
+  <div class="arac">
+    <input id="suz" type="search" placeholder="Bu bölümde ara" aria-label="Bu bölümde ara" autocomplete="off">
+    <button class="dugme ikincil kucuk" id="hepsi" aria-pressed="false">Ayrıntıları aç</button>
+  </div>
+  <nav class="icindekiler" id="icindekiler" aria-label="İşlemler"></nav>
+
+  <div class="yigin">
+
+  <article class="panel islem" id="tani">
+    <h2>Çürük tanısı</h2>
+    <ol class="sira">
+      <li><span>Dişler temizlenir: plak fırçayla ya da pamuk peletle kaldırılır. [1]</span></li>
+      <li><span>İyi ışıkta her yüze önce ıslakken bakılır. Sonra hava ile 5 saniye kurutulur, yeniden bakılır. [1]</span></li>
+      <li><span>Top uçlu sond yüzeyde hafifçe gezdirilir: pürüz ve mine kırığı aranır. Sivri sond batırılmaz. [1]</span></li>
+      <li><span>Lezyonun evresi yazılır: ICDAS (uluslararası çürük saptama ve değerlendirme sistemi) kodu.</span></li>
+      <li><span>Lezyonun aktif mi inaktif mi olduğu yazılır: <a href="#risk">aktiflik</a>.</span></li>
+      <li><span>Arka dişlerin arayüzleri bite-wing radyografide değerlendirilir.</span></li>
+      <li><span>Hastanın çürük riski yazılır.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 154" role="img" aria-label="ICDAS kodlarının oklüzal görünümü ve kesiti: 0 sağlam; 1–2 minede leke; 3 minede sınırlı kırık; 4 minenin altından yansıyan dentin gölgesi; 5–6 dentinin göründüğü kavite">
+        <path d="M33 9.5Q38.7 5.7 46.3 7.6Q56.8 10.4 56.8 20.9Q57.7 28.5 56.8 36.1Q55.8 47.5 45.4 49.4Q38.7 50.3 33 47.5Q27.3 50.3 20.6 49.4Q10.2 47.5 9.2 36.1Q8.3 28.5 9.2 20.9Q9.2 10.4 19.7 7.6Q27.3 5.7 33 9.5Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M14 23.8L17.8 28.5L14 33.2M17.8 28.5Q24.4 25.6 33 29.4Q41.5 32.3 48.2 28.5M52 23.8L48.2 28.5L52 33.2M33 10.4Q32 19 33 29.4Q34 38.9 33 46.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M15.7 119.2Q15.7 107 13.6 100.9Q6.5 90.7 8.5 78.4Q10.6 64.2 19.7 60.1Q25.9 64.2 33 72.3Q40.1 64.2 46.3 60.1Q55.4 64.2 57.5 78.4Q59.5 90.7 52.4 100.9Q50.3 107 50.3 119.2" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M13.6 100.9Q14.6 86.6 15.7 80.5Q16.7 70.3 20.8 68.2Q26.9 73.3 33 80.5Q39.1 73.3 45.2 68.2Q49.3 70.3 50.3 80.5Q51.4 86.6 52.4 100.9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M25.9 119.2L24.8 105Q22.8 97.8 24.8 97.8Q27.9 101.9 33 101.9Q38.1 101.9 41.2 97.8Q43.2 97.8 41.2 105L40.1 119.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="33" y="134" text-anchor="middle"><tspan font-weight="800">0</tspan></text>
+        <text x="33" y="148" text-anchor="middle">sağlam</text>
+        <path d="M96.5 9.5Q102.2 5.7 109.8 7.6Q120.2 10.4 120.2 20.9Q121.2 28.5 120.2 36.1Q119.3 47.5 108.8 49.4Q102.2 50.3 96.5 47.5Q90.8 50.3 84.2 49.4Q73.7 47.5 72.8 36.1Q71.8 28.5 72.8 20.9Q72.8 10.4 83.2 7.6Q90.8 5.7 96.5 9.5Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M82.2 28.5Q88 25.6 96.5 29.4Q105 32.3 110.8 28.5M96.5 20.9Q95.5 24.7 96.5 29.4Q96.5 34.2 96.5 37" fill="none" stroke="var(--kimlik)" stroke-width="6" stroke-linecap="round"/>
+        <path d="M77.5 23.8L81.3 28.5L77.5 33.2M81.3 28.5Q88 25.6 96.5 29.4Q105 32.3 111.7 28.5M115.5 23.8L111.7 28.5L115.5 33.2M96.5 10.4Q95.5 19 96.5 29.4Q97.5 38.9 96.5 46.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M79.2 119.2Q79.2 107 77.1 100.9Q70 90.7 72 78.4Q74.1 64.2 83.2 60.1Q89.4 64.2 96.5 72.3Q103.6 64.2 109.8 60.1Q118.9 64.2 121 78.4Q123 90.7 115.9 100.9Q113.8 107 113.8 119.2" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M77.1 100.9Q78.1 86.6 79.2 80.5Q80.2 70.3 84.3 68.2Q90.4 73.3 96.5 80.5Q102.6 73.3 108.7 68.2Q112.8 70.3 113.8 80.5Q114.9 86.6 115.9 100.9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M89.4 119.2L88.3 105Q86.3 97.8 88.3 97.8Q91.4 101.9 96.5 101.9Q101.6 101.9 104.7 97.8Q106.7 97.8 104.7 105L103.6 119.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M96.5 72.3L101.1 75.7L96.5 80.5L91.9 75.7Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="96.5" y="134" text-anchor="middle"><tspan font-weight="800">1–2</tspan></text>
+        <text x="96.5" y="148" text-anchor="middle">leke</text>
+        <path d="M160 9.5Q165.7 5.7 173.3 7.6Q183.8 10.4 183.8 20.9Q184.7 28.5 183.8 36.1Q182.8 47.5 172.3 49.4Q165.7 50.3 160 47.5Q154.3 50.3 147.7 49.4Q137.2 47.5 136.2 36.1Q135.3 28.5 136.2 20.9Q136.2 10.4 146.7 7.6Q154.3 5.7 160 9.5Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M145.8 28.5Q151.4 25.6 160 29.4Q168.6 32.3 174.2 28.5M160 20.9Q159.1 24.7 160 29.4Q160 34.2 160 37" fill="none" stroke="var(--kimlik)" stroke-width="6" stroke-linecap="round"/>
+        <path d="M141 23.8L144.8 28.5L141 33.2M144.8 28.5Q151.4 25.6 160 29.4Q168.6 32.3 175.2 28.5M179 23.8L175.2 28.5L179 33.2M160 10.4Q159.1 19 160 29.4Q160.9 38.9 160 46.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M155.2 25.6L159.1 23.8L163.8 26.6L167.6 29.4L163.8 33.2L160 32.3L156.2 31.3L153.3 28.5Z" fill="var(--panel)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M142.7 119.2Q142.7 107 140.6 100.9Q133.5 90.7 135.5 78.4Q137.6 64.2 146.7 60.1Q152.9 64.2 160 72.3Q167.1 64.2 173.3 60.1Q182.4 64.2 184.5 78.4Q186.5 90.7 179.4 100.9Q177.3 107 177.3 119.2" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M140.6 100.9Q141.6 86.6 142.7 80.5Q143.7 70.3 147.8 68.2Q153.9 73.3 160 80.5Q166.1 73.3 172.2 68.2Q176.3 70.3 177.3 80.5Q178.4 86.6 179.4 100.9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M152.9 119.2L151.8 105Q149.8 97.8 151.8 97.8Q154.9 101.9 160 101.9Q165.1 101.9 168.2 97.8Q170.2 97.8 168.2 105L167.1 119.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M155.9 67.7L166.1 73.5L160 80.5L153.9 73.5Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M155.4 66.7L156.9 74.4L163.1 74.4L164.6 66.7" fill="var(--panel)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="160" y="134" text-anchor="middle"><tspan font-weight="800">3</tspan></text>
+        <text x="160" y="148" text-anchor="middle">kırık</text>
+        <path d="M223.5 9.5Q229.2 5.7 236.8 7.6Q247.2 10.4 247.2 20.9Q248.2 28.5 247.2 36.1Q246.3 47.5 235.8 49.4Q229.2 50.3 223.5 47.5Q217.8 50.3 211.2 49.4Q200.7 47.5 199.8 36.1Q198.8 28.5 199.8 20.9Q199.8 10.4 210.2 7.6Q217.8 5.7 223.5 9.5Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M207.3 27.5Q211.2 17.1 223.5 18.1Q236.8 17.1 239.7 28.5Q236.8 40.9 224.4 39.9Q209.2 39.9 207.3 27.5Z" fill="var(--kimlik)" opacity=".5"/>
+        <path d="M204.5 23.8L208.3 28.5L204.5 33.2M208.3 28.5Q214.9 25.6 223.5 29.4Q232.1 32.3 238.7 28.5M242.5 23.8L238.7 28.5L242.5 33.2M223.5 10.4Q222.6 19 223.5 29.4Q224.4 38.9 223.5 46.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M206.2 119.2Q206.2 107 204.1 100.9Q197 90.7 199 78.4Q201.1 64.2 210.2 60.1Q216.4 64.2 223.5 72.3Q230.6 64.2 236.8 60.1Q245.9 64.2 248 78.4Q250 90.7 242.9 100.9Q240.8 107 240.8 119.2" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M204.1 100.9Q205.1 86.6 206.2 80.5Q207.2 70.3 211.3 68.2Q217.4 73.3 223.5 80.5Q229.6 73.3 235.7 68.2Q239.8 70.3 240.8 80.5Q241.9 86.6 242.9 100.9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M216.4 119.2L215.3 105Q213.3 97.8 215.3 97.8Q218.4 101.9 223.5 101.9Q228.6 101.9 231.7 97.8Q233.7 97.8 231.7 105L230.6 119.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M223.5 72.3L231.7 71.8Q234.7 85.6 223.5 91.7Q212.3 85.6 215.3 71.8Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="223.5" y="134" text-anchor="middle"><tspan font-weight="800">4</tspan></text>
+        <text x="223.5" y="148" text-anchor="middle">gölge</text>
+        <path d="M287 9.5Q292.7 5.7 300.3 7.6Q310.8 10.4 310.8 20.9Q311.7 28.5 310.8 36.1Q309.8 47.5 299.4 49.4Q292.7 50.3 287 47.5Q281.3 50.3 274.6 49.4Q264.2 47.5 263.2 36.1Q262.3 28.5 263.2 20.9Q263.2 10.4 273.7 7.6Q281.3 5.7 287 9.5Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M268 23.8L271.8 28.5L268 33.2M271.8 28.5Q278.4 25.6 287 29.4Q295.6 32.3 302.2 28.5M306 23.8L302.2 28.5L306 33.2M287 10.4Q286.1 19 287 29.4Q287.9 38.9 287 46.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M271.8 25.6L277.5 19L285.1 19.9L291.8 16.1L299.4 20.9L303.1 29.4L298.4 37L289.9 36.1L284.1 40.9L275.6 36.1Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M269.7 119.2Q269.7 107 267.6 100.9Q260.5 90.7 262.5 78.4Q264.6 64.2 273.7 60.1Q279.9 64.2 287 72.3Q294.1 64.2 300.3 60.1Q309.4 64.2 311.5 78.4Q313.5 90.7 306.4 100.9Q304.3 107 304.3 119.2" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M267.6 100.9Q268.6 86.6 269.7 80.5Q270.7 70.3 274.8 68.2Q280.9 73.3 287 80.5Q293.1 73.3 299.2 68.2Q303.3 70.3 304.3 80.5Q305.4 86.6 306.4 100.9" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M279.9 119.2L278.8 105Q276.8 97.8 278.8 97.8Q281.9 101.9 287 101.9Q292.1 101.9 295.2 97.8Q297.2 97.8 295.2 105L294.1 119.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M276.8 62.1L297.2 62.1Q303.3 90.7 287 94.8Q270.7 90.7 276.8 62.1Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M279.9 61.1L279.9 64.2Q278.8 82.5 281.9 85.6Q287 89.7 292.1 85.6Q295.2 82.5 294.1 64.2L294.1 61.1" fill="var(--panel)"/>
+        <path d="M279.9 64.2Q278.8 82.5 281.9 85.6Q287 89.7 292.1 85.6Q295.2 82.5 294.1 64.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="287" y="134" text-anchor="middle"><tspan font-weight="800">5–6</tspan></text>
+        <text x="287" y="148" text-anchor="middle">kavite</text>
+      </svg>
+      <figcaption>Üstte oklüzal görünüm, altta aynı dişin kesiti: dışta mine, içte dentin, ortada pulpa. Turuncu alan lezyondur.</figcaption>
+    </figure>
+    <div class="tablo-sar"><table>
+      <tr><th>ICDAS kodu</th><th>Görünüm</th></tr>
+      <tr><td>0</td><td>Sağlam. Kurutulunca da değişiklik yok.</td></tr>
+      <tr><td>1</td><td>Minede ilk değişiklik. Yalnız kurutulunca görülür.</td></tr>
+      <tr><td>2</td><td>Minede belirgin değişiklik. Islakken de görülür: beyaz ya da kahverengi leke.</td></tr>
+      <tr><td>3</td><td>Minede sınırlı kırık. Dentin görünmez.</td></tr>
+      <tr><td>4</td><td>Minenin altından yansıyan koyu dentin gölgesi.</td></tr>
+      <tr><td>5</td><td>Belirgin kavite. Dentin görünür.</td></tr>
+      <tr><td>6</td><td>Geniş kavite. Dentin görünür.</td></tr>
+    </table></div>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> klinik görünüm ile radyografi uyuşmuyorsa; leke çürük mü gelişim kusuru mu ayırt edilemiyorsa; spontan ya da uzun süren ağrı varsa (<a href="endodonti.html#tani">pulpa tanısı</a> gerekir).</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Top uçlu sond: ucu 0,5 mm'lik küre olan periodontal sond (Dünya Sağlık Örgütü sondu, WHO). Mine kırığında küre boşluğa düşer. [1]</li>
+        <li>Sivri sond bastırılırsa başlangıç lezyonunun yüzeyi kırılır. Sondun fissüre takılması çürük tanısı koydurmaz. [8]</li>
+        <li>Gelişim kusuru, florozis, aşınma ve dış kaynaklı renklenme çürük sayılmaz, sağlam yazılır. [1]</li>
+        <li>Derin kavitenin pulpaya yakın tabanı sondalanmaz. [1]</li>
+        <li>Radyografide çürüğün görünümü: <a href="radyoloji.html#curuk">radyoloji, çürük</a>. Bite-wing çekimi: <a href="radyoloji.html#bite-wing">radyoloji, bite-wing</a>.</li>
+        <li>Diş numaralama ve kayıt: <a href="her-klinikte.html#numaralama">her klinikte</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [8]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="risk">
+    <h2>Çürük riski ve aktiflik</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Evre</th><th>Aktif lezyon</th><th>İnaktif lezyon</th></tr>
+      <tr><td>Başlangıç ve orta (kod 1–4)</td><td>Mine beyazımsı ya da sarımsı, mat. Sondla pürüzlü. Plak tutan yerde: fissür girişi, diş eti kenarı, temas noktasının altı.</td><td>Mine beyazımsı, kahverengi ya da siyah. Parlak olabilir. Sondla sert ve düz. Düz yüzeyde diş eti kenarından uzakta.</td></tr>
+      <tr><td>İleri (kod 5–6)</td><td>Dentin hafif sondalamada yumuşak ya da deri kıvamında.</td><td>Dentin parlak ve sert.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Anamnez alınır: kserostomi (ağız kuruluğu) yapan hastalık ve ilaç, baş-boyun radyoterapisi, şekerli içecek ve atıştırma sıklığı, florürlü macun kullanımı, fırçalama.</span></li>
+      <li><span>Ağza bakılır: tükürük azlığı, kalın plak, aktif lezyonlar, eski dolgular, açık kök yüzeyi, plak tutan aparey.</span></li>
+      <li><span>Risk yazılır: düşük, orta ya da yüksek.</span></li>
+      <li><span>Risk ile aktif lezyon birlikte değerlendirilir: koruyucu plan ve takip aralığı buna göre belirlenir.</span></li>
+    </ol>
+    <p class="dur"><b>Dolgudan önce klinik sorumlusuna gösterilir:</b> kserostomi ya da baş-boyun radyoterapisi hikayesi olan hasta; çok sayıda aktif lezyonu olan hasta. Yalnız dolgu yapmak hastalığı durdurmaz.</p>
+    <details><summary>Ayrıntı: risk etkenleri</summary>
+      <ul>
+        <li><b>Hastada:</b> baş-boyun radyoterapisi, kserostomi (hastalık, ilaç), yetersiz oral hijyen, florürden yararlanmama, sık şekerli içecek ve atıştırma, yalnız ağrıyınca gelme. [1]</li>
+        <li><b>Ağızda:</b> tükürük azlığı, aktif lezyonlar ve önceki çürükler, plak tutan yerlerde kalın plak, plak tutan aparey ve restorasyon, açık kök yüzeyi, çürüğe bağlı ekspoze pulpa, apse ya da fistül. [1]</li>
+        <li>Düşük risk: yüksek risk etkeni yok, diğer etkenler düşük düzeyde. Yüksek risk: yüksek risk etkenlerinden biri var ya da birkaç küçük etken bir arada. Arası orta risktir. [1]</li>
+        <li>İnaktif lezyonun ilerleme olasılığı aktif lezyondan düşüktür. Tedavi kararı evreye ve aktifliğe birlikte bakılarak verilir. [1]</li>
+        <li>Çocukta çürük riski: <a href="pedodonti.html#curuk-riski">pedodonti</a>. Sistemik hastalık ve ilaç hikayesi: <a href="her-klinikte.html#anamnez">her klinikte, anamnez</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="karar">
+    <h2>Dolgu mu, koruyucu tedavi mi</h2>
+    <p>Kararı üç şey belirler: lezyon aktif mi, kavite var mı, kavite temizlenebiliyor mu. [4]</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Lezyon</th><th>Yapılan</th><th>Not</th></tr>
+      <tr><td>İnaktif</td><td>Tedavi gerekmez, takip edilir.</td><td>Biçim, işlev ya da estetik için restorasyon yapılabilir.</td></tr>
+      <tr><td>Aktif, kavite yok</td><td>Noninvaziv ya da mikroinvaziv tedavi.</td><td>Frez kullanılmaz.</td></tr>
+      <tr><td>Aktif, kavite var, hasta temizleyebiliyor</td><td>Çoğu kez noninvaziv ya da mikroinvaziv tedavi.</td><td>Plak kaldırılabiliyorsa lezyon durdurulabilir.</td></tr>
+      <tr><td>Aktif, kavite var, temizlenemiyor</td><td>Restorasyon.</td><td>Amaç biçimi, işlevi ve estetiği geri vermektir.</td></tr>
+    </table></div>
+    <figure class="sema">
+      <svg viewBox="0 0 320 128" role="img" aria-label="Arayüz lezyonunun radyografik derinliği: E1 ve E2 minede, D1 dentinin dış üçlüsünde, D2 orta üçlüsünde, D3 iç üçlüsünde. E1 ile D1 arasında kavite olası değildir, D2 ve D3 çoğu kez kavitelidir, temizlenemiyorsa restorasyon yapılır">
+        <g stroke="currentColor" stroke-width="2">
+          <rect x="10" y="32" width="30" height="32" fill="var(--panel)"/><rect x="40" y="32" width="30" height="32" fill="var(--panel)"/>
+          <rect x="70" y="32" width="60" height="32" fill="var(--panel)"/>
+          <rect x="130" y="32" width="60" height="32" fill="var(--kimlik)"/><rect x="190" y="32" width="60" height="32" fill="var(--kimlik)"/>
+          <rect x="250" y="32" width="60" height="32" rx="0" fill="var(--panel)" stroke-dasharray="4 3"/>
+        </g>
+        <g fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-width="4" d="M70,27 V69"/><path d="M10,70 V77 H130 V70"/><path d="M134,70 V77 H250 V70"/></g>
+        <g text-anchor="middle">
+          <text x="40" y="12">mine</text><text x="160" y="12">dentin</text><text x="280" y="12">pulpa</text>
+          <text x="25" y="26"><tspan font-weight="800">E1</tspan></text><text x="55" y="26"><tspan font-weight="800">E2</tspan></text><text x="100" y="26"><tspan font-weight="800">D1</tspan></text><text x="160" y="26"><tspan font-weight="800">D2</tspan></text><text x="220" y="26"><tspan font-weight="800">D3</tspan></text>
+          <text x="70" y="93">kavite olası değil</text><text x="70" y="107">noninvaziv yönetim</text>
+          <text x="192" y="93">çoğu kaviteli</text><text x="192" y="107">temizlenemiyorsa</text><text x="192" y="121">restorasyon</text>
+        </g>
+      </svg>
+      <figcaption>Arayüz lezyonunun bite-wing radyografideki derinliği. Sol dış yüzey, sağ pulpa. Kalın çizgi mine-dentin sınırıdır.</figcaption>
+    </figure>
+    <p class="dur"><b>Frez dişe değmeden klinik sorumlusuna gösterilir:</b> tanı, radyografi ve tedavi kararı. Kesilen diş dokusu geri gelmez.</p>
+    <details><summary>Ayrıntı: radyografi ve noninvaziv seçenekler</summary>
+      <ul>
+        <li>Arayüzde kavite gözle ve sondla çoğu kez seçilemez. Bu yüzden radyografik derinliğe bakılır. [4]</li>
+        <li><b>E1, E2 (minede):</b> kavite yoktur. [4]</li>
+        <li><b>D1 (dentinin dış üçlüsü):</b> kavite olası değildir. Başka bir bulgu yoksa kavitesiz lezyon gibi yönetilir. [4]</li>
+        <li><b>D2, D3 (dentinin orta ve iç üçlüsü):</b> çoğu kavitelidir. [4]</li>
+        <li>Oklüzal yüzde iki istisna vardır: mineyle sınırlı kavite ve kavitesiz olduğu hâlde radyografide dentinin orta ya da iç üçlüsüne inmiş lezyon. Bunlarda karar klinik sorumlusuyla verilir. [4]</li>
+        <li>ICDAS radyografi kodlarında karşılıkları: minenin dış yarısı 1, iç yarısı 2, dentinin dış üçlüsü 3, orta üçlüsü 4, iç üçlüsü 5, pulpaya ulaşmış 6. [1]</li>
+      </ul>
+      <h3>Noninvaziv ve mikroinvaziv seçenekler</h3>
+      <ul>
+        <li><b>Noninvaziv:</b> plak kontrolü, şekerin azaltılması, florürlü macun, klinikte florür verniği ya da jeli. Florür ürünleri: <a href="/dent-hesap/florur.html">dent-hesap</a>. [4] [5]</li>
+        <li><b>Mikroinvaziv:</b> fissür örtücü, arayüzde rezin infiltrasyonu. Diş dokusu kesilmez. Örtücünün uygulanışı: <a href="pedodonti.html#fissur-ortucu">pedodonti, fissür örtücü</a>. [4] [5]</li>
+        <li>Kaviteli lezyonu durdurmak için gümüş diamin florür de kullanılır. Lezyonu siyaha boyar; hastaya önceden anlatılır. [5]</li>
+        <li>Takip aralığı çürük riskine göre belirlenir. Kontrolde lezyonun evresi ve aktifliği yeniden yazılır. [1]</li>
+        <li>İlke: çürük erken yakalanır, başlangıç lezyonu geri döndürülmeye çalışılır, kesmek gerekiyorsa en az doku kesilir, restorasyon yenilenmek yerine onarılır. [6]</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1] [4] [5] [6]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="kok-curugu">
+    <h2>Kök çürüğü</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Evre</th><th>Görünüm</th><th>Aktifse yapılan</th></tr>
+      <tr><td>Başlangıç</td><td>Kök yüzeyinde ya da mine-sement sınırında sınırı belli renklenme. Yüzey kaybı 0,5 mm'den az.</td><td>Noninvaziv: oral hijyen, florür verniği, yüksek florürlü macun, tükürüğün artırılması.</td></tr>
+      <tr><td>Orta</td><td>Renklenme ve kavite. Yüzey kaybı 0,5–2 mm.</td><td>Restorasyon: cam iyonomer ya da kompozit. Noninvaziv önlemler sürer.</td></tr>
+      <tr><td>İleri</td><td>Renklenme ve kavite. Yüzey kaybı 2 mm'den çok.</td><td>Restorasyon. Noninvaziv önlemler sürer.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Diş eti çekilmesi olan her dişin kök yüzeyi temizlenir, kurutulur, bakılır.</span></li>
+      <li><span>Lezyonun tabanı top uçlu sondla hafifçe yoklanır: yumuşak ya da deri kıvamındaysa aktif, sert ve parlaksa inaktiftir.</span></li>
+      <li><span>İnaktif lezyon restore edilmez. Hassasiyet ya da estetik sorun varsa restore edilebilir.</span></li>
+      <li><span>Restorasyonda nem kontrolü zordur: retraksiyon ipi kullanılır, malzeme buna göre seçilir (<a href="#cam-iyonomer">cam iyonomer</a>).</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> lezyon diş etinin altına iniyorsa; dişi çepeçevre sarıyorsa; hastada kserostomi varsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Aktif kök çürüğü çoğu kez diş eti kenarının 1 mm yakınındadır, plak tutan yerdedir, yüzeyi mattır. [1]</li>
+        <li>Abrazyon ve erozyon çürük değildir: yüzey düz, parlak ve serttir, renklenme yoktur. Abrazyonun sınırı keskin, erozyonun sınırı belirsizdir. [1]</li>
+        <li>Açık kök yüzeyi sayısı arttıkça kök çürüğü riski artar. [1]</li>
+        <li>Kök çürüğünün yönetimine ilişkin kanıt zayıftır; öneriler büyük ölçüde uzman görüşüdür. [1]</li>
+        <li>Florür ürünleri: <a href="/dent-hesap/florur.html">dent-hesap</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [1]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="siniflar">
+    <h2>Kavite sınıfları (Black)</h2>
+    <div class="bicimler"><figure><svg viewBox="0 0 60 60" role="img" aria-label="Sınıf I: molar oklüzal yüzde fissür kavitesi"><path d="M30 10Q36 6 44 8Q55 11 55 22Q56 30 55 38Q54 50 43 52Q36 53 30 50Q24 53 17 52Q6 50 5 38Q4 30 5 22Q5 11 16 8Q24 6 30 10Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 25L14 30L10 35M14 30Q21 27 30 31Q39 34 46 30M50 25L46 30L50 35M30 11Q29 20 30 31Q31 41 30 49" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M12 27Q17 23 23 26Q26 26 27 22L27 17Q30 14 33 17L33 23Q34 27 38 26Q45 23 48 28Q50 33 45 36Q39 38 34 36L33 42Q30 45 27 42L27 36Q22 34 17 35Q10 34 12 27Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><figcaption>Sınıf I</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Sınıf II: molarda arayüzden oklüzale uzanan kavite"><path d="M30 10Q36 6 44 8Q55 11 55 22Q56 30 55 38Q54 50 43 52Q36 53 30 50Q24 53 17 52Q6 50 5 38Q4 30 5 22Q5 11 16 8Q24 6 30 10Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 25L14 30L10 35M14 30Q21 27 30 31Q39 34 46 30M50 25L46 30L50 35M30 11Q29 20 30 31Q31 41 30 49" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M5.2 19Q14 22 19 25Q26 27 32 25Q38 25 38 31Q38 37 32 36Q25 34 19 35Q14 38 5.2 41Q4 30 5.2 19Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><figcaption>Sınıf II</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Sınıf III: kesici dişin arayüzünde kavite, kesici köşe sağlam"><g fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20,6 Q30,2 40,6 Q50,30 48,52 L12,52 Q10,30 20,6 Z"/><path fill="var(--kimlik)" d="M44.9,20.2 Q35,30 48.1,38.6 Q47.5,29 44.9,20.2 Z"/></g></svg><figcaption>Sınıf III</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Sınıf IV: kesici dişin arayüzünde kavite, kesici köşe kayıp"><g fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20,6 Q30,2 40,6 Q50,30 48,52 L12,52 Q10,30 20,6 Z"/><path fill="var(--kimlik)" d="M48,52 L33,52 L47.8,34 Z"/></g></svg><figcaption>Sınıf IV</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Sınıf V: servikal üçlüde kavite"><g fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20,6 Q30,2 40,6 Q50,30 48,52 L12,52 Q10,30 20,6 Z"/><ellipse fill="var(--kimlik)" cx="30" cy="14" rx="9" ry="4.5"/></g></svg><figcaption>Sınıf V</figcaption></figure><figure><svg viewBox="0 0 60 60" role="img" aria-label="Sınıf VI: tüberkül tepelerinde kavite"><path d="M30 10Q36 6 44 8Q55 11 55 22Q56 30 55 38Q54 50 43 52Q36 53 30 50Q24 53 17 52Q6 50 5 38Q4 30 5 22Q5 11 16 8Q24 6 30 10Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 25L14 30L10 35M14 30Q21 27 30 31Q39 34 46 30M50 25L46 30L50 35M30 11Q29 20 30 31Q31 41 30 49" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="19" cy="19" r="4" fill="var(--kimlik)" stroke="currentColor" stroke-width="2"/><circle cx="41" cy="19" r="4" fill="var(--kimlik)" stroke="currentColor" stroke-width="2"/><circle cx="19" cy="41" r="4" fill="var(--kimlik)" stroke="currentColor" stroke-width="2"/><circle cx="41" cy="41" r="4" fill="var(--kimlik)" stroke="currentColor" stroke-width="2"/></svg><figcaption>Sınıf VI</figcaption></figure></div>
+    <p class="not">Turuncu alan kavitedir. Sınıf I, II ve VI oklüzalden; Sınıf III, IV ve V önden görülür: kesici kenar altta, diş eti üstte.</p>
+    <div class="tablo-sar"><table>
+      <tr><th>Sınıf</th><th>Yer</th></tr>
+      <tr><td>I</td><td>Çukur ve fissürler: arka dişlerin oklüzal yüzü, molarların bukkal ve lingual çukurları, üst kesicilerin palatinal çukuru.</td></tr>
+      <tr><td>II</td><td>Premolar ve molarların arayüzü.</td></tr>
+      <tr><td>III</td><td>Kesici ve kaninlerin arayüzü. Kesici köşe sağlam.</td></tr>
+      <tr><td>IV</td><td>Kesici ve kaninlerin arayüzü. Kesici köşe de kayıp.</td></tr>
+      <tr><td>V</td><td>Bütün dişlerin bukkal ya da lingual yüzünde servikal üçlü.</td></tr>
+      <tr><td>VI</td><td>Ön dişlerin kesici kenarı, arka dişlerin tüberkül tepesi.</td></tr>
+    </table></div>
+    <p class="dur"><b>Plan değişir, klinik sorumlusuna gösterilir:</b> Sınıf II sanılan kavitede bir tüberkül desteksiz kaldıysa; Sınıf III sanılan kavitede kesici köşe desteksiz kaldıysa; kavite kenarı diş etinin altına iniyorsa.</p>
+    <details><summary>Ayrıntı: yüz kısaltmaları</summary>
+      <ul>
+        <li>Kavite, tuttuğu yüzlerin baş harfleriyle yazılır: O oklüzal, M mezial, D distal, B bukkal, L lingual, P palatinal.</li>
+        <li>MO mezial ve oklüzal, DO distal ve oklüzal, MOD üç yüz birden.</li>
+        <li>Sınıf VI Black'in özgün beş sınıfına sonradan eklenmiştir.</li>
+        <li>Sınıflama kavitenin yerini söyler. Kavitenin biçimini çürüğün yayılımı belirler. Diş yüzleri ve adları: <a href="/dis-anatomisi/">diş anatomisi</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="renk">
+    <h2>Renk seçimi</h2>
+    <ol class="sira">
+      <li><span>Randevunun başında, diş kurumadan ve rubber damdan önce seçilir. Kuruyan diş olduğundan açık görünür.</span></li>
+      <li><span>Diş temizlenir: plak ve yüzey lekesi rengi değiştirir.</span></li>
+      <li><span>Reflektör kapatılır. Gün ışığında ya da renk düzeltmeli ışıkta bakılır.</span></li>
+      <li><span>Renk anahtarı ıslatılır, dişin yanında tutulur. Bakış kısa tutulur, uzun bakınca göz yorulur.</span></li>
+      <li><span>Dentin rengi dişin servikal üçlüsünden, mine rengi kesici üçlüsünden okunur.</span></li>
+      <li><span><b>Deneme:</b> seçilen kompozitten küçük bir parça adeziv sürülmemiş dişe konur, ışınlanır, ıslakken karşılaştırılır. Sonra sondla kaldırılır.</span></li>
+      <li><span>Seçilen renkler kayda yazılır.</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> ön dişte renk iki deneme sonunda tutmuyorsa; diş komşularından belirgin koyuysa (nedeni aranır: kanal tedavisi, travma, eski dolgu).</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Kompozitin rengi sertleşince değişir. Bu yüzden deneme parçası ışınlandıktan sonra karşılaştırılır.</li>
+        <li>Renk anahtarı kompozitin kendisinden yapılmamışsa yanıltabilir. En güvenilir karşılaştırma deneme parçasıdır.</li>
+        <li>Doğal dişte renk tek değildir: diş eti yanında dentin kalın, renk doygundur; kesici kenarda mine translusenttir. Ön dişte bu yüzden en az iki renk kullanılır: dentin ve mine. [21]</li>
+        <li>Arka dişte çoğu kez tek renk yeter.</li>
+        <li>Ağartma planlanıyorsa renk, ağartma bittikten ve renk durulduktan sonra seçilir: <a href="#beyazlatma">diş ağartma</a>.</li>
+        <li>Renk anahtarının kullanımı, parlaklık, ton ve doygunluk sırası: <a href="protez.html#renk">protez, renk seçimi</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [21]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="izolasyon">
+    <h2>İzolasyon</h2>
+    <ol class="sira">
+      <li><span>Renk izolasyondan önce seçilir: <a href="#renk">renk seçimi</a>.</span></li>
+      <li><span>Gerekiyorsa anestezi yapılır.</span></li>
+      <li><span><b>Rubber dam:</b> klemp seçilir, dişe denenir, diş ipi bağlanır.</span></li>
+      <li><span>Arayüz restorasyonunda komşu dişler de açıkta bırakılır: matriks ve kama yerleşebilmelidir.</span></li>
+      <li><span>Rubber dam temas noktalarından diş ipiyle geçirilir. Kenarı sulkusa (diş eti oluğuna) çevrilir.</span></li>
+      <li><span><b>Rubber dam takılamıyorsa:</b> bukkale ve linguale pamuk rulo konur, sakşın (tükürük emici) çalıştırılır. Islanan rulo değiştirilir.</span></li>
+      <li><span>Kenar diş etine yakınsa retraksiyon ipi yerleştirilir.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 250" role="img" aria-label="Üstte rubber dam üstten görünür: çerçeve lastiği gerer, klemp en arkadaki dişi tutar, klempe diş ipi bağlıdır, tedavi edilen dişle birlikte komşu dişler de açıktadır. Altta kesit: rubber dam kenarı sulkusa çevrilmiştir">
+        <rect x="32" y="16" width="256" height="112" rx="4" fill="var(--panel)" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M24 10L24 124Q24 136 36 136L284 136Q296 136 296 124L296 10" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M72 61Q83 65 84.5 74Q82 84 72 87Q62 84 59.5 74Q61 65 72 61Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M63 75Q72 71 81 75" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M98 59Q110 60 110 72Q110 88 99 89Q87 88 86 74Q86 60 98 59Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M90 71L92 74L90 77M92 74Q98 76 104 74M106 71L104 74L106 77" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M123 59Q135 60 135 72Q135 88 124 89Q112 88 111 74Q111 60 123 59Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M115 71L117 74L115 77M117 74Q123 76 129 74M131 71L129 74L131 77" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M155 59.2Q159.4 56.2 165.4 57.7Q173.5 59.9 173.5 68.1Q174.2 74 173.5 79.9Q172.8 88.8 164.6 90.3Q159.4 91 155 88.8Q150.6 91 145.4 90.3Q137.2 88.8 136.5 79.9Q135.8 74 136.5 68.1Q136.5 59.9 144.6 57.7Q150.6 56.2 155 59.2Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M140.2 70.3L143.2 74L140.2 77.7M143.2 74Q148.3 71.8 155 74.7Q161.7 77 166.8 74M169.8 70.3L166.8 74L169.8 77.7M155 59.9Q154.3 66.6 155 74.7Q155.7 82.1 155 88.1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M136.6 65.9Q143.2 68.1 146.9 70.3Q152 71.8 156.5 70.3Q160.9 70.3 160.9 74.7Q160.9 79.2 156.5 78.4Q151.3 77 146.9 77.7Q143.2 79.9 136.6 82.1Q135.8 74 136.6 65.9Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M206 56Q236 54 236 74Q236 94 206 92" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M174 61Q193 54 212 61L214 53Q206 50 204 45Q193 41 182 45Q180 50 172 53Z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="193" cy="49.5" r="2.6" fill="var(--panel)"/>
+        <path d="M174 87Q193 94 212 87L214 95Q206 98 204 103Q193 107 182 103Q180 98 172 95Z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="193" cy="98.5" r="2.6" fill="var(--panel)"/>
+        <path d="M193 59.2Q197.4 56.2 203.4 57.7Q211.5 59.9 211.5 68.1Q212.2 74 211.5 79.9Q210.8 88.8 202.6 90.3Q197.4 91 193 88.8Q188.6 91 183.4 90.3Q175.2 88.8 174.5 79.9Q173.8 74 174.5 68.1Q174.5 59.9 182.6 57.7Q188.6 56.2 193 59.2Z" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M178.2 70.3L181.2 74L178.2 77.7M181.2 74Q186.3 71.8 193 74.7Q199.7 77 204.8 74M207.8 70.3L204.8 74L207.8 77.7M193 59.9Q192.3 66.6 193 74.7Q193.7 82.1 193 88.1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M235 72Q250 58 262 66Q276 76 288 60Q298 46 312 50" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="40" y="32">rubber dam</text>
+        <text x="193" y="32" text-anchor="middle">klemp</text>
+        <path d="M193,35 L193,46" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="260" y="46" text-anchor="middle">diş ipi</text>
+        <path d="M262,49 L264,66" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="148" y="122" text-anchor="middle">tedavi edilen diş</text>
+        <path d="M148,112 L143,76" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="160" y="152" text-anchor="middle">çerçeve</text>
+        <path d="M40 166Q62 186 58 208Q54 226 58 244L18 244L18 166Z" fill="var(--panel)" stroke="none"/>
+        <path d="M46 166Q63 186 58 208Q53 226 56 244" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M60 244L58 218Q62 199 74 199Q92 202 128 204L128 244Z" fill="currentColor" fill-opacity=".14" stroke="none"/>
+        <path d="M57 220Q62 199 74 199Q92 202 128 204" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M58.5 214Q61 194 74 194Q92 197 128 199" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="20" y="206">diş</text>
+        <text x="72" y="226">diş eti</text>
+        <text x="148" y="184">rubber dam</text>
+        <path d="M145,181 L118,197.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="148" y="216">kenar sulkusun içinde</text>
+        <path d="M145,212 L60,212" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </svg>
+      <figcaption>Üstte üstten bakış: komşu dişler de açıkta bırakılır, klemp arkadaki dişi tutar. Altta kesit: rubber dam kenarı sulkusa çevrilir.</figcaption>
+    </figure>
+    <p class="dur"><b>Kan ya da tükürük kontrol edilemiyorsa adeziv ve kompozit uygulanmaz.</b> Klemp tutmuyorsa ya da kavite kenarı diş eti altında kalıp kuru tutulamıyorsa klinik sorumlusuna gösterilir.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Adeziv ve kompozit neme hassastır. Asitlenmiş yüzeye tükürük ya da kan değerse bağlanma düşer; yüzey yıkanır, yeniden asitlenir.</li>
+        <li>Rubber dam ayrıca yanağı, dili ve diş etini frezden korur; küçük aletin yutulmasını önler.</li>
+        <li>Altı çalışmayı içeren derlemede, iki çalışmanın ortak sonucuna göre rubber dam ile yapılan servikal kompozit restorasyonlarda 6 ay sonunda kayıp, pamuk ruloya göre daha azdır. 12 ve 18 ayda fark gösterilememiştir (tek küçük çalışma). Kanıtın kesinliği 6 ay için düşük, sonrası için çok düşüktür. [13]</li>
+        <li>Klemp ve çerçevenin yerleşimi: <a href="endodonti.html#izolasyon">endodonti, rubber dam</a>.</li>
+        <li>Ön dişlerde rubber dam çoğu kez klempsiz, diş ipi bağıyla ya da lastik kamayla tutturulur.</li>
+        <li>Anestezi: <a href="her-klinikte.html#anestezi">her klinikte, anestezi</a>. Mandibular teknik: <a href="/mandibular-anestezi/">mandibular anestezi</a>. Maksimum doz: <a href="/dent-hesap/anestezi.html">dent-hesap</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [8] [13]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="kavite">
+    <h2>Kavite hazırlığı ve çürük temizliği</h2>
+    <ol class="sira">
+      <li><span>Çürüğe en kısa yoldan, su soğutması altında girilir. Sağlam doku kesilmez.</span></li>
+      <li><span>Kavitenin biçimini çürüğün yayılımı belirler. Küçük lezyonda derinliği de lezyon belirler; orta ve büyük kavitede başlangıç derinliği mine-dentin sınırını yaklaşık 0,2 mm geçer (dentin içinde).</span></li>
+      <li><span><b>Önce çevre:</b> kenarlar ve mine-dentin sınırı sert dentine dek temizlenir. Dolgu buraya bağlanır. [3]</span></li>
+      <li><span><b>Sonra pulpal duvar:</b> düşük devirde rond frezle ya da keskin ekskavatörle, hafif basınçla çalışılır.</span></li>
+      <li><span>Sığ ve orta derinlikteki lezyonda sıkı dentine gelince durulur. [3]</span></li>
+      <li><span>Derin lezyonda pulpa üstünde yumuşak dentin bırakılır: <a href="#derin">derin çürük</a>. [3]</span></li>
+      <li><span>Desteksiz, kırılgan mine kaldırılır. Kenarlar düzeltilir.</span></li>
+      <li><span>Arayüzde komşu diş metal bantla ya da koruyuculu kamayla korunur.</span></li>
+      <li><span>Kavite yıkanır, kurutulur, sond ve ayna ile kontrol edilir.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 340 176" role="img" aria-label="Çürük temizliğinde nerede durulur, iki diş kesiti: sığ ve orta lezyonda pulpal duvarda sıkı dentinde, derin lezyonda pulpa üstünde yumuşak dentinde durulur; ikisinde de çevre sert dentindir">
+        <path d="M28 152Q28 128 24 116Q10 96 14 72Q18 44 36 36Q48 44 62 60Q76 44 88 36Q106 44 110 72Q114 96 100 116Q96 128 96 152" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M24 116Q26 88 28 76Q30 56 38 52Q50 62 62 76Q74 62 86 52Q94 56 96 76Q98 88 100 116" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M48 152L46 124Q42 110 46 110Q52 118 62 118Q72 118 78 110Q82 110 78 124L76 152" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M48.4 82L75.6 82L72 89Q62 91 52 89Z" fill="var(--kimlik)" fill-opacity="0.4" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M45 34L48 82L76 82L79 34Z" fill="var(--panel)"/>
+        <path d="M45.6 42L48 82L76 82L78.4 42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M244 152Q244 128 240 116Q226 96 230 72Q234 44 252 36Q264 44 278 60Q292 44 304 36Q322 44 326 72Q330 96 316 116Q312 128 312 152" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M240 116Q242 88 244 76Q246 56 254 52Q266 62 278 76Q290 62 302 52Q310 56 312 76Q314 88 316 116" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M264 152L262 124Q258 110 262 110Q268 118 278 118Q288 118 294 110Q298 110 294 124L292 152" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M264.4 96L291.6 96L288 104Q278 106 268 104Z" fill="var(--kimlik)" fill-opacity="1" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M261 34L264 96L292 96L295 34Z" fill="var(--panel)"/>
+        <path d="M261.6 42L264 96L292 96L294.4 42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="62" y="14" text-anchor="middle">sıkı dentin</text>
+        <path d="M62,18 L62,85.5" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="62" cy="85.5" r="1.8" fill="currentColor"/>
+        <text x="278" y="14" text-anchor="middle">yumuşak dentin</text>
+        <path d="M278,18 L278,100" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="278" cy="100" r="1.8" fill="currentColor"/>
+        <text x="170" y="74" text-anchor="middle">sert dentin</text>
+        <path d="M130,70 L80,72" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="80" cy="72" r="1.8" fill="currentColor"/>
+        <path d="M210,70 L260,72" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="260" cy="72" r="1.8" fill="currentColor"/>
+        <text x="170" y="134" text-anchor="middle">pulpa</text>
+        <path d="M150,130 L66,130" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="66" cy="130" r="1.8" fill="currentColor"/>
+        <path d="M190,130 L274,130" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="274" cy="130" r="1.8" fill="currentColor"/>
+        <text x="62" y="170" text-anchor="middle"><tspan font-weight="800">sığ ve orta lezyon</tspan></text>
+        <text x="278" y="170" text-anchor="middle"><tspan font-weight="800">derin lezyon</tspan></text>
+      </svg>
+      <figcaption>Turuncu alan pulpal duvarda bırakılan dentindir. Ölçüt renk değil, sertliktir. Çevrede her zaman sert dentine inilir.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> tabanda pembe yansıma ya da kanayan nokta varsa; çürük diş etinin altına iniyorsa; bir tüberkül desteksiz kaldıysa; kavite beklenenden çok büyüdüyse.</p>
+    <details><summary>Ayrıntı: dentinin kıvamı ve temizliğin sınırı</summary>
+      <div class="tablo-sar"><table>
+        <tr><th>Dentin</th><th>Aletle nasıl anlaşılır</th></tr>
+        <tr><td>Yumuşak</td><td>Sert alet bastırılınca biçim değiştirir. Keskin ekskavatörle az kuvvetle, kolayca kalkar.</td></tr>
+        <tr><td>Deri kıvamı</td><td>Bastırınca biçim değiştirmez. Yine de fazla kuvvet gerekmeden kaldırılabilir.</td></tr>
+        <tr><td>Sıkı</td><td>El aletine direnir. Kaldırmak için basınç gerekir.</td></tr>
+        <tr><td>Sert</td><td>Ancak keskin kenarlı alet ya da frez kaldırır. Sond gezdirilince kazıma sesi duyulur.</td></tr>
+      </table></div>
+      <div class="tablo-sar"><table class="uc">
+        <tr><th>Yöntem</th><th>Nerede durulur</th><th>Ne zaman</th></tr>
+        <tr><td>Sıkı dentine dek selektif temizlik</td><td>Pulpal duvarda sıkı dentin, çevrede sert dentin.</td><td>Sığ ve orta derinlikte lezyon.</td></tr>
+        <tr><td>Yumuşak dentine dek selektif temizlik</td><td>Pulpa üstünde yumuşak dentin bırakılır, çevrede sert dentin.</td><td>Derin lezyon, vital pulpa.</td></tr>
+        <tr><td>Aşamalı temizlik</td><td>1. seans yumuşak dentinde durulur. 6–12 ay sonra sıkı dentine inilir.</td><td>Derin lezyon, daimi diş.</td></tr>
+        <tr><td>Sert dentine dek tam temizlik</td><td>Her yerde sert dentin.</td><td>Artık önerilmez.</td></tr>
+      </table></div>
+      <ul>
+        <li>Çürük doku yalnız uzun ömürlü bir restorasyona yer hazırlamak için kaldırılır. Pulpaya yakın, bakteri içeren ya da demineralize dentinin tümüyle kaldırılması gerekmez. [3]</li>
+        <li>Sıra: sağlam ve remineralize olabilecek doku korunur, sızdırmaz kenar elde edilir, pulpa korunur, restorasyonun ömrü gözetilir. [3]</li>
+        <li>Derin lezyonda öncelik pulpadır; sığ ve orta lezyonda restorasyonun ömrüdür. [3]</li>
+        <li>Rond frez kavitenin alabildiği en büyük boyda seçilir: küçük frez noktasal derinleşir.</li>
+        <li>Ön dişte görünen mine kenarına kısa bizote yapılabilir: renk geçişi yumuşar. Arka dişin oklüzal kenarına bizote yapılmaz.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [2] [3] [7] [8]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="derin">
+    <h2>Derin çürük ve pulpa</h2>
+    <p>Derin çürük: radyografide dentinin pulpaya yakın dörtte birine ulaşmış, pulpayla arasında sert ya da sıkı dentin kalmış lezyon. Çok derin çürük: dentinin tüm kalınlığını geçmiş lezyon. [9]</p>
+    <ol class="sira">
+      <li><span>Önce pulpa tanısı konur: ağrı hikayesi, soğuk testi, perküsyon, radyografi. Pulpa normalse, aşırı hassassa ya da hafif pulpitis varsa pulpa korunur. <a href="endodonti.html#tani">Tanı</a>.</span></li>
+      <li><span>Rubber dam takılır.</span></li>
+      <li><span>Çevre sert dentine dek temizlenir.</span></li>
+      <li><span>Pulpa üstünde yumuşak ya da sıkı dentin bırakılır. Frez pulpal duvarda gezdirilmez. [3] [9] Klasik uygulama çürüğün tümünü kaldırmaktır; hangi yöntemin uygulanacağına klinik sorumlusu karar verir.</span></li>
+      <li><span>Derin dentin kalsiyum silikat simanla ya da cam iyonomerle örtülür: <a href="#astar">astar ve kaide</a>. [9]</span></li>
+      <li><span><b>Tek seans:</b> sızdırmaz daimi restorasyon yapılır.</span></li>
+      <li><span><b>Aşamalı temizlik:</b> geçici restorasyon yapılır. 6–12 ay sonra açılır, sıkı dentine dek temizlenir, daimi restorasyon yapılır. [2]</span></li>
+      <li><span>Kayda yazılır: bırakılan dentin, konan malzeme, pulpa testlerinin sonucu.</span></li>
+    </ol>
+    <p class="dur"><b>Hemen durulur, klinik sorumlusu çağrılır:</b> pulpa ekspoze olduysa. Kaviteye tükürük değdirilmez, hava sıkılmaz, sond sokulmaz.</p>
+    <details><summary>Ayrıntı: pulpa ekspoze olursa</summary>
+      <h3>Pulpa ekspoze olursa</h3>
+      <ul>
+        <li><b>Sınıf I ekspoz:</b> sağlam dentinden geçilmiştir (travma ya da frez). Alttaki pulpanın sağlıklı olması beklenir. [9]</li>
+        <li><b>Sınıf II ekspoz:</b> derin ya da çok derin çürükten geçilmiştir. Ekspoz bakteriyle kirlenmiş bölgededir. [9]</li>
+        <li>Seçenekler: direkt pulpa kuafajı, parsiyel pulpotomi, servikal pulpotomi. Ekspoze pulpanın üstüne kalsiyum silikat siman konur, ardından daimi restorasyon yapılır. [9]</li>
+        <li>Hangisinin yapılacağına klinik sorumlusu karar verir. Kanama durdurulamıyorsa pulpa enflame sayılır.</li>
+        <li>Kontrolde pulpa testleri ve radyografi yinelenir.</li>
+        <li>Süt dişinde pulpa tedavisi: <a href="pedodonti.html#pulpa">pedodonti</a>.</li>
+      </ul>
+      <h3>Neden pulpa ekspoze edilmemeli</h3>
+      <ul>
+        <li>314 erişkinde, dentinin en az %75'ini tutan çürükte aşamalı temizlik tam temizlikle karşılaştırılmıştır. Aşamalı temizlikte pulpa ekspozu oranı 11,4 puan daha düşük bulunmuştur. [10]</li>
+        <li>Aynı çalışmada pulpası ekspoze olan dişlerin yaklaşık üçte birinde pulpa 1 yılı aşkın süre sonra vital ve sorunsuz kalmıştır (kuafajda %31,8; parsiyel pulpotomide %34,5). [10]</li>
+      </ul>
+<p class="kaynak">Kaynak: [2] [3] [9] [10]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="astar">
+    <h2>Astar ve kaide</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Kavite</th><th>Kompozit altına</th><th>Not</th></tr>
+      <tr><td>Sığ ve orta derinlikte</td><td>Bir şey konmaz.</td><td>Dentini adeziv örter.</td></tr>
+      <tr><td>Derin, pulpa ekspoze olmamış</td><td>Derin dentine kalsiyum silikat siman ya da cam iyonomer.</td><td>Yalnız pulpaya yakın bölgeye. Kenarlar ve mine açık kalır.</td></tr>
+      <tr><td>Pulpa ekspoze olmuş</td><td>Kalsiyum silikat siman.</td><td>Kararı klinik sorumlusu verir: <a href="#derin">derin çürük</a>.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Kavite kurutulur, kupkuru bırakılmaz.</span></li>
+      <li><span>Malzeme üreticinin talimatıyla karıştırılır.</span></li>
+      <li><span>Küçük bir aletle yalnız en derin bölgeye, ince tabaka hâlinde konur.</span></li>
+      <li><span>Duvarlara ve kenarlara bulaşan malzeme temizlenir: adeziv buralara bağlanacaktır.</span></li>
+      <li><span>Sertleşmesi beklenir ya da ışınlanır. Sonra adezive geçilir.</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> astar konacak nokta pembe görünüyorsa ya da kanıyorsa; hangi malzemenin konacağı belli değilse.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li><b>Astar (liner):</b> pulpaya en yakın noktayı örten ince tabaka. <b>Kaide (base):</b> eksik dentinin yerini tutan kalın tabaka.</li>
+        <li>Derin çürükte pulpa ekspoze olmamışsa derin dentinin üstüne kalsiyum silikat siman ya da cam iyonomer konması önerilir. [9]</li>
+        <li>Sınıf I ve II kompozit restorasyonlarda astarın postoperatif hassasiyeti azalttığına ilişkin kanıt tutarsızdır. Restorasyonun ömrünü değiştirdiği gösterilememiştir. [11]</li>
+        <li>Kalsiyum hidroksit astar yalnız en derin noktaya, küçük bir alana konur. Çözünür ve dentine bağlanmaz; üstü cam iyonomerle örtülür.</li>
+        <li>Öjenol içeren malzeme kompozit altında kullanılmaz: kompozitin sertleşmesini bozar.</li>
+        <li>Astar kalınlaştıkça adezivin bağlanacağı dentin alanı azalır.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [9] [11]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="adeziv">
+    <h2>Adeziv sistemler</h2>
+    <p>Üreticinin talimatı geçerlidir: süre, tabaka sayısı ve ovma her üründe ayrıdır. Şişenin üstü ve kullanım kılavuzu okunur.</p>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Sistem</th><th>Adımlar</th><th>Dikkat</th></tr>
+      <tr><td>Etch-and-rinse (asitle ve yıka), 3 adım</td><td>Fosforik asit, yıkama. Primer. Bond.</td><td>Dentin kupkuru kurutulmaz, nemli bırakılır.</td></tr>
+      <tr><td>Etch-and-rinse, 2 adım</td><td>Fosforik asit, yıkama. Primer ve bond tek şişede.</td><td>Dentin nemli bırakılır.</td></tr>
+      <tr><td>Self-etch (kendinden asitli), 2 adım</td><td>Asidik primer, yıkanmaz. Bond.</td><td>Mine kenarı önce fosforik asitle asitlenir.</td></tr>
+      <tr><td>Self-etch, 1 adım</td><td>Tek şişe, yıkanmaz.</td><td>Mine kenarı önce fosforik asitle asitlenir.</td></tr>
+      <tr><td>Üniversal</td><td>Üç yoldan biriyle: etch-and-rinse, self-etch ya da selektif asitleme.</td><td>Hangi yolun seçildiği baştan bilinir.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Kavite temiz, izolasyon tam olmalıdır. Arayüzde matriks ve kama yerindedir.</span></li>
+      <li><span><b>Asit kullanılıyorsa:</b> önce mineye, sonra dentine sürülür. Süre dolunca bol suyla yıkanır.</span></li>
+      <li><span>Kurutulur: mine tebeşir beyazı görünür. Etch-and-rinse sistemde dentin nemli ve parlak kalır.</span></li>
+      <li><span>Primer ya da adeziv fırçayla ovularak sürülür.</span></li>
+      <li><span>Hava hafifçe tutulur: çözücü uçar, tabaka incelir. Yüzey parlak ve hareketsiz olmalıdır.</span></li>
+      <li><span>Işınlanır.</span></li>
+      <li><span>Yüzeye tükürük ya da kan değdiyse baştan başlanır.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> kan ya da tükürük kontrol edilemiyorsa; eldeki adezivin hangi sistem olduğu bilinmiyorsa; asit diş etine ya da komşu dişe taştıysa (önce bol suyla yıkanır).</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li><b>Selektif asitleme:</b> fosforik asit yalnız mine kenarına sürülür, yıkanır. Dentine self-etch ya da üniversal adeziv uygulanır. [12]</li>
+        <li>Neden: fosforik asit mineyi en iyi pürüzlendirir. Self-etch adezivin asidi zayıftır, mineyi yeterince pürüzlendirmez; dentinde ise az mineral çözer ve kalan minerale kimyasal olarak bağlanır. [12]</li>
+        <li>Uzun süreli sonuçları en iyi olan iki sistem 3 adımlı etch-and-rinse ve 2 adımlı self-etch adezivdir. Önerilen yollardan biri: mineye selektif asitleme, ardından 2 adımlı self-etch. [12]</li>
+        <li>Üniversal adezivin üstünlüğü yol seçme serbestliğidir. Tek şişede çok bileşen olduğu için tabaka incedir ve su çeker; üreticinin süresi ve ovma atlanmaz. [12]</li>
+        <li>Etch-and-rinse sistemde dentin fazla asitlenir ya da kupkuru kurutulursa kolajen ağı çöker, adeziv içine giremez. Sonuç zayıf bağlanma ve hassasiyettir.</li>
+        <li>Fosforik asidin yoğunluğu ve süresi üründen ürüne değişir; ürünün kendi süresi geçerlidir. Dentinde süre aşılmaz.</li>
+        <li>Çözücü uçurulmadan ışınlanırsa adeziv tam sertleşmez. Hava çok sert tutulursa tabaka fazla incelir.</li>
+        <li>Postoperatif hassasiyetin görülme sıklığı etch-and-rinse ile self-etch arasında farklı bulunmamıştır. Belirleyici olan uygulamanın doğruluğudur. [19]</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [12] [19]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="matriks">
+    <h2>Matriks ve kama</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Kavite</th><th>Matriks</th><th>Kama</th></tr>
+      <tr><td>Sınıf I</td><td>Gerekmez. Kavite bukkal ya da palatinal oluğa uzanıyorsa o duvara bant tutulur.</td><td>Yok</td></tr>
+      <tr><td>Sınıf II, tek arayüz</td><td>Seksiyonel matriks ve halka. Çevresel bant (Tofflemire) da kullanılabilir.</td><td>Şart</td></tr>
+      <tr><td>Sınıf II, iki arayüz ya da tüberkül kaybı</td><td>Çevresel bant. İki seksiyonel matriks de kullanılabilir.</td><td>İki arayüzde de şart</td></tr>
+      <tr><td>Sınıf III</td><td>Şeffaf bant.</td><td>Diş eti kenarında</td></tr>
+      <tr><td>Sınıf IV</td><td>Şeffaf bant, şeffaf köşe kalıbı ya da palatinal silikon anahtar.</td><td>Diş eti kenarında</td></tr>
+      <tr><td>Sınıf V</td><td>Çoğu kez gerekmez. Şeffaf servikal matriks kullanılabilir.</td><td>Yok. Retraksiyon ipi.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Bant seçilir: gingival basamağın altına inmeli, üstte komşu dişin marjinal sırtını biraz aşmalıdır.</span></li>
+      <li><span>Bant yerleştirilir. Rubber dam ya da diş eti bandın altında sıkışmamalıdır.</span></li>
+      <li><span>Kama, gingival basamağın altından, geniş aralıktan (çoğu kez lingual ya da palatinal) itilir.</span></li>
+      <li><span>Sondla bakılır: bant basamağa sıkıca oturmalı, arada boşluk kalmamalıdır.</span></li>
+      <li><span><b>Seksiyonel matrikste:</b> halka takılır. Ayakları bandı bukkalden ve lingualden dişe bastırır, dişleri hafifçe ayırır.</span></li>
+      <li><span><b>Çevresel bantta:</b> bant sıkılır. Temas bölgesi burnisher ile komşu dişe doğru bastırılır.</span></li>
+      <li><span>Bant temas bölgesinde komşu dişe değmelidir.</span></li>
+      <li><span>Dolgu bitince halka ya da tutucu çıkarılır. Bant oklüzale ve yana doğru kaydırılarak alınır.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 174" role="img" aria-label="Sınıf II kavitede matriks ve kama, mezio-distal kesit: bant gingival basamağın altına iner, temas noktasında komşu dişe değer; üçgen kama basamağın altında iki dişin arasını doldurur ve bandı dişe bastırır">
+        <path d="M147 152Q147 132 154 129Q164 125 175 129Q183 132 184 152Z" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M50 152Q50 130 45 112Q28 88 31 66Q33 48 42 43Q52 42 62 33Q76 38 92 47L92 62L128 62L128 104L150 104Q148 130 146 152" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M184 152Q183 130 180 112Q178 100 171 86Q165 74 166.5 62Q169 46 180 43Q190 42 200 33Q214 38 230 47Q246 38 260 33Q270 42 280 43Q290 48 292 66Q294 88 278 112Q274 130 274 152" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M70 152L69 104Q64 86 68 86Q74 94 84 94Q94 94 100 86Q104 86 99 104L98 152" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M216 152L215 104Q210 86 214 86Q220 94 230 94Q240 94 246 86Q250 86 245 104L244 152" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M92 47Q108 38 122 33Q134 41 145 43Q155 45 160 56Q165 68 161 80Q156 94 150 104L128 104L128 62L92 62Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M164 96L153 110L151 123Q165 125 180 123L178 110Z" fill="currentColor" fill-opacity=".6" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M154 34Q153 44 158 51Q166 66 161.5 80Q157 94 150.5 104L149 121" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="184" y="14">matriks bandı</text>
+        <path d="M181,12 L154,34" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="198" y="72">temas noktası</text>
+        <path d="M196,68 L165,68" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="112" y="168" text-anchor="middle">basamak</text>
+        <path d="M118,158 L139,104" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="139" cy="104" r="1.8" fill="currentColor"/>
+        <text x="165" y="168" text-anchor="middle">kama</text>
+        <path d="M165,158 L165,114" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="165" cy="114" r="1.8" fill="currentColor"/>
+        <text x="232" y="168" text-anchor="middle">komşu diş</text>
+      </svg>
+      <figcaption>Yandan kesit. Turuncu alan doldurulacak kutudur. Kama lingual ya da palatinal aralıktan itilir, burada ucundan görünür; bandı basamağın altında dişe bastırır.</figcaption>
+    </figure>
+    <p class="dur"><b>Adezive geçmeden klinik sorumlusuna gösterilir:</b> bant gingival basamağı kapatmıyorsa; basamak kanıyorsa; bant komşu dişe değmiyorsa; komşu diş yoksa ya da temas çok genişse.</p>
+    <details><summary>Ayrıntı: matriks türleri</summary>
+      <ul>
+        <li><b>Çevresel bant:</b> dişi çepeçevre saran metal bant. Tutuculu ya da tutucusuz, kendi üstünde sıkılan türleri vardır. Kaybolan duvar birden çoksa ve tüberkül kaybında kullanılır.</li>
+        <li>Çevresel bant dişleri ayırmaz. Bant çıkınca kalınlığı kadar boşluk kalmaması için kama sıkı yerleştirilir. Düz bant temas bölgesinde burnisher ile bombelenir.</li>
+        <li><b>Seksiyonel matriks:</b> yalnız kayıp arayüzü örten, önceden bombeli kısa bant. Halka dişleri ayırdığı için temas sıkı, arayüz konveks olur. İki sağlam komşu yüzeye tutunması gerekir.</li>
+        <li><b>Şeffaf bant:</b> ön dişte kullanılır. Işığı geçirir. Kompozit konduktan sonra palatinalden parmakla sarılır, labialden çekilerek gerilir.</li>
+        <li><b>Kamanın üç işi:</b> bandı basamağa bastırıp taşkınlığı önler, dişleri hafifçe ayırıp bant kalınlığını karşılar, diş etini ve rubber damı aşağıda tutar.</li>
+        <li>Kama türleri: ahşap, plastik, şeffaf. Kesiti üçgendir; tabanı diş etine bakar.</li>
+        <li>Ön dişte bant asitten önce yerleştirilir: komşu dişi asitten ve adezivden korur.</li>
+      </ul>
+      <h3>Sık hatalar</h3>
+      <ul>
+        <li><b>Taşkın dolgu:</b> kama yok ya da gevşek, bant basamağa oturmamış.</li>
+        <li><b>Açık temas:</b> bant komşu dişe değmiyor, kama dişleri ayırmamış.</li>
+        <li><b>Düz arayüz, yüksekte temas:</b> düz bant bombelenmemiş.</li>
+        <li><b>Bandın içe çökmesi:</b> halka ya da kama geniş kutuda bandı kavitenin içine itmiş.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [8]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="kompozit">
+    <h2>Kompozit ve ışık</h2>
+    <p>Üreticinin talimatı geçerlidir: tabaka kalınlığı ve ışınlama süresi kompozite ve cihaza göre değişir.</p>
+    <ol class="sira">
+      <li><span>İlk tabaka incedir. Tabana ve gingival basamağa konur, köşelere iyice yayılır.</span></li>
+      <li><span>Her tabaka en çok 2 mm'dir. Bulk-fill kompozitte üreticinin verdiği kalınlık geçerlidir.</span></li>
+      <li><span>Arka dişte tabakalar eğik konur: bir tabaka karşılıklı iki duvara birden değmez.</span></li>
+      <li><span>Sınıf II'de önce arayüz duvarı kurulur. Kalan kavite Sınıf I gibi doldurulur.</span></li>
+      <li><span>Her tabaka ayrı ışınlanır. Işık ucu yüzeye dik, olabildiğince yakın ve sabit tutulur. [14]</span></li>
+      <li><span>Işığa bakılmaz. Mavi ışığı kesen (turuncu) gözlük ya da siper kullanılır. [14]</span></li>
+      <li><span>Son tabakada anatomi verilir: tüberkül eğimleri, oluklar, komşuyla aynı yükseklikte marjinal sırt.</span></li>
+      <li><span>Matriks bandı ışığı gölgeler: ek ışınlama düşünülür [14]; bant çıkarılınca arayüz bukkalden ve lingualden bir kez daha ışınlanır.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 330 204" role="img" aria-label="Solda tabakalı yerleştirme: tabana ince ilk tabaka, üstüne sırayla eğik dört tabaka; eğik tabakaların hiçbiri karşılıklı iki duvara birden değmez. Sağda ışık ucu dolguyu örter, yüzeye dik ve olabildiğince yakındır">
+        <path d="M25.5 166.1Q25.5 135.5 20.4 120.2Q2.5 94.7 7.6 64.1Q12.8 28.4 35.7 18.2Q51 28.4 68.8 48.8Q86.7 28.4 102 18.2Q124.9 28.4 130 64.1Q135.1 94.7 117.3 120.2Q112.2 135.5 112.2 166.1" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M20.4 120.2Q22.9 84.5 25.5 69.2Q28 43.7 38.2 38.6Q53.5 51.3 68.8 69.2Q84.1 51.3 99.4 38.6Q109.6 43.7 112.2 69.2Q114.7 84.5 117.3 120.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M51 166.1L48.4 130.4Q43.3 112.5 48.4 112.5Q56.1 122.7 68.8 122.7Q81.6 122.7 89.2 112.5Q94.3 112.5 89.2 130.4L86.7 166.1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M38.2 18.2L38.2 85.8L99.4 85.8L99.4 18.2L68.8 48.8Z" fill="var(--panel)"/>
+        <path d="M38.2 73L99.4 73L99.4 85.8L38.2 85.8Z" fill="var(--kimlik)" fill-opacity="0.15" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M38.2 42.4L38.2 73L73.9 73Z" fill="var(--kimlik)" fill-opacity="0.4" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M73.9 73L99.4 73L99.4 42.4L68.8 53.9L56.1 57.7Z" fill="var(--kimlik)" fill-opacity="0.55" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M38.2 42.4L56.1 57.7L68.8 53.9L68.8 48.8Q51 28.4 38.2 19.7Z" fill="var(--kimlik)" fill-opacity="0.2" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M99.4 42.4L68.8 53.9L68.8 48.8Q86.7 28.4 99.4 19.7Z" fill="var(--kimlik)" fill-opacity="0.35" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M38.2 19.7L38.2 85.8L99.4 85.8L99.4 19.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="68.8" y="83.4" text-anchor="middle"><tspan font-weight="800">1</tspan></text>
+        <text x="47.9" y="69.6" text-anchor="middle"><tspan font-weight="800">2</tspan></text>
+        <text x="85.4" y="67.6" text-anchor="middle"><tspan font-weight="800">3</tspan></text>
+        <text x="52.5" y="47.7" text-anchor="middle"><tspan font-weight="800">4</tspan></text>
+        <text x="91.8" y="39" text-anchor="middle"><tspan font-weight="800">5</tspan></text>
+        <text x="68.8" y="184" text-anchor="middle">tabaka en çok 2 mm</text>
+        <path d="M227.5 166.5Q227.5 145.5 224 135Q211.8 117.5 215.2 96.5Q218.8 72 234.5 65Q245 72 257.2 86Q269.5 72 280 65Q295.8 72 299.2 96.5Q302.8 117.5 290.5 135Q287 145.5 287 166.5" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M224 135Q225.8 110.5 227.5 100Q229.2 82.5 236.2 79Q246.8 87.8 257.2 100Q267.8 87.8 278.2 79Q285.2 82.5 287 100Q288.8 110.5 290.5 135" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M245 166.5L243.2 142Q239.8 129.8 243.2 129.8Q248.5 136.8 257.2 136.8Q266 136.8 271.2 129.8Q274.8 129.8 271.2 142L269.5 166.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M238 67.5Q246.8 73.8 257.2 86Q267.8 73.8 276.5 67.5L274.8 108.8L239.8 108.8Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M233.2 56L281.2 56L276.2 66L257.2 85L238.2 66Z" fill="var(--kimlik)" fill-opacity=".3"/>
+        <path d="M242.2 6L242.2 34Q233.2 40 233.2 46L233.2 56L281.2 56L281.2 46Q281.2 40 272.2 34L272.2 6" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M233.2 47L281.2 47" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="217.2" y="26" text-anchor="end">ışık ucu</text>
+        <path d="M220.2,22 L242.2,22" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="257.2" y="184" text-anchor="middle">uç yüzeye dik,</text>
+        <text x="257.2" y="198" text-anchor="middle">olabildiğince yakın</text>
+      </svg>
+      <figcaption>Sayılar yerleştirme sırasıdır. Eğik tabakalar karşılıklı iki duvara birden değmez. Her tabaka ayrı ışınlanır.</figcaption>
+    </figure>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> tabakaya tükürük ya da kan değdiyse; ışık ucu kirli, çatlak ya da kompozit bulaşmışsa; ışık ucu kavite tabanına yaklaştırılamıyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Kompozit sertleşirken büzülür. Tabaka inceyse ve az duvara değiyorsa büzülme kenarı dişten ayırmaz. Kalın tabakanın dibine ışık yetmez, dip yumuşak kalır.</li>
+        <li>Bulk-fill kompozitin sertleşme derinliği fazladır; başlıca nedeni ışığı daha çok geçirmesidir. Çoğu üründe tabaka 4 mm'ye dek çıkar. Akışkan türünün üstü normal kompozitle kapatılır. [15]</li>
+        <li>Işık ucu uzaklaştıkça ve eğildikçe kompozite ulaşan ışık azalır. Sınıf II'de gingival basamak uçtan en uzak yerdir: uç kutunun tam üstüne getirilir, süre uzatılır. [14]</li>
+        <li>Uç ışınlama boyunca kaymamalıdır: el dişe ya da çeneye dayanır. [14]</li>
+        <li>Güçlü ışık pulpayı ve diş etini ısıtır. Uzun ışınlamada ya da güçlü cihazda dişe hava tutulur. [14]</li>
+        <li>Cihazın çıkışı düzenli ölçülür. Ucu kompozit artığı kaplamışsa ışık düşer. [14]</li>
+        <li>Işınlanan tabakanın yüzeyinde kalan oksijen inhibisyon tabakası (yapışkan film) silinmez: sonraki tabaka buna bağlanır.</li>
+        <li>Aletin ucu kompozite yapışıyorsa alet kuru ve temiz olmalıdır. Aleti adezivle ıslatmak kompoziti zayıflatır.</li>
+        <li>Kompozit dolgunun adım adım kontrol listesi: <a href="/restoratif/">restoratif kontrol listesi</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [14] [15]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="on-dis">
+    <h2>Ön dişte kompozit</h2>
+    <p>Sınıf III ve IV kavite, kırık köşe. Diastema kapatma ve biçim düzeltme de aynı yolla yapılır; bunları klinik sorumlusu planlar.</p>
+    <ol class="sira">
+      <li><span>Renk seçilir: dentin ve mine rengi ayrı. <a href="#renk">Renk seçimi</a>.</span></li>
+      <li><span>Sınıf IV ve biçim düzeltmede önce palatinal silikon anahtar alınır: eski dolgudan, ağızda yapılan denemeden ya da mum modelajdan.</span></li>
+      <li><span>İzolasyon yapılır.</span></li>
+      <li><span><b>Sınıf III:</b> olabiliyorsa palatinalden girilir, labial mine korunur. Yalnız çürük kaldırılır.</span></li>
+      <li><span>Labial mine kenarına kısa bizote yapılır: geçiş görünmez olur.</span></li>
+      <li><span>Şeffaf bant ve kama yerleştirilir. Adeziv uygulanır.</span></li>
+      <li><span><b>1. tabaka:</b> silikon anahtarın üstünde ince palatinal duvar kurulur, ışınlanır.</span></li>
+      <li><span><b>2. tabaka:</b> dentin rengiyle gövde kurulur. Kesici kenara dek uzatılmaz.</span></li>
+      <li><span><b>3. tabaka:</b> mine rengiyle labial yüz ve kesici kenar örtülür.</span></li>
+      <li><span>Bitirme: boy, kesici köşeler, labial yüzün kenar çizgileri komşu dişle karşılaştırılır. Polisaj yapılır. Oklüzyonda ve protrüziv harekette temaslar kontrol edilir.</span></li>
+    </ol>
+    <figure class="sema">
+      <svg viewBox="0 0 320 198" role="img" aria-label="Üst kesicide Sınıf IV kompozitin labio-palatinal kesiti, kesici kenar altta: palatinalde silikon anahtara yaslanan ince ilk duvar, ortada dentin rengiyle gövde, labialde bizoteyi ve kesici kenarı örten mine tabakası">
+        <path d="M195.3 84L191.7 91.8L186.5 99.7L180.9 107.5L176.1 115.3L173.2 123.2L172.9 131L171.7 138.8L170.2 146.7L168.3 154.5L166.3 162.3L164.1 170.2L162 178L160 181L142 181L142 192L196 192L206 180L208 120L210 84Z" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M133 14L129 40L127 66L125.9 68.8L124.9 71.7L124.2 74.5L123.6 77.3L123.2 80.2L122.9 83L122.7 85.8L122.6 88.7L122.6 91.5L122.7 94.3L122.9 97.2L123.1 100L136.6 116L173.7 116L176.1 111.8L178.8 107.7L181.7 103.5L184.7 99.3L187.6 95.2L190.1 91L192.2 86.8L193.7 82.7L194.6 78.5L194.8 74.3L194.2 70.2L193 66L190 40L185 14" fill="var(--panel)" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M150 14Q150 60 157 92Q160 96 162 92Q168 60 168 14" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M127 66L127.9 69L128 72L128.2 75L128.4 78L128.7 81L129 84L129.5 87L129.6 90L129.7 93L129.8 96L130 99L130.3 102L130.7 105L131.1 108" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M193 66L191.9 71L191 76L189.4 81L186.9 86L184.1 91L181 96L177.5 101L173.9 106L170.6 111L167.7 116" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M173.7 116L171.7 121.2L170.9 126.3L170.8 131.5L170.1 136.7L169.2 141.8L168.1 147L166.9 152.2L165.6 157.3L164.2 162.5L162.8 167.7L161.4 172.8L160 178L154 178L155.4 172.8L156.8 167.7L158.2 162.5L159.6 157.3L160.9 152.2L162.1 147L163.2 141.8L164.1 136.7L164.8 131.5L164.9 126.3L165.7 121.2L167.7 116Z" fill="var(--kimlik)" fill-opacity=".3" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M136.6 116L137.3 119.2L138.1 122.3L138.9 125.5L139.8 128.7L140.8 131.8L141.7 135L142.8 138.2L143.9 141.3L145 144.5L146.2 147.7L147.5 150.8L148.8 154L158.1 163L159.1 159.1L160.2 155.2L161.1 151.2L162 147.3L162.9 143.4L163.6 139.5L164.3 135.6L164.8 131.7L164.8 127.8L165.1 123.8L166.1 119.9L167.7 116Z" fill="var(--kimlik)" fill-opacity=".6" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M123.1 100L123.9 106.5L125 113L126.4 119.5L128.1 126L130 132.5L132.1 139L134.4 145.5L136.9 152L139.7 158.5L142.6 165L145.7 171.5L149 178L154 178L158.1 163L148.8 154L147.5 150.8L146.2 147.7L145 144.5L143.9 141.3L142.8 138.2L141.7 135L140.8 131.8L139.8 128.7L138.9 125.5L138.1 122.3L137.3 119.2L136.6 116Z" fill="var(--kimlik)" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M123.1 100L123.9 106.5L125 113L126.4 119.5L128.1 126L130 132.5L132.1 139L134.4 145.5L136.9 152L139.7 158.5L142.6 165L145.7 171.5L149 178L160 178L161.4 172.8L162.8 167.7L164.2 162.5L165.6 157.3L166.9 152.2L168.1 147L169.2 141.8L170.1 136.7L170.8 131.5L170.9 126.3L171.7 121.2L173.7 116" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+        <text x="112" y="26" text-anchor="end"><tspan font-weight="800">labial</tspan></text>
+        <text x="212" y="26"><tspan font-weight="800">palatinal</tspan></text>
+        <text x="108" y="92" text-anchor="end">bizote</text>
+        <path d="M111,89 L129,107" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <text x="108" y="128" text-anchor="end">3 mine</text>
+        <path d="M111,124 L132.3,127" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="132.3" cy="127" r="1.8" fill="currentColor"/>
+        <text x="108" y="158" text-anchor="end">2 dentin</text>
+        <text x="108" y="171" text-anchor="end">gövdesi</text>
+        <path d="M111,154 L152,146" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="152" cy="146" r="1.8" fill="currentColor"/>
+        <text x="220" y="72">kalan diş</text>
+        <path d="M217,68 L180,76" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="180" cy="76" r="1.8" fill="currentColor"/>
+        <text x="220" y="112">silikon</text>
+        <text x="220" y="125">anahtar</text>
+        <path d="M217,110 L199,112" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="199" cy="112" r="1.8" fill="currentColor"/>
+        <text x="220" y="158">1 palatinal</text>
+        <text x="220" y="171">duvar</text>
+        <path d="M217,154 L165.3,146" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="165.3" cy="146" r="1.8" fill="currentColor"/>
+      </svg>
+      <figcaption>Yandan kesit, kesici kenar altta. Sayılar yerleştirme sırasıdır; her tabaka ayrı ışınlanır.</figcaption>
+    </figure>
+    <p class="dur"><b>Başlamadan klinik sorumlusuna gösterilir:</b> diastema kapatma, diş boyunu ya da biçimini değiştirme isteği; köşe kaybı büyükse; derin kapanış ya da bruksizm varsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Tabakalama doğal dişi izler: içte opak dentin rengi, dışta translusent mine rengi. En yalın yol iki tabakadır (dentin ve mine); gerekirse efekt renkleri eklenir. [21]</li>
+        <li>Mine tabakası kalın konursa restorasyon gri görünür. Dentin gövdesi kesici kenara dek uzatılırsa kenardaki translusensi kaybolur.</li>
+        <li>Silikon anahtar palatinal yüzün biçimini ve boyu önceden belirler; palatinal duvar elle kurulmaya çalışılmaz.</li>
+        <li>Şeffaf bant asitten önce yerleştirilir: komşu dişi asitten ve adezivden korur. <a href="#matriks">Matriks ve kama</a>.</li>
+        <li><b>Diastema kapatma ve biçim düzeltme:</b> diş kesilmez ya da çok az kesilir. Önce ağızda adezivsiz deneme yapılır; hasta sonucu görür. Diş eti ile temas noktası arasında boşluk kalmaması için kompozit diş eti kenarından başlatılır.</li>
+        <li>Çocukta kırık ön diş: <a href="pedodonti.html#travma-daimi">pedodonti, daimi diş travması</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [21]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="bitirme">
+    <h2>Bitirme, polisaj ve oklüzyon</h2>
+    <ol class="sira">
+      <li><span>Kenarlar sond ve diş ipiyle yoklanır. Taşkınlık 12 numara bistüri, ince bitirme frezi ya da zımpara şeridiyle alınır.</span></li>
+      <li><span>Biçim, ince grenli elmas ya da karbür bitirme freziyle, su altında, hafif basınçla düzeltilir.</span></li>
+      <li><span>Rubber dam çıkarılır.</span></li>
+      <li><span>Oklüzyon artikülasyon kâğıdıyla kontrol edilir: önce oklüzyon, sonra lateral ve protrüziv hareketler.</span></li>
+      <li><span>Yüksek noktalar alınır. Komşu dişlerdeki temaslar işlemden önceki gibi olmalıdır.</span></li>
+      <li><span>Temas noktası diş ipiyle denenir: ip dirençle geçmeli, yırtılmamalıdır.</span></li>
+      <li><span>Polisaj: kabadan inceye disk ve lastik, arayüzde şerit. Az basınç, ısıtmadan.</span></li>
+      <li><span>Hastaya anlatılır: uyuşukluk geçene dek yanak ve dudak ısırılmaz; dolgu yüksek gelirse geri gelinir.</span></li>
+      <li><span>Kayda yazılır: diş, yüzler, malzeme, renk, adeziv, kavitenin derinliği.</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> diş ipi temastan dirençsiz geçiyorsa ya da hiç geçmiyorsa; kenarda sondun takıldığı basamak ya da aralık varsa; oklüzyon düzeltilirken dolgu çok inceldiyse.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Pürüzlü yüzey plak tutar, renklenir, dili rahatsız eder. Diş eti kenarındaki taşkınlık diş etinde enflamasyona yol açar.</li>
+        <li>Yüksek dolgu ısırmada ağrı yapar. Hasta uyuşukken "iyi" diyebilir; kâğıdın izine bakılır.</li>
+        <li>Kâğıt izi yalnız dolguda ve koyuysa dolgu yüksektir. İz hem dolguda hem komşu dişlerde eşitse oklüzyon tamamdır.</li>
+        <li>Bitirme frezi mineye değdirilmez: sağlam mine çizilir.</li>
+        <li>Arayüzdeki taşkınlık en iyi bite-wing radyografide görülür. Kontrol radyografisi için kurumun protokolü geçerlidir.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [8]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="cam-iyonomer">
+    <h2>Cam iyonomer</h2>
+    <div class="tablo-sar"><table>
+      <tr><th>Ne zaman</th><th>Neden</th></tr>
+      <tr><td>Kök çürüğü, diş eti kenarındaki kavite</td><td>Nem kontrolü zordur; cam iyonomer neme kompozitten daha dayanıklıdır.</td></tr>
+      <tr><td>Yüksek çürük riskli hastada ara restorasyon</td><td>Florür salar, hızlı yapılır.</td></tr>
+      <tr><td>Aşamalı temizlikte geçici restorasyon</td><td>Dişe kendiliğinden bağlanır, kenarı kapatır.</td></tr>
+      <tr><td>Derin kavitede kompozit altına kaide</td><td>Eksik dentinin yerini tutar.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Alan pamuk ruloyla kurulanır. Yüzey temiz olmalıdır.</span></li>
+      <li><span>Dentin poliakrilik asitle şartlandırılır, yıkanır. Hafifçe kurutulur, kupkuru bırakılmaz.</span></li>
+      <li><span>Kapsül üreticinin süresince karıştırılır. Toz-likit türde ölçü ve oran değiştirilmez.</span></li>
+      <li><span>Malzeme parlakken, tek kütle hâlinde yerleştirilir. Matlaşan malzeme dişe bağlanmaz.</span></li>
+      <li><span>Matriksle ya da parmakla bastırılarak biçim verilir. Sertleşirken oynatılmaz.</span></li>
+      <li><span>Rezin modifiye cam iyonomer ışınlanır.</span></li>
+      <li><span>Geleneksel cam iyonomerin yüzeyi koruyucu vernikle örtülür: ilk saatlerde ıslanmamalı ve kurumamalıdır.</span></li>
+      <li><span>Bitirme üreticinin verdiği süreden önce yapılmaz. Su altında, hafif basınçla çalışılır.</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> çiğneme yükü taşıyan geniş bir kavitede cam iyonomer daimi dolgu olarak düşünülüyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Cam iyonomer asit-baz tepkimesiyle 2–3 dakikada sertleşir. Florür salar. Diş ile arasında iyon değişimiyle oluşan bir tabakayla dişe kendiliğinden bağlanır. [16]</li>
+        <li><b>Rezin modifiye cam iyonomer:</b> içine rezin (HEMA) eklenmiştir. Işınlamayla sertleşir, çalışma süresi kontrol edilebilir. Rezin yüzünden doku uyumu biraz düşer. [16]</li>
+        <li>Zayıf yanı aşınma ve kırılmaya karşı direncidir. Arka dişte yük taşıyan geniş kavitede kompozit kadar dayanmaz.</li>
+        <li><b>Sandviç teknik:</b> dentin cam iyonomerle, üstü ve mine kenarları kompozitle kapatılır.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [8] [16]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="amalgam">
+    <h2>Amalgam: tanıma, onarım, söküm</h2>
+    <div class="tablo-sar"><table>
+      <tr><th>Bulgu</th><th>Karar</th></tr>
+      <tr><td>Kenarı kapalı, çürük ve kırık yok, şikayet yok</td><td>Dokunulmaz. Yüzey matsa polisaj yapılabilir.</td></tr>
+      <tr><td>Kenarda sığ çentik, çürük yok</td><td>Takip edilir ya da kenar düzeltilir.</td></tr>
+      <tr><td>Sınırlı kırık ya da kenarda sınırlı çürük</td><td>Onarım: kusurlu bölüm çıkarılır, kompozitle tamamlanır.</td></tr>
+      <tr><td>Dolgunun altına yayılmış çürük, büyük kırık, kırık tüberkül</td><td>Söküm ve yeni restorasyon.</td></tr>
+    </table></div>
+    <p>Söküm:</p>
+    <ol class="sira">
+      <li><span>Rubber dam takılır. Cerrahi aspiratör dişin yanında tutulur.</span></li>
+      <li><span>Bol su soğutması altında çalışılır.</span></li>
+      <li><span>Amalgam öğütülmez: frezle birkaç parçaya bölünür, parçalar el aletiyle kaldırılır.</span></li>
+      <li><span>Kavite yıkanır. Altta çürük ve çatlak aranır.</span></li>
+      <li><span>Amalgam parçaları amalgam atık kabına konur, çöpe ya da lavaboya atılmaz.</span></li>
+    </ol>
+    <p class="dur"><b>Sökmeden önce klinik sorumlusuna gösterilir:</b> her amalgam dolgu. Sağlam amalgam yalnız rengi yüzünden sökülmez.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Amalgam gümüş, kalay, bakır ve cıva alaşımıdır. Gri-gümüş renklidir, radyografide tam radyoopaktır. Dişe bağlanmaz; kavitenin biçimiyle tutunur.</li>
+        <li>Eski amalgamın çevresindeki gri-mavi renklenme çoğu kez metalin dentine geçmesindendir, tek başına çürük demek değildir. Kenarda sondun girdiği yumuşak doku ya da radyografide radyolüsensi aranır.</li>
+        <li>Kusurlu amalgamda da seçenekler aynıdır: dokunmamak, düzeltmek, onarmak, yenilemek. [20]</li>
+        <li>Söküm sırasında cıva buharı ve ince toz çıkar. Su spreyi ve cerrahi aspiratör bunu azaltır. Rubber dam parçaların yutulmasını önler; cıva buharından koruyup korumadığı tartışmalıdır.</li>
+        <li>Avrupa Birliği'nde amalgam 1 Ocak 2025'ten beri, hastanın tıbbi durumu zorunlu kılmadıkça kullanılmamaktadır. [25] Türkiye'deki uygulama için kurumun protokolü geçerlidir.</li>
+        <li>Amalgam başka bir metal restorasyona değdiğinde hasta kısa süreli, keskin bir ağrı duyabilir (galvanik akım).</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [20] [25]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="inley">
+    <h2>İnley ve onley: tanıma</h2>
+    <div class="tablo-sar"><table>
+      <tr><th>Terim</th><th>Kapsadığı yer</th></tr>
+      <tr><td>İnley</td><td>Tüberküllerin arasında kalır. Tüberkül örtmez.</td></tr>
+      <tr><td>Onley</td><td>Bir ya da birkaç tüberkülü örter.</td></tr>
+      <tr><td>Overley</td><td>Bütün tüberkülleri örter.</td></tr>
+    </table></div>
+    <p>Ağız dışında yapılıp dişe simante edilen restorasyonlardır (indirekt). Direkt kompozit yerine şu durumlarda düşünülür:</p>
+    <ol class="sira">
+      <li><span>Kavite geniş: kalan duvarlar ince ya da bir tüberkül kayıp.</span></li>
+      <li><span>Temas noktası ve arayüz biçimi matriksle kurulamıyor.</span></li>
+      <li><span>Kanal tedavili arka dişte tüberküllerin örtülmesi gerekiyor.</span></li>
+      <li><span>Aynı kadranda birkaç büyük restorasyon birden yapılacak.</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> direkt dolguya başlanmış bir kavitede tüberkül desteksiz kaldıysa ya da kırıldıysa. Direkt mi indirekt mi kararını klinik sorumlusu verir.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Malzeme: seramik, kompozit ya da metal. İki seansta (ölçü, geçici, simantasyon) ya da dijital ölçü ve CAD/CAM ile tek seansta yapılır.</li>
+        <li>Direkt ve indirekt kompozit inleyleri karşılaştıran çalışmalarda 5 ve 11 yıl sonunda başarısızlık riski farklı bulunmamıştır. Çalışma sayısı azdır. [23]</li>
+        <li>Seramik inley, onley ve overleylerde sağkalım 5 yılda %92–95, 10 yılda %91 bulunmuştur. En sık başarısızlık nedeni kırıktır. [22]</li>
+        <li>İndirekt restorasyon daha çok diş preparasyonu, daha çok seans ve laboratuvar gerektirir. Küçük ve orta kavitede direkt kompozit tercih edilir.</li>
+        <li>Preparasyon, ölçü, geçici ve simantasyon: <a href="protez.html#preparasyon">protez, preparasyon</a>, <a href="protez.html#olcu">ölçü</a>, <a href="protez.html#simantasyon">simantasyon</a>. Kanal tedavili diş: <a href="protez.html#post-kor">post-kor</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [22] [23]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="servikal">
+    <h2>Çürüksüz servikal lezyon</h2>
+    <div class="tablo-sar"><table>
+      <tr><th>Durum</th><th>Yapılan</th></tr>
+      <tr><td>Sığ lezyon, semptom yok, ilerlemiyor</td><td>Etken giderilir. Lezyon fotoğrafla ya da modelle takip edilir.</td></tr>
+      <tr><td>Hassasiyet var</td><td>Etken giderilir. Hassasiyet giderici uygulanır: <a href="#duyarlilik">dentin hassasiyeti</a>.</td></tr>
+      <tr><td>Lezyon ilerliyor, derin, plak tutuyor ya da estetiği bozuyor</td><td>Adeziv restorasyon (kompozit).</td></tr>
+      <tr><td>Diş eti çekilmesi belirgin</td><td>Kök yüzeyinin örtülmesi için periodontoloji görüşü alınır: <a href="periodontoloji.html#muayene">periodontoloji</a>.</td></tr>
+    </table></div>
+    <p>Restorasyon son seçenektir. [17] Yapılacaksa:</p>
+    <ol class="sira">
+      <li><span>Etken aranır: sert fırçalama (abrazyon), asitli yiyecek-içecek ve reflü (erozyon), oklüzal yük.</span></li>
+      <li><span>Renk seçilir. İzolasyon: rubber dam ve servikal klemp ya da retraksiyon ipi ve pamuk rulo.</span></li>
+      <li><span>Yüzey pomza ile temizlenir. Parlak, sertleşmiş dentin frezle hafifçe pürüzlendirilir.</span></li>
+      <li><span>Mine kenarı fosforik asitle asitlenir. Adeziv üreticinin talimatıyla uygulanır.</span></li>
+      <li><span>Kompozit ince tabakalarla konur, ışınlanır.</span></li>
+      <li><span>Diş eti kenarında taşkınlık bırakılmaz. Polisaj yapılır.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> lezyon pulpaya yakınsa; diş eti kenarı kuru tutulamıyorsa; lezyon kök çürüğünden ayırt edilemiyorsa (<a href="#kok-curugu">kök çürüğü</a>).</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Çürüksüz servikal lezyon: dişin boyun bölgesinde çürük dışı nedenlerle doku kaybı. Tek nedeni yoktur; erozyon, abrazyon ve belki oklüzal yük birlikte etki eder. Yaşla artar. [17]</li>
+        <li>Takip mi, restorasyon mu: lezyonun ilerlemesine ve pulpayı, işlevi, estetiği ne ölçüde etkilediğine bakılır. [17]</li>
+        <li>Bu restorasyonların ömrünü kompozitin türünden çok adeziv ve uygulamanın doğruluğu belirler. Kenarlar zamanla bozulur; yıllık kontrolde yeniden polisaj yapılır. [17]</li>
+        <li>Rubber dam ile yapılan servikal kompozitlerde 6 ay sonunda kayıp pamuk ruloya göre daha az bulunmuştur; kanıtın kesinliği düşüktür. [13]</li>
+        <li>Nem kontrolü sağlanamıyorsa cam iyonomer seçenektir: <a href="#cam-iyonomer">cam iyonomer</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [13] [17]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="duyarlilik">
+    <h2>Dentin hassasiyeti</h2>
+    <ol class="sira">
+      <li><span>Ağrı sorulur: kısa ve keskindir; soğuk, hava, dokunma, tatlı ya da ekşiyle başlar, uyaran kalkınca geçer.</span></li>
+      <li><span>Açık dentin aranır: diş eti çekilmesi, servikal aşınma.</span></li>
+      <li><span>Başka nedenler dışlanır: çürük, çatlak, kırık ya da sızdıran dolgu, yüksek dolgu, pulpitis.</span></li>
+      <li><span>Etken giderilir: sert fırçalama, sık asitli yiyecek ve içecek.</span></li>
+      <li><span>Evde hassasiyet giderici macun, klinikte florür verniği ya da dentini örten adeziv uygulanır.</span></li>
+      <li><span>Doku kaybı belirginse restorasyon düşünülür: <a href="#servikal">çürüksüz servikal lezyon</a>.</span></li>
+    </ol>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> ağrı uyaran kalktıktan sonra sürüyorsa ya da spontansa (<a href="endodonti.html#tani">pulpa tanısı</a> gerekir); tedaviye karşın geçmiyorsa.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Dentin hassasiyeti: açık dentinde uyaranla gelen kısa ve keskin ağrı. Başka bir diş hastalığıyla açıklanamaz. [18]</li>
+        <li>En çok kabul gören açıklama hidrodinamik kuramdır: ağza açık dentin tübüllerindeki sıvı hareket eder, pulpadaki sinir uçlarını uyarır. Tübüllerin ağızdan pulpaya dek açık olması gerekir. [18]</li>
+        <li>Dentini açan başlıca nedenler: diş eti çekilmesi, periodontal hastalık ve tedavisi, erozyon, abrazyon. [18]</li>
+        <li>Hassasiyet gidericiler tübülü tıkar ya da siniri yatıştırır. Florür ürünleri: <a href="/dent-hesap/florur.html">dent-hesap</a>.</li>
+        <li>Yeni yapılmış dolgudan sonraki hassasiyet ayrı bir konudur: <a href="#sorunlar">postoperatif hassasiyet</a>.</li>
+        <li>Muayene, test ve periodontal tedavi sonrası hassasiyet: <a href="periodontoloji.html#duyarlilik">periodontoloji, dentin hassasiyeti</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [18]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="beyazlatma">
+    <h2>Diş ağartma: tanıma</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Yöntem</th><th>Nasıl</th><th>Not</th></tr>
+      <tr><td>Evde, plakla</td><td>Kişiye özel plağa düşük yoğunluklu peroksit jeli konur, günlerce kullanılır.</td><td>Plağı ve süreyi klinik sorumlusu belirler.</td></tr>
+      <tr><td>Klinikte</td><td>Diş etine koruyucu bariyer konur, yüksek yoğunluklu peroksit jeli dişe sürülür.</td><td>Jel diş etine ve dudağa değmemelidir.</td></tr>
+      <tr><td>Kanal tedavili dişte içten</td><td>Ağartıcı pulpa odasına konur, geçici dolguyla kapatılır.</td><td>Kanal dolgusunun üstü önce örtülür.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Renklenmenin nedeni aranır: yüzey lekesi, çürük, eski dolgu, pulpa nekrozu, gelişim kusuru.</span></li>
+      <li><span>Önce temizlik yapılır. Yüzey lekesi temizlikle gider, ağartma gerekmeyebilir.</span></li>
+      <li><span>Çürük, sızdıran dolgu ve açık dentin ağartmadan önce tedavi edilir.</span></li>
+      <li><span>Hastaya anlatılır: dolgu ve kronların rengi açılmaz, sonradan değiştirilmeleri gerekebilir.</span></li>
+      <li><span>Başlangıç rengi renk anahtarıyla ve fotoğrafla kayda geçirilir.</span></li>
+      <li><span>Üreticinin talimatı aşılmaz: yoğunluk, süre, yineleme.</span></li>
+    </ol>
+    <p class="dur"><b>Ağartma kararını klinik sorumlusu verir.</b> Jel diş etine değdiyse hemen bol suyla yıkanır, klinik sorumlusuna gösterilir.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Hidrojen peroksit ve karbamid peroksitle ağartma, üreticinin talimatına uyulduğunda güvenli ve etkilidir. [24]</li>
+        <li>Bilinen yan etkiler: geçici diş hassasiyeti ve diş eti irritasyonu. Ayrıca yüzeyin pürüzlenmesi ve yumuşaması, restorasyonların bozulması ve renk değiştirmesi bildirilmiştir. [24]</li>
+        <li>Hasta yan etkileri tanıyacak biçimde bilgilendirilir. [24]</li>
+        <li>Ağartmadan hemen sonra kompozit iyi bağlanmaz ve renk henüz durulmamıştır. Restorasyon ertelenir; süre için kurumun protokolü geçerlidir.</li>
+        <li>Gebelikte, emzirmede ve çocukta ağartma için kurumun protokolüne bakılır.</li>
+        <li>Kanal tedavili dişin içten ağartılması kanal dolgusunun durumuna bağlıdır: <a href="endodonti.html#bitim">endodonti</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [24]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="sorunlar">
+    <h2>Sık hatalar ve postoperatif hassasiyet</h2>
+    <div class="tablo-sar"><table class="uc">
+      <tr><th>Şikayet ya da bulgu</th><th>Olası neden</th><th>Yapılan</th></tr>
+      <tr><td>Isırınca ağrı</td><td>Yüksek dolgu. Seyrek olarak çatlak tüberkül ya da dolgunun altında boşluk.</td><td>Oklüzyon kâğıtla kontrol edilir, yüksek nokta alınır.</td></tr>
+      <tr><td>Soğukta kısa süren ağrı</td><td>Derin kavite. Dentinin fazla asitlenmesi ya da fazla kurutulması. Adezivin eksik uygulanması.</td><td>Çoğu kez haftalar içinde azalır, takip edilir. Azalmıyorsa dolgu yenilenir.</td></tr>
+      <tr><td>Spontan, uzun süren ya da gece gelen ağrı</td><td>Şiddetli pulpitis.</td><td><a href="endodonti.html#tani">Pulpa tanısı</a> konur.</td></tr>
+      <tr><td>Diş ipi takılıyor, yırtılıyor</td><td>Arayüzde taşkınlık.</td><td>Şerit ya da bistüriyle düzeltilir. Düzelmiyorsa dolgu onarılır.</td></tr>
+      <tr><td>Yemek sıkışıyor</td><td>Açık ya da düz temas.</td><td>Arayüz yeniden yapılır.</td></tr>
+      <tr><td>Kenarda beyaz çizgi ya da renklenme</td><td>Kenar açıklığı, desteksiz minenin kırılması.</td><td>Polisaj ya da onarım.</td></tr>
+      <tr><td>Dolguda boşluk, kabarcık</td><td>Kalın tabaka, köşeye yayılmamış kompozit.</td><td>Yüzeydeyse onarılır.</td></tr>
+      <tr><td>Dolgu düştü</td><td>Islanmış yüzey, eksik adeziv ya da eksik ışınlama.</td><td>Neden bulunur, dolgu yeniden yapılır.</td></tr>
+    </table></div>
+    <p class="dur"><b>Klinik sorumlusuna gösterilir:</b> spontan ya da uzun süren ağrı; ısırmada keskin ağrı (çatlak olabilir); şişlik ya da fistül.</p>
+    <details><summary>Ayrıntı: hassasiyet nasıl önlenir</summary>
+      <ul>
+        <li>İzolasyon baştan sona korunur.</li>
+        <li>Çürük temizliği su soğutması altında, hafif basınçla yapılır. Dentin uzun süre hava ile kurutulmaz.</li>
+        <li>Asit süresi aşılmaz. Etch-and-rinse sistemde dentin nemli bırakılır.</li>
+        <li>Adeziv ovularak sürülür, çözücü uçurulur, ışınlanır.</li>
+        <li>Kompozit ince tabakalarla konur, her tabaka yeterince ışınlanır.</li>
+        <li>Oklüzyon rubber dam çıkınca kontrol edilir.</li>
+        <li>Arka diş kompozitlerinde postoperatif hassasiyet riski etch-and-rinse ile self-etch adeziv arasında farklı bulunmamıştır. [19]</li>
+        <li>Kompozit altına astar koymanın hassasiyeti azalttığına ilişkin kanıt tutarsızdır. [11]</li>
+      </ul>
+      <p class="kaynak">Kaynak: [7] [11] [19]</p>
+    </details>
+  </article>
+
+  <article class="panel islem" id="onarim">
+    <h2>Onarım mı, yenileme mi</h2>
+    <div class="tablo-sar"><table>
+      <tr><th>Bulgu</th><th>Karar</th></tr>
+      <tr><td>Küçük kusur, klinik sorun yok</td><td>Dokunulmaz, takip edilir.</td></tr>
+      <tr><td>Yüzeyde pürüz ya da renklenme, küçük taşkınlık, kenarda yüzeysel renklenme</td><td>Düzeltme ve polisaj. Yeni malzeme eklenmez.</td></tr>
+      <tr><td>Sınırlı kusur: küçük kırık, bir bölgede kenar açıklığı, kenarda sınırlı çürük</td><td>Onarım: kusurlu bölüm çıkarılır, yenisi eklenir.</td></tr>
+      <tr><td>Dolgunun altına yayılmış çürük, büyük kırık, kusurun çoğu yeri tutması, onarıma ulaşılamaması</td><td>Yenileme.</td></tr>
+    </table></div>
+    <ol class="sira">
+      <li><span>Kusurlu bölüm ve varsa çürük kaldırılır. Sağlam dolgu yerinde bırakılır.</span></li>
+      <li><span>İzolasyon sağlanır.</span></li>
+      <li><span>Eski kompozitin yüzeyi elmas frezle pürüzlendirilir.</span></li>
+      <li><span>Mine ve dentin asitlenir, yıkanır, kurutulur.</span></li>
+      <li><span>Adeziv hem dişe hem eski kompozite sürülür. Silan gerekip gerekmediğine ürünün talimatından bakılır.</span></li>
+      <li><span>Kompozit konur, ışınlanır, bitirilir.</span></li>
+    </ol>
+    <p class="dur"><b>Durulur, klinik sorumlusuna gösterilir:</b> dolgunun altında çürük şüphesi varsa (radyografiye bakılır); kusurun sınırı görülemiyorsa; diş daha önce birkaç kez restore edilmişse.</p>
+    <details><summary>Ayrıntı</summary>
+      <ul>
+        <li>Dört seçenek vardır: dokunmamak, düzeltmek, onarmak, yenilemek. Yenileme en son seçenektir. [20]</li>
+        <li>Her yenilemede kavite büyür, diş zayıflar. Onarım diş dokusunu korur ve dolgunun ömrünü uzatır. [3] [6] [20]</li>
+        <li>Kenar renklenmesi tek başına çürük demek değildir. Kenarda sondun girdiği yumuşak doku ya da radyografide radyolüsensi aranır.</li>
+        <li>Onarımın uzun süreli sonuçlarına ilişkin kontrollü çalışma azdır. [20]</li>
+        <li>Amalgam dolgunun onarımı ve sökümü: <a href="#amalgam">amalgam</a>.</li>
+      </ul>
+      <p class="kaynak">Kaynak: [3] [6] [20]</p>
+    </details>
+  </article>
+
+  </div>
+
+  <section class="panel kaynakca" style="margin-top:22px">
+    <h2 style="font-size:20px">Kaynaklar</h2>
+    <ol>
+      <li>Pitts NB, Ismail AI, Martignon S, Ekstrand K, Douglas GVA, Longbottom C. ICCMS Guide for Practitioners and Educators. Londra: ICDAS Foundation; Aralık 2014. doi:10.5281/zenodo.853106</li>
+      <li>Innes NPT, Frencken JE, Bjørndal L, ve ark. Managing carious lesions: consensus recommendations on terminology. Adv Dent Res. 2016;28(2):49-57.</li>
+      <li>Schwendicke F, Frencken JE, Bjørndal L, ve ark. Managing carious lesions: consensus recommendations on carious tissue removal. Adv Dent Res. 2016;28(2):58-67.</li>
+      <li>Schwendicke F, Splieth C, Breschi L, ve ark. When to intervene in the caries process? An expert Delphi consensus statement. Clin Oral Investig. 2019;23(10):3691-703.</li>
+      <li>Slayton RL, Urquhart O, Araujo MWB, ve ark. Evidence-based clinical practice guideline on nonrestorative treatments for carious lesions: a report from the American Dental Association. J Am Dent Assoc. 2018;149(10):837-49.e19.</li>
+      <li>FDI World Dental Federation. Minimally Invasive Intervention for Caries Management (MIICM). FDI policy statement. Revize sürüm, Prag; 2026.</li>
+      <li>Ritter AV, Boushell LW, Walter R, editörler. Sturdevant's Art and Science of Operative Dentistry. 7. baskı. Elsevier; 2019.</li>
+      <li>Banerjee A, Watson TF. Pickard's Guide to Minimally Invasive Operative Dentistry. 10. baskı. Oxford University Press; 2015.</li>
+      <li>European Society of Endodontology; Duncan HF, Galler KM, Tomson PL, ve ark. European Society of Endodontology position statement: management of deep caries and the exposed pulp. Int Endod J. 2019;52(7):923-34.</li>
+      <li>Bjørndal L, Reit C, Bruun G, ve ark. Treatment of deep caries lesions in adults: randomized clinical trials comparing stepwise vs. direct complete excavation, and direct pulp capping vs. partial pulpotomy. Eur J Oral Sci. 2010;118(3):290-7.</li>
+      <li>Schenkel AB, Veitz-Keenan A. Dental cavity liners for Class I and Class II resin-based composite restorations. Cochrane Database Syst Rev. 2019;3(3):CD010526.</li>
+      <li>Van Meerbeek B, Yoshihara K, Van Landuyt K, Yoshida Y, Peumans M. From Buonocore's pioneering acid-etch technique to self-adhering restoratives. A status perspective of rapidly advancing dental adhesive technology. J Adhes Dent. 2020;22(1):7-34.</li>
+      <li>Miao C, Yang X, Wong MC, ve ark. Rubber dam isolation for restorative treatment in dental patients. Cochrane Database Syst Rev. 2021;5(5):CD009858.</li>
+      <li>Roulet JF, Price R. Light curing: guidelines for practitioners. A consensus statement from the 2014 symposium on light curing in dentistry held at Dalhousie University, Halifax, Canada. J Adhes Dent. 2014;16(4):303-4.</li>
+      <li>Van Ende A, De Munck J, Lise DP, Van Meerbeek B. Bulk-fill composites: a review of the current literature. J Adhes Dent. 2017;19(2):95-109.</li>
+      <li>Sidhu SK, Nicholson JW. A review of glass-ionomer cements for clinical dentistry. J Funct Biomater. 2016;7(3):16.</li>
+      <li>Peumans M, Politano G, Van Meerbeek B. Treatment of noncarious cervical lesions: when, why, and how. Int J Esthet Dent. 2020;15(1):16-42.</li>
+      <li>West NX, Lussi A, Seong J, Hellwig E. Dentin hypersensitivity: pain mechanisms and aetiology of exposed cervical dentin. Clin Oral Investig. 2013;17 Suppl 1:S9-19.</li>
+      <li>Reis A, Dourado Loguercio A, Schroeder M, Luque-Martinez I, Masterson D, Cople Maia L. Does the adhesive strategy influence the post-operative sensitivity in adult patients with posterior resin composite restorations? A systematic review and meta-analysis. Dent Mater. 2015;31(9):1052-67.</li>
+      <li>Hickel R, Brüshaver K, Ilie N. Repair of restorations: criteria for decision making and clinical recommendations. Dent Mater. 2013;29(1):28-50.</li>
+      <li>Dietschi D, Fahl N Jr. Shading concepts and layering techniques to master direct anterior composite restorations: an update. Br Dent J. 2016;221(12):765-71.</li>
+      <li>Morimoto S, Rebello de Sampaio FB, Braga MM, Sesma N, Özcan M. Survival rate of resin and ceramic inlays, onlays, and overlays: a systematic review and meta-analysis. J Dent Res. 2016;95(9):985-94.</li>
+      <li>Angeletaki F, Gkogkos A, Papazoglou E, Kloukos D. Direct versus indirect inlay/onlay composite restorations in posterior teeth. A systematic review and meta-analysis. J Dent. 2016;53:12-21.</li>
+      <li>Carey CM. Tooth whitening: what we now know. J Evid Based Dent Pract. 2014;14 Suppl:70-6.</li>
+      <li>Regulation (EU) 2024/1849 of the European Parliament and of the Council amending Regulation (EU) 2017/852 on mercury as regards dental amalgam and other mercury-added products. Official Journal of the European Union. 2024. eur-lex.europa.eu/eli/reg/2024/1849/oj, erişim Aralık 2026.</li>
+    </ol>
+  </section>
+
+  <p class="panel uyari">Bu el kitabı ders kitapları ve kılavuzlardan derlenmiştir, bir okulun protokolü değildir. Klinikte kurumun protokolü geçerlidir, karar klinik sorumlusunundur.</p>
+</main>
+
+<footer class="altbilgi"><a href="/hakkinda/">Hakkında</a></footer>
+<script src="klinik.js"></script>
+</body>
+</html>
