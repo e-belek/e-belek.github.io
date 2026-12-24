@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Restoratif klinik rehberi</title>
-<meta name="description" content="Direkt kompozit restorasyonda adım adım kontrol listesi, matriks seçimi, adeziv adımları, endikasyon alıştırması ve sık yapılan hatalar.">
+<meta name="description" content="Direkt kompozit restorasyonda adım adım kontrol listesi ve matriks seçimi. Ayrıntı klinik el kitabında.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Diş için açık araçlar">
 <meta property="og:title" content="Restoratif klinik rehberi">
-<meta property="og:description" content="Direkt kompozit restorasyonda kontrol listesi, matriks seçimi, adeziv adımları ve sık yapılan hatalar.">
+<meta property="og:description" content="Direkt kompozit restorasyonda kontrol listesi ve matriks seçimi.">
 <meta property="og:url" content="https://e-belek.github.io/restoratif/">
 <meta property="og:image" content="https://e-belek.github.io/restoratif/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -56,16 +56,6 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
 .adim.tamam { border-style: dashed; }
 .adim.tamam .etiket { background: var(--panel); color: var(--yazi); }
 .not { font-size: var(--k2) !important; color: var(--soluk); }
-.sure { font-family: var(--f-mono); font-size: var(--k2); background: var(--kimlik); color: var(--murekkep); padding: 1px 7px; border: 2px solid var(--cizgi); border-radius: 99px; white-space: nowrap; }
-.sira { list-style: none; padding: 0 !important; counter-reset: s; }
-.sira li { counter-increment: s; display: grid; grid-template-columns: 30px 1fr; gap: 10px; padding: 9px 0; border-top: 1px solid color-mix(in srgb, var(--cizgi) 22%, transparent); margin: 0 !important; }
-.sira li:first-child { border-top: 0; }
-.sira li::before { content: counter(s); font: 500 var(--k2) var(--f-mono); width: 26px; height: 26px; display: grid; place-items: center; border: 2px solid var(--cizgi); border-radius: 99px; }
-.kart summary { cursor: pointer; font: 800 17px var(--f); list-style: none; display: flex; gap: 10px; align-items: center; min-height: 28px; }
-.kart summary::-webkit-details-marker { display: none; }
-.kart summary::after { content: "+"; margin-left: auto; font: 500 18px var(--f-mono); }
-.kart[open] summary::after { content: "–"; }
-.tablo-sar { overflow-x: auto; }
 .uyari { margin-top: 22px; }
 /* dar ekranda sekmeler tek dugmenin altinda acilir; kayan serit yok */
 .menu-dugme { display: none; }
@@ -77,7 +67,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
   .menu-dugme[aria-expanded="true"]::after { content: "\25B4"; }
   .serit nav { display: none; order: 3; flex: none; width: 100%; flex-wrap: wrap; overflow: visible; gap: 6px; padding-bottom: 4px; }
   .serit.acik nav { display: flex; }
-  .serit nav button { min-height: 44px; padding: 9px 12px; border: 2px solid var(--cizgi); }
+  .serit nav button, .serit nav a { min-height: 44px; padding: 9px 12px; border: 2px solid var(--cizgi); }
 }
 @media (max-width: 520px) { main { padding: 20px 14px 32px; } .panel { padding: 14px; } }
 </style>
@@ -89,11 +79,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
   <nav id="sekmeler" aria-label="Bölümler">
     <button data-sekme="liste">Kontrol listesi</button>
     <button data-sekme="matriks">Matriks</button>
-    <button data-sekme="adeziv">Adeziv</button>
-    <button data-sekme="derin">Derin çürük</button>
-    <button data-sekme="cis">CİS</button>
-    <button data-sekme="endikasyon">Endikasyon</button>
-    <button data-sekme="hatalar">Hatalar</button>
+    <a href="/klinik/restoratif.html">Klinik el kitabı</a>
   </nav><button class="tema-dugme" onclick="tema()">tema</button></header>
 
 <main>
@@ -111,7 +97,7 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
 <!-- 2. Matriks secici -->
 <section class="bolum" id="matriks" hidden>
   <h1>Matriks seçici</h1>
-  <p class="giris">Klinikte kullanılan matriksler: Tofflemire, yengeç ve şeffaf bant. Başka bir matriks ancak sorumlu hekim söylerse kullanılır.</p>
+  <p class="giris">Klinikte kullanılan matriksler: Tofflemire, yengeç ve şeffaf bant. Başka bir matriks ancak klinik sorumlusu söylerse kullanılır.</p>
   <div class="panel">
     <label id="m-l1">Kavite sınıfı</label>
     <div class="secim" id="m-sinif" role="group" aria-labelledby="m-l1"></div>
@@ -127,162 +113,30 @@ main h1 { font-size: clamp(28px, 6vw, 38px); }
     <h2>Her matrikste bakılacaklar</h2>
     <ul>
       <li>Bant gingival basamağı 0,5–1 mm geçer; üst kenarı marjinal sırtın yaklaşık 1 mm üstünde kalır.</li>
-      <li>Kama, gingival embraşürün geniş olduğu taraftan girer (çoğunlukla lingual ya da palatinal).</li>
-      <li>Kamadan sonra gingival kenara sondla bakılır: bant ile diş arasında aralık kalmamalı.</li>
+      <li>Kama, gingival embraşürün geniş olduğu taraftan girer (çoğunlukla lingual ya da palatinal). Basamağın hemen altında durur, basamağı boydan boya destekler.</li>
+      <li>Kamadan sonra sond ucu basamak boyunca birkaç noktada banda bastırılır: bant basamaktan ayrılmamalı. Kama sondla çekilince oynamamalı.</li>
       <li>Bant temas bölgesinde burnisher ile komşu dişe doğru bastırılır; kontur dışbükey olmalı.</li>
-      <li>Bant diş boyuna göre kısa kalıyor ya da gingival kenarı kapatmıyorsa dolguya geçilmez, sorumlu hekime danışılır.</li>
+      <li>Bant diş boyuna göre kısa kalıyor ya da gingival kenarı kapatmıyorsa dolguya geçilmez, klinik sorumlusuna gösterilir.</li>
     </ul>
   </div>
 </section>
 
-<!-- 3. Adeziv adimlari -->
-<section class="bolum" id="adeziv" hidden>
-  <h1>Adeziv adımları</h1>
-  <p class="giris">Sırada önce matriks, sonra asit ve adeziv gelir. Kullanılan sistem seçilir.</p>
-  <div class="secim" id="a-sistem" role="group" aria-label="Adeziv sistemi"></div>
-  <div class="panel" id="a-icerik" style="margin-top:14px" aria-live="polite"></div>
-  <p class="panel uyari">Süreler tipik değerlerdir. Ürünün kullanma talimatında farklı bir süre yazıyorsa o geçerlidir.</p>
-</section>
+<div class="panel" style="margin-top:22px">
+  <h2>Ayrıntı klinik el kitabında</h2>
+  <ul>
+    <li><a href="/klinik/restoratif.html#karar">Dolgu mu, koruyucu tedavi mi</a></li>
+    <li><a href="/klinik/restoratif.html#kavite-prensip">Kavite prensipleri</a></li>
+    <li><a href="/klinik/restoratif.html#sinif-2">Sınıf II kavite: biçim ve komşu diş</a></li>
+    <li><a href="/klinik/restoratif.html#derin">Derin çürük ve pulpa</a></li>
+    <li><a href="/klinik/restoratif.html#matriks">Matriks ve kama</a></li>
+    <li><a href="/klinik/restoratif.html#adeziv">Adeziv sistemler</a></li>
+    <li><a href="/klinik/restoratif.html#kompozit">Kompozit ve ışık</a></li>
+    <li><a href="/klinik/restoratif.html#cam-iyonomer">Cam iyonomer</a></li>
+    <li><a href="/klinik/restoratif.html#sorunlar">Sık hatalar ve postoperatif hassasiyet</a></li>
+  </ul>
+</div>
 
-<!-- 3b. Derin curuk -->
-<section class="bolum" id="derin" hidden>
-  <h1>Derin çürük</h1>
-  <p class="giris">Derin lezyonda amaç pulpayı açmadan çürüğü durdurmaktır. Önce pulpanın durumu, sonra lezyonun derinliği belirlenir.</p>
-  <div class="panel">
-    <label id="d-l1">Ağrı öyküsü</label>
-    <div class="secim" id="d-agri" role="group" aria-labelledby="d-l1"></div>
-    <label id="d-l2" style="margin-top:14px">Radyografide derinlik</label>
-    <div class="secim" id="d-derinlik" role="group" aria-labelledby="d-l2"></div>
-  </div>
-  <div class="panel" id="d-sonuc" style="margin-top:14px" aria-live="polite"></div>
-  <div class="yigin" style="margin-top:14px">
-    <details class="panel kart"><summary>Dentinin kıvamı</summary>
-      <div class="tablo-sar"><table>
-        <tr><th>Kıvam</th><th>Elle muayene</th></tr>
-        <tr><td>Yumuşak</td><td>Sondla bastırılınca çöker, ekskavatörle kolayca kazınır.</td></tr>
-        <tr><td>Deri kıvamında</td><td>Bastırılınca çökmez, ekskavatörle fazla güç gerekmeden kaldırılır.</td></tr>
-        <tr><td>Sıkı</td><td>Ekskavatöre direnç gösterir, kaldırmak için güç gerekir.</td></tr>
-        <tr><td>Sert</td><td>Yalnız frezle kaldırılır; sond üzerinde kayar ve ses çıkarır.</td></tr>
-      </table></div>
-    </details>
-    <details class="panel kart"><summary>Kalsiyum hidroksit (Dycal)</summary>
-      <p>Pulpaya en yakın dentine ince bir taban olarak konur. Konup konmayacağına sorumlu hekim karar verir.</p>
-      <ol>
-        <li>Kavite yıkanır, nemli kalacak şekilde hafifçe kurutulur.</li>
-        <li>Baz ve katalizör patı karıştırma kâğıdına eşit boyda sıkılır.</li>
-        <li>Patlar renk tek düze olana kadar yaklaşık 10 saniye karıştırılır.</li>
-        <li>Karışım uçlu (Dycal) aplikatörle yalnız pulpaya en yakın noktaya ince bir tabaka olarak konur.</li>
-        <li>Mine, kavite kenarları ve adezivin bağlanacağı çevre dentin boş bırakılır. Taşan kısım sertleşmeden temizlenir.</li>
-        <li>Ağızda yaklaşık 2–3 dakikada sertleşir. Süre için üretici talimatı geçerlidir.</li>
-        <li>Üstü CİS ile örtülür, kompozit CİS'in üstüne yapılır.</li>
-      </ol>
-      <p class="not">Kalsiyum hidroksit dişe bağlanmaz, zamanla çözünür ve dayanımı düşüktür. Bu yüzden kalın konmaz, üstü örtülmeden asit ve kompozit uygulanmaz.</p>
-    </details>
-    <details class="panel kart"><summary>Pulpa açılırsa</summary>
-      <ul>
-        <li>İşlem durdurulur.</li>
-        <li>Hekime haber vermeye gitmeden önce açılan bölge steril pamuk peletle örtülür. Bölge açık bırakılmaz.</li>
-        <li>İzolasyon bozulmaz; beklerken hasta ağzını kapatmaz, bölgeye tükürük bulaşmaz.</li>
-        <li>Açılan bölge hava ile kurutulmaz, sondla yoklanmaz.</li>
-        <li>Sorumlu hekim çağrılır. Pulpa kuafajı ya da endodontik tedavi kararını sorumlu hekim verir.</li>
-      </ul>
-    </details>
-    <details class="panel kart"><summary>Sık hata</summary>
-      <ul>
-        <li>Pulpa üstündeki çürüğü de sert dentine kadar kazımak: pulpa açılır.</li>
-        <li>Çevreyi temizlemeden bırakmak: kenarda sızıntı ve sekonder çürük olur.</li>
-        <li>Kendiliğinden ağrıyan dişe dolgu yapmak: belirtiler sürer, endodontik tedavi gecikir.</li>
-        <li>Yumuşak dentin bırakılan dişi geçici ya da sızdıran bir restorasyonla kapatmak.</li>
-      </ul>
-    </details>
-  </div>
-  <p class="not" style="margin-top:14px">Kaynak: European Society of Endodontology, derin çürük yönetimi bildirgesi (2019); International Caries Consensus Collaboration (2016).</p>
-</section>
-
-<!-- 3c. Cam iyonomer siman -->
-<section class="bolum" id="cis" hidden>
-  <h1>Cam iyonomer siman</h1>
-  <p class="giris">Cam iyonomer siman (CİS) dişe kimyasal olarak bağlanır ve florür salar. Nem kontrolünün zor olduğu ve çürük riskinin yüksek olduğu yerlerde kompozitin yerine ya da altına kullanılır.</p>
-  <div class="panel">
-    <h2>Nerede kullanılır</h2>
-    <ul>
-      <li>Sınıf V kavite ve çürüksüz servikal lezyon, özellikle kenarı minede bitmiyorsa ve nem kontrolü zorsa.</li>
-      <li>Kök çürüğü ve çürük riski yüksek hasta.</li>
-      <li>Derin kavitede dentinin yerine taban; üstü kompozitle kapatılır (sandviç).</li>
-      <li>Kalıcı restorasyona kadar ara restorasyon.</li>
-    </ul>
-    <p class="not">Çiğneme yükü alan oklüzal ve proksimal yüzeylerde kalıcı restorasyon olarak kullanılmaz.</p>
-  </div>
-  <div class="secim" id="c-tur" role="group" aria-label="CİS türü" style="margin-top:14px"></div>
-  <div class="panel" id="c-icerik" style="margin-top:14px" aria-live="polite"></div>
-  <div class="panel" style="margin-top:14px">
-    <h2>Sık hata</h2>
-    <ul>
-      <li>Matlaşmaya başlamış materyali yerleştirmek: dişe bağlanmaz.</li>
-      <li>Koşullandırıcıdan sonra dentini kurutmak: bağlanma zayıflar, hassasiyet olur.</li>
-      <li>Geleneksel CİS'i ilk prizde korumasız bırakmak: nem alırsa yüzey tebeşirleşir, kurursa çatlar.</li>
-      <li>Geleneksel CİS'te bitirmeyi kuru ve hemen yapmak: yüzey ısınır, çatlar ve kenar bozulur.</li>
-    </ul>
-  </div>
-  <p class="panel uyari">Süreler tipik değerlerdir. Ürünün kullanma talimatında farklı bir süre yazıyorsa o geçerlidir.</p>
-</section>
-
-<!-- 4. Endikasyon -->
-<section class="bolum" id="endikasyon" hidden>
-  <h1>Endikasyon</h1>
-  <p class="giris">Her lezyon dolgu gerektirmez. Yaklaşım bulguya göre seçilir.</p>
-  <div class="panel">
-    <h2>Karar listesi</h2>
-    <div class="tablo-sar"><table>
-      <tr><th>Bulgu</th><th>Yaklaşım</th></tr>
-      <tr><td>Kavitesiz beyaz nokta lezyonu (ICDAS 1–2)</td><td>Takip; plak kontrolü, florür, diyet düzenlemesi.</td></tr>
-      <tr><td>Koyu, sert ve parlak fissür renklenmesi; radyografide değişiklik yok</td><td>Takip. Renk tek başına endikasyon değildir.</td></tr>
-      <tr><td>Mineyle sınırlı aktif fissür lezyonu (ICDAS 3), çürük riski yüksek</td><td>Fissür örtücü.</td></tr>
-      <tr><td>Mineyle sınırlı proksimal radyolüsensi</td><td>Takip; diş ipi, florür, 6–12 ay sonra yeni bite-wing radyografi.</td></tr>
-      <tr><td>Dentinin dış üçlüsünde proksimal radyolüsensi, kavite yok</td><td>Rezin infiltrasyonu ya da proksimal örtücü. Kavite varsa restorasyon.</td></tr>
-      <tr><td>Dentinin orta üçlüsünde radyolüsensi ya da kaviteli dentin lezyonu (ICDAS 5–6)</td><td>Restorasyon.</td></tr>
-      <tr><td>Sığ, sert, plak tutmayan çürüksüz servikal lezyon</td><td>Etken düzeltilir, takip edilir. Hassasiyet, derinleşme, plak tutulumu ya da estetik şikâyet varsa restorasyon.</td></tr>
-      <tr><td>Sığ, temizlenebilen kök çürüğü</td><td>Yüksek florürlü macun ve plak kontrolü. Yumuşak ve derin kavite varsa restorasyon.</td></tr>
-      <tr><td>Restorasyon kenarında renklenme; sond takılmıyor, çürük yok</td><td>Polisaj ve takip. Kenar renklenmesi sekonder çürük anlamına gelmez.</td></tr>
-      <tr><td>Restorasyonda lokal kırık, altında çürük yok</td><td>Tamir. Bütün restorasyonun değiştirilmesinden daha az doku kaybettirir.</td></tr>
-    </table></div>
-  </div>
-  <div class="yigin" style="margin-top:14px">
-    <details class="panel kart"><summary>ICDAS kodları</summary>
-      <div class="tablo-sar"><table>
-        <tr><th>Kod</th><th>Görünüm</th></tr>
-        <tr><td class="sayi">0</td><td>Sağlam yüzey</td></tr>
-        <tr><td class="sayi">1</td><td>Kurutunca görülen ilk mine değişikliği</td></tr>
-        <tr><td class="sayi">2</td><td>Islakken de görülen belirgin mine değişikliği</td></tr>
-        <tr><td class="sayi">3</td><td>Lokalize mine yıkımı, dentin görünmüyor</td></tr>
-        <tr><td class="sayi">4</td><td>Mine altından yansıyan koyu dentin gölgesi</td></tr>
-        <tr><td class="sayi">5</td><td>Dentinin göründüğü belirgin kavite</td></tr>
-        <tr><td class="sayi">6</td><td>Yüzeyin yarısından fazlasını tutan geniş kavite</td></tr>
-      </table></div>
-    </details>
-    <details class="panel kart"><summary>Black sınıfları</summary>
-      <div class="tablo-sar"><table>
-        <tr><th>Sınıf</th><th>Yer</th></tr>
-        <tr><td class="sayi">I</td><td>Pit ve fissürler (oklüzal, bukkal ve palatinal çukurlar)</td></tr>
-        <tr><td class="sayi">II</td><td>Arka dişlerin proksimal yüzleri</td></tr>
-        <tr><td class="sayi">III</td><td>Ön dişlerin proksimal yüzleri, kesici köşe sağlam</td></tr>
-        <tr><td class="sayi">IV</td><td>Ön dişlerin proksimal yüzleri, kesici köşe dahil</td></tr>
-        <tr><td class="sayi">V</td><td>Bukkal ve lingual yüzlerin servikal üçlüsü</td></tr>
-        <tr><td class="sayi">VI</td><td>Tüberkül tepeleri ve kesici kenarlar (Black'in sınıflamasına sonradan eklendi)</td></tr>
-      </table></div>
-    </details>
-  </div>
-</section>
-
-<!-- 5. Sik yapilan hatalar -->
-<section class="bolum" id="hatalar" hidden>
-  <h1>Sık yapılan hatalar</h1>
-  <p class="giris">Hata, nedeni ve sonraki uygulamada yapılacaklar.</p>
-  <div class="secim" id="h-suz" role="group" aria-label="Konu"></div>
-  <div class="yigin" id="h-liste" style="margin-top:14px"></div>
-</section>
-
-<p class="panel uyari">Bu sayfa öğrencinin kendini kontrol etmesi içindir. Klinikte karar sorumlu hekime aittir.</p>
+<p class="panel uyari">Bu sayfa öğrencinin kendini kontrol etmesi içindir. Klinikte karar klinik sorumlusuna aittir.</p>
 
 </main>
 
@@ -326,12 +180,15 @@ const ADIMLAR = [
   { ad: "Kavite", maddeler: [
     "Çürük dentin temizlendi, mine-dentin sınırı temiz",
     "Desteksiz ve kırılgan mine kaldırıldı, kenarlar düzgün",
+    { m: "Arayüz kutusu bukkal ve lingualde açıldı, kenarda desteksiz mine dudağı yok (kutu C biçimli değil)", sinif: ["II"] },
+    { m: "İçi geniş, ağzı dar oyuk kavite yok; frez dişin uzun eksenine paralel tutuldu", sinif: ["II"] },
     { m: "Komşu dişin yüzeyi zarar görmedi", sinif: ["II", "III", "IV"] },
     "Derin çürükte temizleme sınırı ve pulpa koruması değerlendirildi",
     "Kavite, dolguya geçmeden önce kontrol ettirildi" ] },
   { ad: "Matriks ve kama", sinif: ["II"], not: "Tofflemire ya da yengeç matriks.", maddeler: [
     "Bant gingival basamağı 0,5–1 mm geçiyor, üst kenarı marjinal sırtın yaklaşık 1 mm üstünde",
-    "Kama yerleşti, gingival kenarda sondla aralık bulunmuyor",
+    "Kama basamağın hemen altında, basamağı boydan boya destekliyor",
+    "Sond bastırılınca bant basamaktan ayrılmıyor, kama çekilince oynamıyor",
     "Bant temas bölgesinde komşu dişe değiyor (burnisher ile bastırıldı)",
     "Bant kavitenin içine çökmüyor, kontur dışbükey" ] },
   { ad: "Matriks ve kama", sinif: ["III", "IV"], maddeler: [
@@ -452,147 +309,13 @@ secimKur($("#m-kutu"), [["tek", "Tek yüz (MO ya da DO)"], ["cift", "İki yüz (
 secimKur($("#m-komsu"), [["var", "Var"], ["yok", "Yok"]], m.komsu, function (s) { m.komsu = s; matriksCiz(); });
 matriksCiz();
 
-/* ---------- 3. Adeziv ---------- */
-function sn(x) { return ' <span class="sure">' + x + '</span>'; }
-const ADEZIV = {
-  total: { ad: "Total-etch", tanim: "Asitleme ve yıkama yapılır. Mine ve dentin fosforik asitle asitlenir; primer ve bond ayrı (3 adım) ya da tek şişededir (2 adım).",
-    adim: [
-      "Matriks ve kama yerinde, alan kuru.",
-      "Asit önce mineye uygulanır." + sn("15–30 sn"),
-      "Asit dentine yayılır." + sn("en fazla 15 sn"),
-      "Su spreyiyle yıkanır." + sn("en az 15 sn"),
-      "Fazla su alınır. Dentin nemli ve parlak kalır, su gölü olmaz; mine tebeşir gibi mat görünür.",
-      "Primer (ya da tek şişe adeziv) fırçayla ovalanarak uygulanır." + sn("yaklaşık 20 sn"),
-      "Hafif hava ile çözücü uçurulur." + sn("yaklaşık 5 sn"),
-      "3 adımlı sistemde bond ince bir tabaka hâlinde sürülür.",
-      "Işınlanır." + sn("10–20 sn") ],
-    hata: ["Dentini fazla asitlemek ya da kupkuru kurutmak: kolajen ağı çöker, bağlanma düşer, hassasiyet artar.", "Asidi yeterince yıkamamak."] },
-  self: { ad: "Self-etch", tanim: "Yıkama yok. Asidik primer dentini kendisi hazırlar; 2 adımlı (primer + bond) ya da tek adımlıdır.",
-    adim: [
-      "Matriks ve kama yerinde, alan kuru.",
-      "Yalnız mine kenarlarına fosforik asit uygulanır (seçici mine asitleme), yıkanır ve kurutulur." + sn("15–30 sn"),
-      "Primer bütün kaviteye fırçayla ovalanarak uygulanır. Yıkanmaz." + sn("yaklaşık 20 sn"),
-      "Hafif hava ile kurutulur." + sn("yaklaşık 5 sn"),
-      "2 adımlı sistemde bond sürülür, hava ile inceltilir.",
-      "Işınlanır." + sn("10–20 sn") ],
-    hata: ["Primeri yıkamak.", "Primeri ovalamadan sürüp beklemek: asidik monomer taze yüzeyle karşılaşmaz.", "Mineyi asitlemeden bırakmak: kenar renklenmesi daha erken görülür."] },
-  universal: { ad: "Üniversal", tanim: "Tek şişe; asitli, asitsiz ya da seçici mine asitlemeyle kullanılabilir. Önerilen yol seçici mine asitlemedir.",
-    adim: [
-      "Matriks ve kama yerinde, alan kuru.",
-      "Yalnız mineye fosforik asit uygulanır." + sn("15–30 sn"),
-      "Yıkanır ve kurutulur. Asit dentine taştıysa sorun değildir, dentin aşırı kurutulmaz." + sn("en az 15 sn"),
-      "Adeziv mine ve dentine fırçayla ovalanarak uygulanır." + sn("yaklaşık 20 sn"),
-      "Hava ile çözücü uçurulur: yüzey parlak ve hareketsiz kalana kadar." + sn("en az 5 sn"),
-      "Işınlanır." + sn("10–20 sn") ],
-    hata: ["Havayı kısa tutmak: çözücü kalırsa adeziv tam sertleşmez.", "Adezivi kalın bırakmak ya da köşede göllendirmek: radyografide çürük gibi görünen bir çizgi oluşur.", "Şişeyi açık bırakmak: çözücü uçar, adeziv koyulaşır."] }
-};
-function adezivCiz(s) {
-  const v = ADEZIV[s];
-  $("#a-icerik").innerHTML = "<h2>" + v.ad + "</h2><p>" + v.tanim + '</p><ol class="sira">' +
-    v.adim.map(function (a) { return "<li><span>" + a + "</span></li>"; }).join("") + "</ol><h3>Sık hata</h3><ul>" +
-    v.hata.map(function (h) { return "<li>" + h + "</li>"; }).join("") + "</ul>" +
-    "<h3>Bulaşma olursa</h3><ul><li>Asitten sonra tükürük ya da kan: yıkanır, kurutulur, 5–10 sn yeniden asitlenir.</li><li>Işınlanmış adezivin üstüne: yıkanır, kurutulur, adeziv yeniden uygulanır ve ışınlanır.</li></ul>";
-}
-secimKur($("#a-sistem"), [["universal", "Üniversal"], ["total", "Total-etch"], ["self", "Self-etch"]], "universal", adezivCiz);
-adezivCiz("universal");
-
-/* ---------- 3b. Derin curuk karar ---------- */
-const DERIN = {
-  irr: { ad: "Restorasyona başlanmaz", renk: "dur",
-    metin: "Kendiliğinden başlayan, uzun süren ya da geceleri uyandıran ağrı geri dönüşümsüz pulpitisi düşündürür. Sorumlu hekime danışılır; vitalite testi ve endodontik değerlendirme gerekir." },
-  sig: { ad: "Tam temizleme",
-    metin: "Çürük dentin, bütün kavitede sert dentine kadar temizlenir. Pulpa koruması gerekmez, adeziv doğrudan uygulanır.",
-    madde: ["Kenarlar ve mine-dentin sınırı temiz.", "Taban sert dentin, sond kayıyor."] },
-  derin: { ad: "Seçici temizleme",
-    metin: "Kenarlar ve mine-dentin sınırı sert dentine kadar temizlenir. Pulpa üstünde deri kıvamında ya da sıkı dentin bırakılır. Tek seansta kalıcı restorasyon yapılır.",
-    madde: ["Çevrede 2–3 mm genişlikte sert dentin var, adeziv buraya bağlanır.", "Pulpa üstünde bırakılan dentin deri kıvamında ya da sıkı.", "Gerekirse pulpa üstüne kalsiyum hidroksit (Dycal), kalsiyum silikat ya da CİS taban konur; kararı sorumlu hekim verir.", "Restorasyonun kenarları sızdırmaz; bırakılan çürük ancak böyle durur."] },
-  cokDerin: { ad: "Seçici temizleme, pulpa üstünde yumuşak dentin",
-    metin: "Lezyon pulpaya ulaşmış görünüyorsa pulpa üstündeki yumuşak dentin de bırakılır; pulpa açılmaz. Kenarlar yine sert dentine kadar temizlenir. Bu derinlikte her adımda sorumlu hekim bilgilendirilir.",
-    madde: ["Kenarlar sert dentin, pulpa üstü yumuşak dentin.", "Pulpa üstü kalsiyum hidroksit (Dycal), kalsiyum silikat ya da CİS ile örtülür.", "Restorasyonun kenarları sızdırmaz.", "Kontrol ve vitalite takibi planlanır."] }
-};
-const d = { agri: "yok", derinlik: "derin" };
-function derinCiz() {
-  const v = DERIN[d.agri === "kendi" ? "irr" : d.derinlik];
-  $("#d-sonuc").innerHTML = '<span class="etiket">' + (v.renk === "dur" ? "dur" : "yaklaşım") + '</span><h2 style="margin-top:10px">' + v.ad + "</h2><p>" + v.metin + "</p>" +
-    (v.madde ? "<h3>Bitince bak</h3><ul>" + v.madde.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" : "");
-}
-secimKur($("#d-agri"), [["yok", "Yok"], ["kisa", "Soğukla kısa süren"], ["kendi", "Kendiliğinden, uzun süren"]], d.agri, function (s) { d.agri = s; derinCiz(); });
-secimKur($("#d-derinlik"), [["sig", "Dentinin dış ya da orta üçlüsü"], ["derin", "Dentinin iç üçlüsü"], ["cokDerin", "Pulpaya ulaşmış görünüyor"]], d.derinlik, function (s) { d.derinlik = s; derinCiz(); });
-derinCiz();
-
-/* ---------- 3c. CIS adimlari ---------- */
-const CIS = {
-  geleneksel: { ad: "Geleneksel CİS", tanim: "Asit-baz tepkimesiyle sertleşir. Işınlanmaz; ilk saatlerde nemden ve kurumadan korunması gerekir.",
-    adim: [
-      "Yüzey pomza ve suyla temizlenir.",
-      "Dentin koşullandırıcısı (poliakrilik asit) uygulanır." + sn("10–20 sn"),
-      "Yıkanır, fazla su alınır. Yüzey nemli bırakılır, kurutulmaz.",
-      "Kapsül aktive edilir ve karıştırıcıda karıştırılır." + sn("yaklaşık 10 sn"),
-      "Materyal parlakken hemen yerleştirilir; matlaşmışsa kullanılmaz." + sn("çalışma süresi yaklaşık 2 dk"),
-      "Kontur el aletiyle verilir, taşkınlık alınır.",
-      "Yüzeye koruyucu vernik ya da ışıkla sertleşen koruyucu sürülür.",
-      "Bitirme ve polisaj su soğutmasıyla yapılır; mümkünse sonraki seansa bırakılır." ] },
-  rmcis: { ad: "Rezin modifiye CİS", tanim: "Asit-baz tepkimesine ek olarak ışıkla sertleşir. Erken nem ve kurumaya daha dayanıklıdır, aynı seansta bitirilebilir.",
-    adim: [
-      "Yüzey pomza ve suyla temizlenir.",
-      "Dentin koşullandırıcısı ya da ürünün primeri uygulanır." + sn("10–20 sn"),
-      "Yıkanır, fazla su alınır. Yüzey nemli bırakılır, kurutulmaz.",
-      "Kapsül aktive edilir ve karıştırıcıda karıştırılır." + sn("yaklaşık 10 sn"),
-      "Materyal parlakken yerleştirilir; kalın kavitede 2 mm tabakalar kullanılır.",
-      "Kontur el aletiyle verilir, taşkınlık alınır.",
-      "Her tabaka ışınlanır." + sn("20 sn"),
-      "Bitirme ve polisaj su soğutmasıyla aynı seansta yapılır." ] }
-};
-function cisCiz(s) {
-  const v = CIS[s];
-  $("#c-icerik").innerHTML = "<h2>" + v.ad + "</h2><p>" + v.tanim + '</p><ol class="sira">' +
-    v.adim.map(function (a) { return "<li><span>" + a + "</span></li>"; }).join("") + "</ol>";
-}
-secimKur($("#c-tur"), [["geleneksel", "Geleneksel"], ["rmcis", "Rezin modifiye"]], "geleneksel", cisCiz);
-cisCiz("geleneksel");
-
-/* ---------- 5. Sik yapilan hatalar ---------- */
-const HATALAR = [
-  { k: "matriks", ad: "Taşkın restorasyon", neden: ["Kama yok ya da gevşek", "Bant gingival basamağı kapatmıyor", "Bant ile diş arasındaki aralığa adeziv ya da akışkan kompozit kaçtı"],
-    cozum: ["Kamadan sonra gingival kenara sondla bakılır", "Bitirmede diş ipiyle kontrol edilir: ip takılıyor ya da yırtılıyorsa taşkınlık vardır", "Küçük taşkınlık bitirme şeridi ya da 12 numara bistüriyle alınır, büyükse proksimal yenilenir"] },
-  { k: "matriks", ad: "Açık ya da gevşek kontakt", neden: ["Bant burnisher ile bastırılmadı", "Kama dişleri yeterince ayırmadı", "Bandın kalınlığı kamayla telafi edilmedi"],
-    cozum: ["Kama sıkı yerleştirilir ve bant temas bölgesinde burnisher ile komşu dişe doğru bastırılır", "İlk tabaka ışınlanırken bant el aletiyle komşu dişe doğru bastırılır", "Kontakt açık kaldıysa polisajla kapanmaz: proksimal duvar yeniden kurulur"] },
-  { k: "matriks", ad: "Marjinal sırt yüksek ya da alçak", neden: ["Bant sırtı fazla aşıyor, referans kayboldu", "Komşu dişin sırtına bakılmadı"],
-    cozum: ["Sırt komşu dişin sırtıyla aynı seviyede bitirilir", "Oklüzal embraşür yuvarlatılır, keskin bırakılmaz: ip takılır, sırt kırılır"] },
-  { k: "adeziv", ad: "İşlem sonrası hassasiyet", neden: ["Dentin fazla asitlendi ya da aşırı kurutuldu", "Adeziv ovalanmadı ya da çözücü uçurulmadı", "Kalın tabaka tek seferde ışınlandı", "Restorasyon yüksek kaldı"],
-    cozum: ["Dentin nemli ve parlak bırakılır", "Adeziv yaklaşık 20 sn ovalanır, hava ile inceltilir", "2 mm tabaka kuralına uyulur", "Oklüzyon artikülasyon kâğıdıyla kontrol edilmeden hasta gönderilmez"] },
-  { k: "adeziv", ad: "Tükürük ya da kan bulaşması", neden: ["İzolasyon yetersiz", "Diş eti kanaması kontrol edilmeden asite geçildi", "Hasta ağzını kapattı"],
-    cozum: ["Asitten sonra bulaştıysa: yıkanır, kurutulur, 5–10 sn yeniden asitlenir", "Işınlanmış adezivin üstüne bulaştıysa: yıkanır, kurutulur, adeziv yeniden uygulanır", "Kanayan diş etinde önce kanama durdurulur, sonra matrikse geçilir"] },
-  { k: "adeziv", ad: "Kenarda beyaz çizgi ya da aralık", neden: ["Mine kenarı asitlenmedi", "Desteksiz mine bırakıldı", "Bitirme frezi kuru ve yüksek basınçla kullanıldı"],
-    cozum: ["Mine kenarları seçici olarak asitlenir", "Bitirme su soğutmasıyla ve hafif basınçla yapılır", "Çizgi sondla takılıyorsa kenar açılıp tamir edilir"] },
-  { k: "kompozit", ad: "Boşluk ve hava kabarcığı", neden: ["Kompozit gingival basamağa ve köşelere adapte edilmedi", "Tabaka çok kalın konuldu", "Alet kompozite yapışıp malzemeyi geri çekti"],
-    cozum: ["İlk tabaka ince konur ve köşelere bastırılarak yayılır", "Alet temiz ve kuru tutulur", "Radyografide boşluk kenardaysa restorasyon yenilenir"] },
-  { k: "kompozit", ad: "Yetersiz polimerizasyon", neden: ["Işık ucu uzak ya da eğik tutuldu", "Tabaka 2 mm'den kalın", "Işık ucu kirli, cihazın gücü düşük"],
-    cozum: ["Uç yüzeye olabildiğince yakın ve dik tutulur", "Matriks çıkarıldıktan sonra bukkal ve lingualden ek ışınlama yapılır", "Işık ucu her hastadan önce kontrol edilir"] },
-  { k: "kompozit", ad: "Renk uyumsuzluğu", neden: ["Renk izolasyondan sonra, diş kuruyken seçildi", "Reflektör ışığında seçildi"],
-    cozum: ["Renk işlemin başında, diş nemliyken ve gün ışığında seçilir", "Emin olunamazsa küçük bir kompozit parçası dişin üzerinde ışınlanıp karşılaştırılır"] },
-  { k: "bitirme", ad: "Yüksek restorasyon", neden: ["Başlangıç temasları işaretlenmedi", "Anestezili hasta ısırışını hissetmedi"],
-    cozum: ["Kapanış ve yan hareketler artikülasyon kâğıdıyla kontrol edilir", "Yalnız restorasyon üzerindeki koyu noktalar alınır, karşıt dişe dokunulmaz"] },
-  { k: "bitirme", ad: "Yetersiz polisaj", neden: ["Aşama atlandı, kalından inceye sıra izlenmedi", "Kuru çalışıldı, yüzey ısındı"],
-    cozum: ["Bitirme frezi, lastik, ardından parlatma fırçası ya da disk sırası izlenir", "Proksimalde bitirme şeridi kullanılır", "Pürüzlü yüzey plak tutar ve renklenir, kontrol öncesi sondla dolaşılır"] },
-  { k: "bitirme", ad: "Anatomik form eksik", neden: ["Form bitirme frezine bırakıldı", "Tüberkül eğimleri ve oluklar tabakalama sırasında verilmedi"],
-    cozum: ["Form son tabaka yerleştirilirken verilir, frezle yalnız düzeltilir", "Komşu ve karşı taraftaki dişin anatomisi örnek alınır"] }
-];
-function hataCiz(suz) {
-  const kutu = $("#h-liste"); kutu.innerHTML = "";
-  HATALAR.forEach(function (h) {
-    if (suz !== "hepsi" && h.k !== suz) return;
-    const li = function (d) { return "<li>" + d + "</li>"; };
-    kutu.append(el("details", { className: "panel kart" }, "<summary>" + h.ad + "</summary><h3>Neden olur</h3><ul>" + h.neden.map(li).join("") + "</ul><h3>Ne yapmalı</h3><ul>" + h.cozum.map(li).join("") + "</ul>"));
-  });
-}
-secimKur($("#h-suz"), [["hepsi", "Hepsi"], ["matriks", "Matriks"], ["adeziv", "Asit ve adeziv"], ["kompozit", "Kompozit"], ["bitirme", "Bitirme"]], "hepsi", hataCiz);
-hataCiz("hepsi");
-
 /* ---------- Sekmeler: adres cubugundaki # ile ---------- */
-const SEKMELER = ["liste", "matriks", "adeziv", "derin", "cis", "endikasyon", "hatalar"];
+const SEKMELER = ["liste", "matriks"];
+// kaldirilan sekmelerin eski adresleri klinik el kitabindaki karta gider
+const TASINAN = { adeziv: "adeziv", derin: "derin", cis: "cam-iyonomer", endikasyon: "karar", hatalar: "sorunlar" };
 function sekmeAc() {
-  let s = location.hash.slice(1); if (SEKMELER.indexOf(s) < 0) s = "liste";
+  let s = location.hash.slice(1);
+  if (TASINAN[s]) { location.replace("/klinik/restoratif.html#" + TASINAN[s]); return; } if (SEKMELER.indexOf(s) < 0) s = "liste";
   SEKMELER.forEach(function (x) { document.getElementById(x).hidden = x !== s; });
   document.querySelectorAll("#sekmeler button").forEach(function (d) {
     const secili = d.dataset.sekme === s; d.setAttribute("aria-pressed", secili);
